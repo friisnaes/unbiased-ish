@@ -1,5 +1,30 @@
 [
   {
+    "timestamp": "2026-12-07T14:46:09.947Z",
+    "sourcesAttempted": [
+      "reuters",
+      "ap",
+      "bbc",
+      "aljazeera",
+      "kyivindependent",
+      "scmp",
+      "tass",
+      "wion"
+    ],
+    "sourcesSucceeded": [
+      "reuters",
+      "bbc",
+      "aljazeera",
+      "scmp",
+      "tass"
+    ],
+    "articlesIngested": 88,
+    "errors": [
+      "ap: Fetch failed on https://news.google.com/rss/search?q=site:apnews.com+iran+OR — Status code 429",
+      "kyivindependent: Fetch failed on https://news.google.com/rss/search?q=site:kyivindependent.co — Status code 429"
+    ]
+  },
+  {
     "timestamp": "2026-12-06T12:56:08.127Z",
     "sourcesAttempted": [
       "reuters",
@@ -1177,30 +1202,6 @@
       "tass"
     ],
     "articlesIngested": 107,
-    "errors": []
-  },
-  {
-    "timestamp": "2026-10-01T10:45:36.623Z",
-    "sourcesAttempted": [
-      "reuters",
-      "ap",
-      "bbc",
-      "aljazeera",
-      "kyivindependent",
-      "scmp",
-      "tass",
-      "wion"
-    ],
-    "sourcesSucceeded": [
-      "reuters",
-      "ap",
-      "bbc",
-      "aljazeera",
-      "kyivindependent",
-      "scmp",
-      "tass"
-    ],
-    "articlesIngested": 101,
     "errors": []
   }
 ]
