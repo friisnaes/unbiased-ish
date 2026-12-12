@@ -1,83 +1,631 @@
 [
   {
-    "id": "cluster-b0c3257bd8af2b72",
-    "slug": "trump-calls-zelensky-after-his-phone-conversation-with-putin",
-    "title": "Ukraine og Rusland: våbenhvile",
-    "summary": "6 kilder dækker denne historie: TASS, SCMP, BBC, Al Jazeera, Reuters, Kyiv Independent. Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "id": "cluster-a5e6e93db5a8bc64",
+    "slug": "belgium-s-prime-minister-resigns-after-failed-budget-negotia",
+    "title": "Ukraine, Rusland, Israel",
+    "summary": "5 kilder dækker denne historie: BBC, SCMP, Kyiv Independent, Al Jazeera, TASS. Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
-      "tass-e3b1db7b2b67",
-      "scmp-9ac9d0037265",
-      "bbc-72478cf7fc76",
-      "aljazeera-636ee71220f9",
-      "reuters-84f48fe80a97",
-      "kyivindependent-54bc3b33e2c2"
+      "bbc-8d645032e189",
+      "scmp-59001496e1c4",
+      "kyivindependent-dac9417c6033",
+      "aljazeera-603abab9fcbb",
+      "tass-67a6d2b9775a"
+    ],
+    "sourceKeys": [
+      "bbc",
+      "scmp",
+      "kyivindependent",
+      "aljazeera",
+      "tass"
+    ],
+    "coverageCount": 5,
+    "divergenceScore": 0.8,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "diplomacy",
+      "ukraine-russia",
+      "eu",
+      "middle-east"
+    ],
+    "updatedAt": "2026-12-12T19:03:04.000Z"
+  },
+  {
+    "id": "cluster-def73e1bd63788a4",
+    "slug": "israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambass",
+    "title": "Rusland og Kina: angreb",
+    "summary": "6 kilder dækker denne historie: Al Jazeera, BBC, TASS, SCMP, Reuters, Kyiv Independent. Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "aljazeera-59e14cba8262",
+      "bbc-324c403773b1",
+      "tass-6471703ae5e7",
+      "scmp-ab923d09ab47",
+      "reuters-47cb48f85bc4",
+      "kyivindependent-743b43443471"
+    ],
+    "sourceKeys": [
+      "aljazeera",
+      "bbc",
+      "tass",
+      "scmp",
+      "reuters",
+      "kyivindependent"
+    ],
+    "coverageCount": 6,
+    "divergenceScore": 0.92,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "diplomacy",
+      "middle-east",
+      "conflict",
+      "ukraine-russia",
+      "eu",
+      "china"
+    ],
+    "updatedAt": "2026-12-12T18:28:55.000Z"
+  },
+  {
+    "id": "cluster-6619c207de29b142",
+    "slug": "dmitry-bivol-defends-three-world-boxing-championship-titles",
+    "title": "Rusland og Houthi: angreb",
+    "summary": "2 kilder dækker denne historie: TASS, Al Jazeera. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "tass-b826efe6ba3e",
+      "aljazeera-2ca5233b09d2"
+    ],
+    "sourceKeys": [
+      "tass",
+      "aljazeera"
+    ],
+    "coverageCount": 2,
+    "divergenceScore": 0.7,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict"
+    ],
+    "updatedAt": "2026-12-12T18:25:12.000Z"
+  },
+  {
+    "id": "cluster-7873345fd17ce6bb",
+    "slug": "uk-atomic-energy-authority-hit-by-cybersecurity-incident",
+    "title": "Rusland og Israel: angreb",
+    "summary": "3 kilder dækker denne historie: Al Jazeera, TASS, Reuters. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "aljazeera-316b9aa36c46",
+      "tass-b69b44893fa0",
+      "reuters-c287ba897f87"
+    ],
+    "sourceKeys": [
+      "aljazeera",
+      "tass",
+      "reuters"
+    ],
+    "coverageCount": 3,
+    "divergenceScore": 0.87,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "energy",
+      "nuclear",
+      "ukraine-russia",
+      "conflict",
+      "defense",
+      "middle-east"
+    ],
+    "updatedAt": "2026-12-12T18:12:54.000Z"
+  },
+  {
+    "id": "cluster-6180a0747f16b3b0",
+    "slug": "iran-shuts-down-schools-offices-as-energy-shortage-bites",
+    "title": "Ukraine, Rusland, Kina",
+    "summary": "4 kilder dækker denne historie: Al Jazeera, Reuters, TASS, SCMP. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "aljazeera-bb7125ca786e",
+      "reuters-57998c0c5eda",
+      "tass-f5c4f4af2ec5",
+      "scmp-19e1583629f5"
+    ],
+    "sourceKeys": [
+      "aljazeera",
+      "reuters",
+      "tass",
+      "scmp"
+    ],
+    "coverageCount": 4,
+    "divergenceScore": 0.83,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "energy",
+      "middle-east",
+      "iran",
+      "ukraine-russia",
+      "china"
+    ],
+    "updatedAt": "2026-12-12T17:02:40.000Z"
+  },
+  {
+    "id": "cluster-14c2702730707b81",
+    "slug": "russian-ice-hockey-federation-rejects-compromises-proposed-b",
+    "title": "Rusland, Trump",
+    "summary": "4 kilder dækker denne historie: TASS, Al Jazeera, Kyiv Independent, SCMP. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "tass-fbd5d96f8caa",
+      "aljazeera-e91dfe0c1b2b",
+      "kyivindependent-c945bece4d0d",
+      "scmp-770832843426"
+    ],
+    "sourceKeys": [
+      "tass",
+      "aljazeera",
+      "kyivindependent",
+      "scmp"
+    ],
+    "coverageCount": 4,
+    "divergenceScore": 0.77,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "usa",
+      "defense"
+    ],
+    "updatedAt": "2026-12-12T15:56:34.000Z"
+  },
+  {
+    "id": "cluster-aedc1a548c73efe5",
+    "slug": "support-for-kiev-to-be-key-factor-in-upcoming-european-elect",
+    "title": "Ukraine og Rusland: valg",
+    "summary": "7 kilder dækker denne historie: TASS, SCMP, AP, BBC, Al Jazeera, Reuters, Kyiv Independent. Markant divergens: 7 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "tass-516154f3b7f9",
+      "scmp-6d428cd4e6c5",
+      "ap-ebaaa6399d49",
+      "bbc-50366b7f7c56",
+      "aljazeera-cfe992ccd923",
+      "reuters-87f41de252c4",
+      "kyivindependent-aa0dec787ac7"
     ],
     "sourceKeys": [
       "tass",
       "scmp",
+      "ap",
       "bbc",
       "aljazeera",
       "reuters",
       "kyivindependent"
     ],
-    "coverageCount": 6,
+    "coverageCount": 7,
+    "divergenceScore": 0.85,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 7 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "eu",
+      "china",
+      "usa",
+      "india"
+    ],
+    "updatedAt": "2026-12-12T15:38:18.000Z"
+  },
+  {
+    "id": "cluster-453b267aaa3bf642",
+    "slug": "russia-ready-to-provide-assistance-to-serbia-following-munit",
+    "title": "Rusland og Israel: angreb",
+    "summary": "2 kilder dækker denne historie: TASS, Al Jazeera. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "tass-f0caa7aff86d",
+      "aljazeera-50bebfedde65"
+    ],
+    "sourceKeys": [
+      "tass",
+      "aljazeera"
+    ],
+    "coverageCount": 2,
+    "divergenceScore": 0.76,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "middle-east"
+    ],
+    "updatedAt": "2026-12-12T15:30:47.000Z"
+  },
+  {
+    "id": "cluster-4d7771223ad8ac9b",
+    "slug": "why-are-tensions-between-hezbollah-and-lebanon-s-government-",
+    "title": "Ukraine og Rusland: krig",
+    "summary": "4 kilder dækker denne historie: Al Jazeera, SCMP, TASS, AP. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "aljazeera-2685da416629",
+      "scmp-4e230c451edd",
+      "tass-6ca54fc48b59",
+      "ap-1da525516beb"
+    ],
+    "sourceKeys": [
+      "aljazeera",
+      "scmp",
+      "tass",
+      "ap"
+    ],
+    "coverageCount": 4,
+    "divergenceScore": 0.93,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "sanctions",
+      "middle-east",
+      "ukraine-russia",
+      "conflict",
+      "diplomacy",
+      "energy"
+    ],
+    "updatedAt": "2026-12-12T15:05:46.000Z"
+  },
+  {
+    "id": "cluster-142faee7ce35e357",
+    "slug": "china-s-giant-ch-9-combat-drone-unveiled-in-full-arsenal-at-",
+    "title": "Ukraine og Rusland: droneangreb",
+    "summary": "4 kilder dækker denne historie: SCMP, Al Jazeera, Kyiv Independent, TASS. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "scmp-7c6ac3d23285",
+      "aljazeera-c3c853a76f25",
+      "kyivindependent-48208d9ffa03",
+      "tass-901a77ce6625"
+    ],
+    "sourceKeys": [
+      "scmp",
+      "aljazeera",
+      "kyivindependent",
+      "tass"
+    ],
+    "coverageCount": 4,
+    "divergenceScore": 0.81,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "china",
+      "defense"
+    ],
+    "updatedAt": "2026-12-12T14:25:20.000Z"
+  },
+  {
+    "id": "cluster-8cadaa6aeb17a3c0",
+    "slug": "palestinian-triathlete-abdelrahman-tantish-sets-sights-on-20",
+    "title": "Kina, Gaza",
+    "summary": "2 kilder dækker denne historie: Al Jazeera, SCMP. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "aljazeera-848dc1d3a0ec",
+      "scmp-d945216a9a12"
+    ],
+    "sourceKeys": [
+      "aljazeera",
+      "scmp"
+    ],
+    "coverageCount": 2,
+    "divergenceScore": 0.78,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "middle-east",
+      "china",
+      "climate"
+    ],
+    "updatedAt": "2026-12-12T13:25:42.000Z"
+  },
+  {
+    "id": "cluster-8e3c358144eb3a2d",
+    "slug": "tehran-hits-back-after-us-taunts-iran-over-energy-shortages-",
+    "title": "Ukraine og Rusland: krig",
+    "summary": "3 kilder dækker denne historie: Al Jazeera, TASS, Reuters. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "aljazeera-208fcf798576",
+      "tass-a6148ebda82e",
+      "reuters-b69cbde6f605"
+    ],
+    "sourceKeys": [
+      "aljazeera",
+      "tass",
+      "reuters"
+    ],
+    "coverageCount": 3,
+    "divergenceScore": 0.88,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "energy",
+      "middle-east",
+      "iran",
+      "usa",
+      "trade",
+      "ukraine-russia"
+    ],
+    "updatedAt": "2026-12-12T13:23:02.000Z"
+  },
+  {
+    "id": "cluster-250769af6761dc0a",
+    "slug": "eu-stance-prevents-substantive-engagement-in-talks-on-ukrain",
+    "title": "Ukraine og Rusland: forhandlinger",
+    "summary": "2 kilder dækker denne historie: TASS, SCMP. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "tass-bb7a62238050",
+      "scmp-9ac9d0037265"
+    ],
+    "sourceKeys": [
+      "tass",
+      "scmp"
+    ],
+    "coverageCount": 2,
+    "divergenceScore": 0.79,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "diplomacy",
+      "eu",
+      "usa"
+    ],
+    "updatedAt": "2026-12-12T12:59:15.000Z"
+  },
+  {
+    "id": "cluster-d926f5d79d4c26d3",
+    "slug": "two-killed-in-gyrocopter-crash-in-russia-s-far-east",
+    "title": "Rusland, Kina",
+    "summary": "3 kilder dækker denne historie: TASS, Reuters, SCMP. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "tass-05d4e7bcb9be",
+      "reuters-bedb6d0862fa",
+      "scmp-2ef7d42ad2b8"
+    ],
+    "sourceKeys": [
+      "tass",
+      "reuters",
+      "scmp"
+    ],
+    "coverageCount": 3,
+    "divergenceScore": 0.75,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "climate",
+      "china"
+    ],
+    "updatedAt": "2026-12-12T11:30:23.000Z"
+  },
+  {
+    "id": "cluster-9942f90394591c90",
+    "slug": "russia-expects-g20-summit-to-provide-impetus-for-return-to-e",
+    "title": "Ukraine og Rusland: handel",
+    "summary": "3 kilder dækker denne historie: TASS, SCMP, Al Jazeera. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "tass-25b3a2afa7ea",
+      "scmp-d4c4ac09c5e9",
+      "aljazeera-0285df305f3e"
+    ],
+    "sourceKeys": [
+      "tass",
+      "scmp",
+      "aljazeera"
+    ],
+    "coverageCount": 3,
+    "divergenceScore": 0.86,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "diplomacy",
+      "geopolitics",
+      "trade",
+      "conflict",
+      "china"
+    ],
+    "updatedAt": "2026-12-12T10:55:23.000Z"
+  },
+  {
+    "id": "cluster-34c67035c61e168e",
+    "slug": "russian-forces-strike-locomotive-used-to-haul-trains-carryin",
+    "title": "Rusland og Israel: angreb",
+    "summary": "4 kilder dækker denne historie: TASS, Reuters, BBC, SCMP. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "tass-7e09096bb693",
+      "reuters-bfbcb23c3d6c",
+      "bbc-72478cf7fc76",
+      "scmp-9594e21758c1"
+    ],
+    "sourceKeys": [
+      "tass",
+      "reuters",
+      "bbc",
+      "scmp"
+    ],
+    "coverageCount": 4,
     "divergenceScore": 0.82,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "defense",
+      "usa",
+      "middle-east"
+    ],
+    "updatedAt": "2026-12-12T09:23:21.000Z"
+  },
+  {
+    "id": "cluster-42f996e99ded3b1d",
+    "slug": "why-niger-is-targeting-china-s-cnpc-with-sanctions-in-us-5-b",
+    "title": "Ukraine og Kina: angreb",
+    "summary": "4 kilder dækker denne historie: SCMP, TASS, Reuters, AP. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "scmp-e4983d9efe5a",
+      "tass-e15108424407",
+      "reuters-3a2267dc4740",
+      "ap-60e0fe1ba727"
+    ],
+    "sourceKeys": [
+      "scmp",
+      "tass",
+      "reuters",
+      "ap"
+    ],
+    "coverageCount": 4,
+    "divergenceScore": 0.93,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "conflict",
+      "energy",
+      "sanctions",
+      "china",
+      "africa",
+      "nuclear"
+    ],
+    "updatedAt": "2026-12-12T08:00:06.000Z"
+  },
+  {
+    "id": "cluster-6412ce63a6c20b82",
+    "slug": "yemen-s-houthis-threaten-attacks-on-riyadh-financial-distric",
+    "title": "Ukraine og Rusland: angreb",
+    "summary": "2 kilder dækker denne historie: Reuters, Kyiv Independent. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "reuters-0bfb6749bdfd",
+      "kyivindependent-2a5dd542f5a6"
+    ],
+    "sourceKeys": [
+      "reuters",
+      "kyivindependent"
+    ],
+    "coverageCount": 2,
+    "divergenceScore": 0.71,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "conflict",
+      "ukraine-russia"
+    ],
+    "updatedAt": "2026-12-11T21:35:59.000Z"
+  },
+  {
+    "id": "cluster-400b67e283a1e713",
+    "slug": "kyiv-car-bomb-kills-a-senior-ukrainian-commander-in-an-attac",
+    "title": "Ukraine og Rusland: angreb",
+    "summary": "6 kilder dækker denne historie: AP, BBC, Reuters, Kyiv Independent, SCMP, TASS. Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "ap-1b0c89b38b3c",
+      "bbc-959640d6ed96",
+      "reuters-0b7fd7b12173",
+      "kyivindependent-0b2e18e7f121",
+      "scmp-b63316dc054c",
+      "tass-8d2e5e1bdda9"
+    ],
+    "sourceKeys": [
+      "ap",
+      "bbc",
+      "reuters",
+      "kyivindependent",
+      "scmp",
+      "tass"
+    ],
+    "coverageCount": 6,
+    "divergenceScore": 0.76,
     "divergenceLevel": "high",
     "divergenceLabel": "Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
-      "usa",
       "conflict",
-      "defense",
-      "middle-east"
+      "defense"
+    ],
+    "updatedAt": "2026-12-11T21:01:00.000Z"
+  },
+  {
+    "id": "cluster-24dc291443f9c284",
+    "slug": "us-lashes-out-at-russia-on-sudan-despite-apparent-alignment-",
+    "title": "Rusland og Kina: sanktioner",
+    "summary": "6 kilder dækker denne historie: Reuters, TASS, Kyiv Independent, SCMP, Al Jazeera, BBC. Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "reuters-0cfc3836e39e",
+      "tass-9cd2375de790",
+      "kyivindependent-4c2674de99f6",
+      "scmp-4a98bcae718c",
+      "aljazeera-636ee71220f9",
+      "bbc-53b1e2d87ee2"
+    ],
+    "sourceKeys": [
+      "reuters",
+      "tass",
+      "kyivindependent",
+      "scmp",
+      "aljazeera",
+      "bbc"
+    ],
+    "coverageCount": 6,
+    "divergenceScore": 0.85,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "africa",
+      "eu",
+      "sanctions",
+      "energy",
+      "china"
+    ],
+    "updatedAt": "2026-12-11T20:14:45.000Z"
+  },
+  {
+    "id": "cluster-dec45fbc37765edf",
+    "slug": "trump-calls-zelensky-after-his-phone-conversation-with-putin",
+    "title": "Ukraine og Rusland: krig",
+    "summary": "7 kilder dækker denne historie: TASS, SCMP, Reuters, BBC, Kyiv Independent, Al Jazeera, AP. Markant divergens: 7 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "tass-e3b1db7b2b67",
+      "scmp-5a89183b2d06",
+      "reuters-84f48fe80a97",
+      "bbc-1404fd252895",
+      "kyivindependent-54bc3b33e2c2",
+      "aljazeera-b31e0bf12848",
+      "ap-3b2a27db0903"
+    ],
+    "sourceKeys": [
+      "tass",
+      "scmp",
+      "reuters",
+      "bbc",
+      "kyivindependent",
+      "aljazeera",
+      "ap"
+    ],
+    "coverageCount": 7,
+    "divergenceScore": 0.81,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 7 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "usa",
+      "diplomacy",
+      "middle-east",
+      "conflict"
     ],
     "updatedAt": "2026-12-11T20:07:00.000Z"
   },
   {
-    "id": "cluster-74730c744334a5c0",
-    "slug": "russia-eu-relations-at-worst-point-in-history-medvedev",
-    "title": "Ukraine og Rusland: angreb",
-    "summary": "6 kilder dækker denne historie: TASS, Al Jazeera, Reuters, SCMP, Kyiv Independent, BBC. Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "tass-9cd2375de790",
-      "aljazeera-0285df305f3e",
-      "reuters-ec74424d93c4",
-      "scmp-5a89183b2d06",
-      "kyivindependent-ba774b5b1807",
-      "bbc-6834d99f2522"
-    ],
-    "sourceKeys": [
-      "tass",
-      "aljazeera",
-      "reuters",
-      "scmp",
-      "kyivindependent",
-      "bbc"
-    ],
-    "coverageCount": 6,
-    "divergenceScore": 0.89,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "ukraine-russia",
-      "eu",
-      "conflict",
-      "sanctions",
-      "diplomacy",
-      "middle-east"
-    ],
-    "updatedAt": "2026-12-11T19:52:27.000Z"
-  },
-  {
-    "id": "cluster-a6cd17f5b96343b2",
+    "id": "cluster-b94c7c03ffd0a305",
     "slug": "us-dems-make-last-minute-push-to-stop-iran-war-funding-in-sh",
-    "title": "Kina og Iran: krig",
+    "title": "Rusland og Kina: krig",
     "summary": "4 kilder dækker denne historie: Al Jazeera, Reuters, SCMP, TASS. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "aljazeera-e22b3000ee9b",
-      "reuters-b69cbde6f605",
+      "reuters-652aa21fe2fa",
       "scmp-aabb18b22ecb",
-      "tass-e15108424407"
+      "tass-d370a408b5ed"
     ],
     "sourceKeys": [
       "aljazeera",
@@ -100,148 +648,83 @@
     "updatedAt": "2026-12-11T19:44:03.000Z"
   },
   {
-    "id": "cluster-ca90fe476d4921d0",
-    "slug": "kyiv-car-bomb-kills-general-25-people-dead-in-insane-bus-str",
+    "id": "cluster-b2764f6851cf3c59",
+    "slug": "putin-proposes-new-year-holiday-and-christmas-ceasefires-kre",
     "title": "Ukraine og Rusland: angreb",
-    "summary": "5 kilder dækker denne historie: Reuters, BBC, SCMP, Kyiv Independent, TASS. Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
+    "summary": "6 kilder dækker denne historie: TASS, Reuters, Al Jazeera, SCMP, AP, Kyiv Independent. Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
-      "reuters-0b7fd7b12173",
-      "bbc-959640d6ed96",
-      "scmp-b63316dc054c",
-      "kyivindependent-48208d9ffa03",
-      "tass-45e80676296d"
+      "tass-9b6db37a8388",
+      "reuters-ec74424d93c4",
+      "aljazeera-8dc9acb9d96a",
+      "scmp-b881f299c268",
+      "ap-db086a276f54",
+      "kyivindependent-ba774b5b1807"
     ],
     "sourceKeys": [
-      "reuters",
-      "bbc",
-      "scmp",
-      "kyivindependent",
-      "tass"
-    ],
-    "coverageCount": 5,
-    "divergenceScore": 0.78,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "defense"
-    ],
-    "updatedAt": "2026-12-11T19:33:23.000Z"
-  },
-  {
-    "id": "cluster-259ea382c6c2d42c",
-    "slug": "kushner-says-considerable-work-left-to-end-ukraine-war",
-    "title": "Ukraine og Rusland: krig",
-    "summary": "6 kilder dækker denne historie: Al Jazeera, BBC, TASS, Reuters, SCMP, Kyiv Independent. Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "aljazeera-b31e0bf12848",
-      "bbc-d09dec584159",
-      "tass-f543493500f9",
-      "reuters-02db2c007ed6",
-      "scmp-5b38d8bcc2f9",
-      "kyivindependent-bfbbdbb960db"
-    ],
-    "sourceKeys": [
-      "aljazeera",
-      "bbc",
       "tass",
       "reuters",
+      "aljazeera",
       "scmp",
+      "ap",
       "kyivindependent"
     ],
     "coverageCount": 6,
-    "divergenceScore": 0.86,
+    "divergenceScore": 0.91,
     "divergenceLevel": "high",
     "divergenceLabel": "Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
       "conflict",
-      "diplomacy",
-      "usa",
       "defense",
+      "sanctions",
+      "eu",
       "middle-east"
     ],
-    "updatedAt": "2026-12-11T19:25:49.000Z"
+    "updatedAt": "2026-12-11T18:44:36.000Z"
   },
   {
-    "id": "cluster-ee9520ea3d4d3aff",
-    "slug": "us-trade-chief-accuses-china-allies-of-distorting-trade-ahea",
-    "title": "Rusland og Kina: sanktioner",
-    "summary": "4 kilder dækker denne historie: SCMP, TASS, Reuters, Al Jazeera. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "id": "cluster-44e935d4c964eda4",
+    "slug": "ioc-head-coventry-asks-eu-s-chief-ursula-von-der-leyen-to-ex",
+    "title": "Ukraine og Rusland: sanktioner",
+    "summary": "5 kilder dækker denne historie: TASS, Reuters, Al Jazeera, SCMP, Kyiv Independent. Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
-      "scmp-d4c4ac09c5e9",
       "tass-12a131e668a0",
-      "reuters-eaba6a1acf0e",
-      "aljazeera-6b74327b02ea"
-    ],
-    "sourceKeys": [
-      "scmp",
-      "tass",
-      "reuters",
-      "aljazeera"
-    ],
-    "coverageCount": 4,
-    "divergenceScore": 0.94,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "conflict",
-      "diplomacy",
-      "china",
-      "usa",
-      "geopolitics",
-      "trade"
-    ],
-    "updatedAt": "2026-12-11T18:59:20.000Z"
-  },
-  {
-    "id": "cluster-033ea5748f632316",
-    "slug": "putin-proposes-new-year-holiday-and-christmas-ceasefires-kre",
-    "title": "Ukraine og Rusland: atomprogram",
-    "summary": "7 kilder dækker denne historie: TASS, Reuters, Al Jazeera, BBC, SCMP, AP, Kyiv Independent. Markant divergens: 7 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "tass-9b6db37a8388",
-      "reuters-c1fbcd1bad3c",
-      "aljazeera-8dc9acb9d96a",
-      "bbc-1404fd252895",
-      "scmp-b881f299c268",
-      "ap-db086a276f54",
+      "reuters-4283d655d0c8",
+      "aljazeera-6b74327b02ea",
+      "scmp-3462dc838cc9",
       "kyivindependent-8e5cecdd1c28"
     ],
     "sourceKeys": [
       "tass",
       "reuters",
       "aljazeera",
-      "bbc",
       "scmp",
-      "ap",
       "kyivindependent"
     ],
-    "coverageCount": 7,
-    "divergenceScore": 0.94,
+    "coverageCount": 5,
+    "divergenceScore": 0.96,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 7 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
+      "sanctions",
       "conflict",
-      "defense",
+      "energy",
       "middle-east",
-      "iran",
-      "usa"
+      "china"
     ],
-    "updatedAt": "2026-12-11T18:44:36.000Z"
+    "updatedAt": "2026-12-11T18:29:50.000Z"
   },
   {
-    "id": "cluster-ece164f745bf0be2",
+    "id": "cluster-29c54d882b734f10",
     "slug": "interest-growing-worldwide-in-russian-unmanned-systems-rosob",
-    "title": "Ukraine og Rusland: angreb",
+    "title": "Rusland og Kina: droneangreb",
     "summary": "5 kilder dækker denne historie: TASS, Reuters, Al Jazeera, Kyiv Independent, SCMP. Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-8425c9053be8",
       "reuters-abb984cf3257",
       "aljazeera-cc375eeed747",
-      "kyivindependent-2a5dd542f5a6",
+      "kyivindependent-d4ea8eeb42aa",
       "scmp-106bbf73f6bc"
     ],
     "sourceKeys": [
@@ -252,7 +735,7 @@
       "scmp"
     ],
     "coverageCount": 5,
-    "divergenceScore": 0.93,
+    "divergenceScore": 0.96,
     "divergenceLevel": "high",
     "divergenceLabel": "Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
@@ -266,69 +749,14 @@
     "updatedAt": "2026-12-11T18:23:57.000Z"
   },
   {
-    "id": "cluster-fd6c826543c20d23",
-    "slug": "putin-promised-firm-response-if-threats-to-kaliningrad-regio",
-    "title": "Rusland, Putin, Tyrkiet",
-    "summary": "4 kilder dækker denne historie: TASS, Reuters, SCMP, BBC. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "tass-8d2e5e1bdda9",
-      "reuters-56a6a1ee03aa",
-      "scmp-3462dc838cc9",
-      "bbc-011f9f77790a"
-    ],
-    "sourceKeys": [
-      "tass",
-      "reuters",
-      "scmp",
-      "bbc"
-    ],
-    "coverageCount": 4,
-    "divergenceScore": 0.86,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "defense",
-      "trade",
-      "china",
-      "geopolitics"
-    ],
-    "updatedAt": "2026-12-11T18:18:47.000Z"
-  },
-  {
-    "id": "cluster-e425faf439e270bc",
-    "slug": "russia-s-gdp-reached-734-7-bln-in-q3-2026-statistics",
-    "title": "Ukraine og Rusland: angreb",
-    "summary": "2 kilder dækker denne historie: TASS, Reuters. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "tass-a21831a0619c",
-      "reuters-4283d655d0c8"
-    ],
-    "sourceKeys": [
-      "tass",
-      "reuters"
-    ],
-    "coverageCount": 2,
-    "divergenceScore": 0.77,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "energy"
-    ],
-    "updatedAt": "2026-12-11T18:12:49.000Z"
-  },
-  {
-    "id": "cluster-5306a89e6a4f26d3",
+    "id": "cluster-5157effc117679f4",
     "slug": "putin-says-he-holds-conversation-with-trump",
-    "title": "Ukraine og Rusland: krig",
+    "title": "Kina og Indien: handel",
     "summary": "5 kilder dækker denne historie: TASS, Al Jazeera, Reuters, SCMP, BBC. Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-4535e872e310",
       "aljazeera-c076648a24b7",
-      "reuters-ad4b7dcbcfd7",
+      "reuters-c1fbcd1bad3c",
       "scmp-785a533dbb2b",
       "bbc-4522dd864b82"
     ],
@@ -340,7 +768,7 @@
       "bbc"
     ],
     "coverageCount": 5,
-    "divergenceScore": 0.95,
+    "divergenceScore": 0.96,
     "divergenceLevel": "high",
     "divergenceLabel": "Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
@@ -349,27 +777,29 @@
       "diplomacy",
       "china",
       "trade",
-      "conflict"
+      "middle-east"
     ],
     "updatedAt": "2026-12-11T18:10:15.000Z"
   },
   {
-    "id": "cluster-d2e879af7f5352d2",
+    "id": "cluster-05dd5f590f87715a",
     "slug": "trump-immediately-supports-putin-s-ceasefire-proposal-kremli",
-    "title": "Israel og Gaza: våbenhvile",
-    "summary": "2 kilder dækker denne historie: TASS, Al Jazeera. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "title": "Iran og Israel: våbenhvile",
+    "summary": "3 kilder dækker denne historie: TASS, Reuters, Al Jazeera. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-a6d70dfb2603",
+      "reuters-0e48d9083483",
       "aljazeera-d3b476dc89fa"
     ],
     "sourceKeys": [
       "tass",
+      "reuters",
       "aljazeera"
     ],
-    "coverageCount": 2,
-    "divergenceScore": 0.84,
+    "coverageCount": 3,
+    "divergenceScore": 0.89,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
       "diplomacy",
@@ -381,72 +811,135 @@
     "updatedAt": "2026-12-11T18:08:57.000Z"
   },
   {
-    "id": "cluster-2ce60334dab478a6",
+    "id": "cluster-0110879fb72a1543",
+    "slug": "ukraine-cannot-issue-new-debt-without-risking-imf-sustainabi",
+    "title": "Ukraine og Rusland: våbenhvile",
+    "summary": "4 kilder dækker denne historie: Reuters, TASS, Kyiv Independent, Al Jazeera. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "reuters-6d679a52c8c5",
+      "tass-f543493500f9",
+      "kyivindependent-bfbbdbb960db",
+      "aljazeera-97b6317ee063"
+    ],
+    "sourceKeys": [
+      "reuters",
+      "tass",
+      "kyivindependent",
+      "aljazeera"
+    ],
+    "coverageCount": 4,
+    "divergenceScore": 0.87,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "usa",
+      "conflict",
+      "defense",
+      "energy",
+      "middle-east"
+    ],
+    "updatedAt": "2026-12-11T18:03:35.000Z"
+  },
+  {
+    "id": "cluster-353f584e0d42dbd7",
+    "slug": "putin-presented-trump-with-objective-picture-of-special-mili",
+    "title": "Rusland, Israel, Putin",
+    "summary": "2 kilder dækker denne historie: TASS, Reuters. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "tass-5b91824b7958",
+      "reuters-8d7398910ffc"
+    ],
+    "sourceKeys": [
+      "tass",
+      "reuters"
+    ],
+    "coverageCount": 2,
+    "divergenceScore": 0.84,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "usa",
+      "defense",
+      "energy",
+      "middle-east"
+    ],
+    "updatedAt": "2026-12-11T18:01:28.000Z"
+  },
+  {
+    "id": "cluster-1f29c97a166ed254",
     "slug": "putin-assesses-transcript-of-macron-burnham-talk-for-trump-k",
     "title": "Ukraine og Kina: krig",
-    "summary": "4 kilder dækker denne historie: TASS, SCMP, Al Jazeera, Kyiv Independent. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "summary": "5 kilder dækker denne historie: TASS, SCMP, Reuters, Al Jazeera, Kyiv Independent. Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-4c831fc82de5",
       "scmp-a10dea97c43b",
+      "reuters-eaba6a1acf0e",
       "aljazeera-7fff5fabf2e2",
       "kyivindependent-50ecdfa64732"
     ],
     "sourceKeys": [
       "tass",
       "scmp",
+      "reuters",
       "aljazeera",
       "kyivindependent"
     ],
-    "coverageCount": 4,
-    "divergenceScore": 0.84,
+    "coverageCount": 5,
+    "divergenceScore": 0.89,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
       "usa",
       "china",
+      "geopolitics",
       "conflict",
       "defense"
     ],
     "updatedAt": "2026-12-11T17:59:33.000Z"
   },
   {
-    "id": "cluster-776ba6524d7200d2",
+    "id": "cluster-87767a32738765b1",
     "slug": "trump-announced-decision-to-release-russian-reporter-akinche",
-    "title": "Rusland og Kina: forhandlinger",
-    "summary": "3 kilder dækker denne historie: TASS, Reuters, SCMP. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "title": "Ukraine og Rusland: krig",
+    "summary": "4 kilder dækker denne historie: TASS, Reuters, SCMP, BBC. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-602ffd95052c",
-      "reuters-a6bdb240bef5",
-      "scmp-d6ee063f5b1c"
+      "reuters-ad4b7dcbcfd7",
+      "scmp-d6ee063f5b1c",
+      "bbc-d09dec584159"
     ],
     "sourceKeys": [
       "tass",
       "reuters",
-      "scmp"
+      "scmp",
+      "bbc"
     ],
-    "coverageCount": 3,
-    "divergenceScore": 0.86,
+    "coverageCount": 4,
+    "divergenceScore": 0.9,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
       "usa",
+      "conflict",
       "diplomacy",
       "energy",
-      "china",
-      "north-korea"
+      "china"
     ],
     "updatedAt": "2026-12-11T17:43:09.000Z"
   },
   {
-    "id": "cluster-afb2ad5725e866f0",
+    "id": "cluster-3a8dbaa605ea1bf6",
     "slug": "fifa-approves-seven-russian-refs-to-officiate-matches-in-202",
-    "title": "Rusland og Kina: angreb",
+    "title": "Ukraine, Rusland, Kina",
     "summary": "3 kilder dækker denne historie: TASS, Reuters, SCMP. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-50e05a7e8ed8",
-      "reuters-bfbcb23c3d6c",
+      "reuters-eafc3251601a",
       "scmp-f78325792192"
     ],
     "sourceKeys": [
@@ -460,143 +953,94 @@
     "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
-      "conflict",
+      "defense",
       "china",
       "africa"
     ],
     "updatedAt": "2026-12-11T17:32:24.000Z"
   },
   {
-    "id": "cluster-82002cc08b02a6ea",
+    "id": "cluster-e3e47917922f33de",
     "slug": "expansion-of-conflict-to-baltic-region-depends-on-russia-s-r",
     "title": "Ukraine og Rusland: droneangreb",
-    "summary": "4 kilder dækker denne historie: TASS, Reuters, Kyiv Independent, SCMP. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "summary": "3 kilder dækker denne historie: TASS, Reuters, Kyiv Independent. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-c4adb72991b4",
       "reuters-b4f182560d8f",
-      "kyivindependent-42bcd20a2716",
-      "scmp-4a98bcae718c"
+      "kyivindependent-42bcd20a2716"
     ],
     "sourceKeys": [
       "tass",
       "reuters",
-      "kyivindependent",
-      "scmp"
+      "kyivindependent"
     ],
-    "coverageCount": 4,
-    "divergenceScore": 0.83,
+    "coverageCount": 3,
+    "divergenceScore": 0.69,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
-      "conflict",
-      "energy",
-      "china",
-      "eu"
+      "conflict"
     ],
     "updatedAt": "2026-12-11T17:03:44.000Z"
   },
   {
-    "id": "cluster-3994d2c2ec0ba30e",
+    "id": "cluster-057cd352d8819ae6",
     "slug": "russian-bobsledders-skeleton-racers-granted-entry-visas-for-",
     "title": "Rusland og Kina: krig",
-    "summary": "3 kilder dækker denne historie: TASS, SCMP, Kyiv Independent. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "summary": "4 kilder dækker denne historie: TASS, Reuters, SCMP, Kyiv Independent. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-83ab6fb43846",
+      "reuters-13a53d106f64",
       "scmp-ffcdc8103f3b",
       "kyivindependent-5466d497c562"
     ],
     "sourceKeys": [
       "tass",
+      "reuters",
       "scmp",
       "kyivindependent"
     ],
-    "coverageCount": 3,
-    "divergenceScore": 0.87,
+    "coverageCount": 4,
+    "divergenceScore": 0.93,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
       "eu",
-      "conflict",
-      "china",
-      "defense",
-      "trade"
+      "energy",
+      "trade",
+      "nuclear",
+      "conflict"
     ],
     "updatedAt": "2026-12-11T17:00:06.000Z"
   },
   {
-    "id": "cluster-17ced105d811274d",
-    "slug": "lower-house-speaker-calls-ban-on-dialogue-with-russia-to-pre",
-    "title": "Rusland, Israel",
-    "summary": "2 kilder dækker denne historie: TASS, Al Jazeera. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "id": "cluster-792b4d2d2c7d666a",
+    "slug": "human-rights-council-asks-putin-to-pardon-convicted-seriousl",
+    "title": "Rusland, Kina, Putin",
+    "summary": "4 kilder dækker denne historie: TASS, Reuters, BBC, SCMP. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
-      "tass-d370a408b5ed",
-      "aljazeera-97b6317ee063"
+      "tass-45e80676296d",
+      "reuters-b642a469cca3",
+      "bbc-011f9f77790a",
+      "scmp-c1489b13812e"
     ],
     "sourceKeys": [
       "tass",
-      "aljazeera"
-    ],
-    "coverageCount": 2,
-    "divergenceScore": 0.84,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "ukraine-russia",
-      "energy",
-      "sanctions",
-      "middle-east"
-    ],
-    "updatedAt": "2026-12-11T16:50:16.000Z"
-  },
-  {
-    "id": "cluster-39762cb93fde1158",
-    "slug": "brigadier-general-two-other-ukrainian-officers-killed-in-kyi",
-    "title": "Rusland: atomprogram",
-    "summary": "2 kilder dækker denne historie: Reuters, Kyiv Independent. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "reuters-bedb6d0862fa",
-      "kyivindependent-b8072dfe56b7"
-    ],
-    "sourceKeys": [
       "reuters",
-      "kyivindependent"
+      "bbc",
+      "scmp"
     ],
-    "coverageCount": 2,
-    "divergenceScore": 0.76,
+    "coverageCount": 4,
+    "divergenceScore": 0.74,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
-      "conflict",
-      "energy",
-      "defense",
-      "nuclear"
-    ],
-    "updatedAt": "2026-12-11T16:30:17.000Z"
-  },
-  {
-    "id": "cluster-671b35298f2aab14",
-    "slug": "police-arrest-man-over-unauthorised-uk-atm-withdrawals-from-",
-    "title": "Kina",
-    "summary": "2 kilder dækker denne historie: SCMP, BBC. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "scmp-c1489b13812e",
-      "bbc-53b1e2d87ee2"
-    ],
-    "sourceKeys": [
-      "scmp",
-      "bbc"
-    ],
-    "coverageCount": 2,
-    "divergenceScore": 0.63,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
       "china"
     ],
-    "updatedAt": "2026-12-11T11:49:35.000Z"
+    "updatedAt": "2026-12-11T16:58:22.000Z"
   },
   {
     "id": "cluster-aee3aeb13effaa95",
@@ -648,26 +1092,34 @@
     "updatedAt": "2026-12-11T10:30:09.000Z"
   },
   {
-    "id": "cluster-c00a7637019751f5",
-    "slug": "people-killed-by-car-explosion-in-kyiv-mayor-says-reuters",
-    "title": "People killed by car explosion in Kyiv, mayor says - Reuters",
-    "summary": "2 kilder dækker denne historie: Reuters, Kyiv Independent. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "id": "cluster-764c3b3d51168037",
+    "slug": "us-house-backs-resolution-seeking-to-end-iran-war-reuters",
+    "title": "Ukraine og Rusland: krig",
+    "summary": "4 kilder dækker denne historie: Reuters, Al Jazeera, SCMP, Kyiv Independent. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
-      "reuters-b642a469cca3",
-      "kyivindependent-0acd090b7758"
+      "reuters-02db2c007ed6",
+      "aljazeera-45496e56e5f3",
+      "scmp-5b38d8bcc2f9",
+      "kyivindependent-07994118a640"
     ],
     "sourceKeys": [
       "reuters",
+      "aljazeera",
+      "scmp",
       "kyivindependent"
     ],
-    "coverageCount": 2,
-    "divergenceScore": 0.61,
+    "coverageCount": 4,
+    "divergenceScore": 0.82,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
-      "ukraine-russia"
+      "conflict",
+      "middle-east",
+      "iran",
+      "ukraine-russia",
+      "geopolitics"
     ],
-    "updatedAt": "2026-12-11T10:28:39.000Z"
+    "updatedAt": "2026-12-11T07:54:59.000Z"
   },
   {
     "id": "cluster-6c7194c72bd26de1",
@@ -705,6 +1157,78 @@
     "updatedAt": "2026-12-11T00:12:22.000Z"
   },
   {
+    "id": "cluster-c34d65e70a040585",
+    "slug": "putin-says-russia-will-strengthen-economic-and-military-resi",
+    "title": "Ukraine og Rusland: angreb",
+    "summary": "7 kilder dækker denne historie: Reuters, AP, TASS, Al Jazeera, Kyiv Independent, BBC, SCMP. Markant divergens: 7 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "reuters-56a6a1ee03aa",
+      "ap-fbd75bc51a51",
+      "tass-101348bdaa8c",
+      "aljazeera-6c483c0ae2e5",
+      "kyivindependent-b8072dfe56b7",
+      "bbc-0ed198983b7d",
+      "scmp-281c7927865d"
+    ],
+    "sourceKeys": [
+      "reuters",
+      "ap",
+      "tass",
+      "aljazeera",
+      "kyivindependent",
+      "bbc",
+      "scmp"
+    ],
+    "coverageCount": 7,
+    "divergenceScore": 0.94,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 7 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "defense",
+      "trade",
+      "eu",
+      "middle-east"
+    ],
+    "updatedAt": "2026-12-10T23:43:43.000Z"
+  },
+  {
+    "id": "cluster-8509fb77e69f75e5",
+    "slug": "nearly-half-of-wounded-ukrainian-soldiers-return-to-service-",
+    "title": "Rusland og Kina: angreb",
+    "summary": "6 kilder dækker denne historie: Kyiv Independent, Reuters, BBC, TASS, Al Jazeera, SCMP. Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "kyivindependent-0acd090b7758",
+      "reuters-66c7ffcdb14d",
+      "bbc-1178ce5bc27c",
+      "tass-2f6d5b7b1761",
+      "aljazeera-2f133d8e1199",
+      "scmp-73d9eaf9122d"
+    ],
+    "sourceKeys": [
+      "kyivindependent",
+      "reuters",
+      "bbc",
+      "tass",
+      "aljazeera",
+      "scmp"
+    ],
+    "coverageCount": 6,
+    "divergenceScore": 0.89,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "geopolitics",
+      "sanctions",
+      "middle-east",
+      "china"
+    ],
+    "updatedAt": "2026-12-10T22:52:55.000Z"
+  },
+  {
     "id": "cluster-dfa6393b9c0c6d0d",
     "slug": "watch-eisenkot-is-israel-s-new-pm-so-what-now-for-netanyahu",
     "title": "Indien og Israel: protester",
@@ -740,88 +1264,75 @@
     "updatedAt": "2026-12-10T22:12:55.000Z"
   },
   {
-    "id": "cluster-e4546ca624cd76b0",
-    "slug": "steve-rosenberg-putin-puts-on-relaxed-front-during-annual-ph",
-    "title": "Ukraine og Rusland: krig",
-    "summary": "6 kilder dækker denne historie: BBC, Reuters, TASS, Al Jazeera, Kyiv Independent, SCMP. Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "id": "cluster-d6d4c0f69223b2b8",
+    "slug": "us-south-korea-agree-to-restart-nuclear-fuel-submarine-talks",
+    "title": "Ukraine og Iran: forhandlinger",
+    "summary": "3 kilder dækker denne historie: Reuters, Al Jazeera, TASS. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
-      "bbc-0ed198983b7d",
-      "reuters-a0296cdef597",
-      "tass-c68039e4f1f3",
-      "aljazeera-7ff918b2add7",
-      "kyivindependent-07994118a640",
-      "scmp-73d9eaf9122d"
+      "reuters-fd0237484ac9",
+      "aljazeera-40c4a48b3a2d",
+      "tass-8e96bfb53086"
     ],
     "sourceKeys": [
-      "bbc",
       "reuters",
-      "tass",
       "aljazeera",
-      "kyivindependent",
-      "scmp"
+      "tass"
     ],
-    "coverageCount": 6,
-    "divergenceScore": 0.94,
+    "coverageCount": 3,
+    "divergenceScore": 0.89,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
-      "ukraine-russia",
       "diplomacy",
-      "conflict",
+      "energy",
+      "nuclear",
+      "ukraine-russia",
       "eu",
-      "middle-east",
-      "iran"
+      "middle-east"
     ],
-    "updatedAt": "2026-12-10T21:37:53.000Z"
+    "updatedAt": "2026-12-10T20:42:43.000Z"
   },
   {
-    "id": "cluster-3e6a5596d4c45cb8",
-    "slug": "ukrainian-strike-on-russian-city-of-taganrog-kills-14-author",
+    "id": "cluster-5052aacb3f8141b8",
+    "slug": "eu-to-sanction-3-iranians-entity-over-french-supermarket-cyb",
     "title": "Ukraine og Rusland: angreb",
-    "summary": "7 kilder dækker denne historie: BBC, Al Jazeera, Reuters, TASS, Kyiv Independent, AP, SCMP. Markant divergens: 7 kilder framer historien væsentligt forskelligt.",
+    "summary": "4 kilder dækker denne historie: Reuters, TASS, SCMP, Kyiv Independent. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
-      "bbc-1178ce5bc27c",
-      "aljazeera-7dda3141c2e1",
-      "reuters-66c7ffcdb14d",
+      "reuters-803deb89d32e",
       "tass-1aa8cd8f5df0",
-      "kyivindependent-942cdedb1844",
-      "ap-bd8317166ba1",
-      "scmp-281c7927865d"
+      "scmp-b734a0c6d28a",
+      "kyivindependent-4572bbbab87b"
     ],
     "sourceKeys": [
-      "bbc",
-      "aljazeera",
       "reuters",
       "tass",
-      "kyivindependent",
-      "ap",
-      "scmp"
+      "scmp",
+      "kyivindependent"
     ],
-    "coverageCount": 7,
-    "divergenceScore": 0.86,
+    "coverageCount": 4,
+    "divergenceScore": 0.93,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 7 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
-      "ukraine-russia",
       "conflict",
       "diplomacy",
-      "eu",
-      "defense",
-      "china"
+      "sanctions",
+      "middle-east",
+      "iran",
+      "eu"
     ],
-    "updatedAt": "2026-12-10T19:23:11.000Z"
+    "updatedAt": "2026-12-10T19:54:21.000Z"
   },
   {
-    "id": "cluster-990c0a6d81a2a0c6",
+    "id": "cluster-bd53d507c906d71a",
     "slug": "eaeu-creates-conditions-for-companies-to-enter-foreign-marke",
     "title": "Ukraine og Rusland: krig",
-    "summary": "6 kilder dækker denne historie: TASS, BBC, SCMP, Al Jazeera, AP, Reuters. Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "summary": "5 kilder dækker denne historie: TASS, BBC, SCMP, Al Jazeera, Reuters. Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-e939c33a799c",
       "bbc-4e0a54ff9c68",
       "scmp-c69db62a21b7",
-      "aljazeera-40c4a48b3a2d",
-      "ap-fbd75bc51a51",
+      "aljazeera-7ff918b2add7",
       "reuters-1fd5f864b1d5"
     ],
     "sourceKeys": [
@@ -829,77 +1340,74 @@
       "bbc",
       "scmp",
       "aljazeera",
-      "ap",
       "reuters"
     ],
-    "coverageCount": 6,
-    "divergenceScore": 0.87,
+    "coverageCount": 5,
+    "divergenceScore": 0.95,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "diplomacy",
       "india",
       "trade",
       "sanctions",
       "eu",
-      "ukraine-russia"
+      "conflict"
     ],
     "updatedAt": "2026-12-10T18:57:58.000Z"
   },
   {
-    "id": "cluster-0c09432d65194d50",
+    "id": "cluster-98a123e2d009b983",
     "slug": "novak-identifies-biggest-challenge-for-opec-over-past-decade",
     "title": "Ukraine og Rusland: angreb",
-    "summary": "5 kilder dækker denne historie: TASS, Kyiv Independent, SCMP, Al Jazeera, BBC. Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
+    "summary": "5 kilder dækker denne historie: TASS, SCMP, Al Jazeera, BBC, Kyiv Independent. Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-93890a9de447",
-      "kyivindependent-4572bbbab87b",
-      "scmp-b734a0c6d28a",
+      "scmp-0771663ccffd",
       "aljazeera-6843598b07c2",
-      "bbc-372d4db90c2c"
+      "bbc-372d4db90c2c",
+      "kyivindependent-82b290fc4bfd"
     ],
     "sourceKeys": [
       "tass",
-      "kyivindependent",
       "scmp",
       "aljazeera",
-      "bbc"
+      "bbc",
+      "kyivindependent"
     ],
     "coverageCount": 5,
-    "divergenceScore": 0.88,
+    "divergenceScore": 0.93,
     "divergenceLevel": "high",
     "divergenceLabel": "Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
       "conflict",
+      "sanctions",
       "china",
       "usa",
-      "defense",
-      "middle-east"
+      "defense"
     ],
     "updatedAt": "2026-12-10T18:48:38.000Z"
   },
   {
-    "id": "cluster-5f1584fb62951e6c",
+    "id": "cluster-d69a0ed7199c6dfb",
     "slug": "bitcoin-and-ethereum-decline",
-    "title": "Kina og Iran: krig",
-    "summary": "4 kilder dækker denne historie: TASS, Reuters, BBC, Al Jazeera. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "title": "Kina og NATO: atomprogram",
+    "summary": "3 kilder dækker denne historie: TASS, Reuters, BBC. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-d64d067baf71",
       "reuters-bc62ab1d20a0",
-      "bbc-29b07a9029c8",
-      "aljazeera-45496e56e5f3"
+      "bbc-29b07a9029c8"
     ],
     "sourceKeys": [
       "tass",
       "reuters",
-      "bbc",
-      "aljazeera"
+      "bbc"
     ],
-    "coverageCount": 4,
-    "divergenceScore": 0.93,
+    "coverageCount": 3,
+    "divergenceScore": 0.88,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
       "diplomacy",
@@ -911,15 +1419,16 @@
     "updatedAt": "2026-12-10T18:37:48.000Z"
   },
   {
-    "id": "cluster-49d8ccf8c01e8db6",
+    "id": "cluster-da6df4b23217fb66",
     "slug": "us-bloggers-who-moved-to-russia-make-documentary-about-women",
-    "title": "Rusland og Kina: krig",
-    "summary": "6 kilder dækker denne historie: TASS, Kyiv Independent, BBC, Reuters, SCMP, AP. Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "title": "Ukraine og Rusland: krig",
+    "summary": "7 kilder dækker denne historie: TASS, Kyiv Independent, BBC, Reuters, Al Jazeera, SCMP, AP. Markant divergens: 7 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-6abe3eb828f9",
       "kyivindependent-d9c630d080e2",
       "bbc-018934fe10bb",
       "reuters-baa989e52b33",
+      "aljazeera-7dda3141c2e1",
       "scmp-132f444ce7b4",
       "ap-92feb403469e"
     ],
@@ -928,13 +1437,14 @@
       "kyivindependent",
       "bbc",
       "reuters",
+      "aljazeera",
       "scmp",
       "ap"
     ],
-    "coverageCount": 6,
-    "divergenceScore": 0.82,
+    "coverageCount": 7,
+    "divergenceScore": 0.8,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 7 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
       "conflict",
@@ -973,30 +1483,30 @@
     "updatedAt": "2026-12-10T18:20:14.000Z"
   },
   {
-    "id": "cluster-a35146502479189f",
+    "id": "cluster-182fbe09c8b223fb",
     "slug": "yashar-party-leader-vows-to-put-israel-on-better-path-begin-",
-    "title": "Israel og Trump: angreb",
-    "summary": "4 kilder dækker denne historie: TASS, Al Jazeera, SCMP, BBC. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "title": "Ukraine og Rusland: krig",
+    "summary": "4 kilder dækker denne historie: TASS, SCMP, BBC, Reuters. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-804ddbee2560",
-      "aljazeera-6c483c0ae2e5",
       "scmp-8f8272d88411",
-      "bbc-3b054753dc36"
+      "bbc-3b054753dc36",
+      "reuters-a0296cdef597"
     ],
     "sourceKeys": [
       "tass",
-      "aljazeera",
       "scmp",
-      "bbc"
+      "bbc",
+      "reuters"
     ],
     "coverageCount": 4,
-    "divergenceScore": 0.73,
+    "divergenceScore": 0.74,
     "divergenceLevel": "high",
     "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "middle-east",
-      "usa",
-      "conflict"
+      "conflict",
+      "ukraine-russia"
     ],
     "updatedAt": "2026-12-10T18:11:51.000Z"
   },
@@ -1027,18 +1537,18 @@
     "updatedAt": "2026-12-10T18:00:40.000Z"
   },
   {
-    "id": "cluster-287f9a61b845666a",
+    "id": "cluster-f2bad2c549ab5be6",
     "slug": "telecom-data-reveals-who-called-texted-putin-s-direct-line",
-    "title": "Rusland og Kina: krig",
-    "summary": "3 kilder dækker denne historie: TASS, SCMP, Al Jazeera. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "title": "Rusland og Iran: krig",
+    "summary": "3 kilder dækker denne historie: TASS, Reuters, Al Jazeera. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-14a76f6f8557",
-      "scmp-0771663ccffd",
+      "reuters-a6bdb240bef5",
       "aljazeera-9aef030527f4"
     ],
     "sourceKeys": [
       "tass",
-      "scmp",
+      "reuters",
       "aljazeera"
     ],
     "coverageCount": 3,
@@ -1047,149 +1557,122 @@
     "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
-      "conflict",
-      "sanctions",
-      "china",
       "usa",
-      "middle-east"
+      "conflict",
+      "middle-east",
+      "iran",
+      "defense"
     ],
     "updatedAt": "2026-12-10T17:55:06.000Z"
   },
   {
-    "id": "cluster-a6a7eb8e512764d7",
-    "slug": "bank-of-russia-to-assess-possibility-of-lowering-4-inflation",
-    "title": "Rusland",
-    "summary": "2 kilder dækker denne historie: TASS, Reuters. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "id": "cluster-dd7ed35e0ba1e7c7",
+    "slug": "putin-outlines-clear-conditions-for-dialogue-with-europe-exp",
+    "title": "Zelensky og Putin: fredsforhandlinger",
+    "summary": "3 kilder dækker denne historie: TASS, Reuters, Kyiv Independent. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
-      "tass-c42ad35fdb60",
-      "reuters-628958f27248"
-    ],
-    "sourceKeys": [
-      "tass",
-      "reuters"
-    ],
-    "coverageCount": 2,
-    "divergenceScore": 0.71,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "ukraine-russia",
-      "sanctions"
-    ],
-    "updatedAt": "2026-12-10T17:39:51.000Z"
-  },
-  {
-    "id": "cluster-a1c3c523e7f375c2",
-    "slug": "initiative-on-konstantinovka-russia-s-response-to-kiev-s-att",
-    "title": "Rusland og Putin: angreb",
-    "summary": "2 kilder dækker denne historie: TASS, Reuters. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "tass-101348bdaa8c",
-      "reuters-188ecf83fdb7"
-    ],
-    "sourceKeys": [
-      "tass",
-      "reuters"
-    ],
-    "coverageCount": 2,
-    "divergenceScore": 0.83,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "energy",
-      "defense",
-      "nuclear"
-    ],
-    "updatedAt": "2026-12-10T17:38:23.000Z"
-  },
-  {
-    "id": "cluster-7b837f7f3441f0a8",
-    "slug": "russian-envoy-says-finland-joined-nato-amid-revanchist-plans",
-    "title": "Rusland og NATO: angreb",
-    "summary": "3 kilder dækker denne historie: TASS, Al Jazeera, BBC. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "tass-2f6d5b7b1761",
-      "aljazeera-2f133d8e1199",
-      "bbc-30168ee06bd8"
-    ],
-    "sourceKeys": [
-      "tass",
-      "aljazeera",
-      "bbc"
-    ],
-    "coverageCount": 3,
-    "divergenceScore": 0.88,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "ukraine-russia",
-      "geopolitics",
-      "sanctions",
-      "middle-east",
-      "conflict",
-      "climate"
-    ],
-    "updatedAt": "2026-12-10T17:28:02.000Z"
-  },
-  {
-    "id": "cluster-eb104c130ef539bd",
-    "slug": "trump-says-iran-desperate-to-make-deal-but-us-won-t-budge-on",
-    "title": "Iran og Trump: krig",
-    "summary": "3 kilder dækker denne historie: TASS, Al Jazeera, Reuters. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "tass-8e96bfb53086",
-      "aljazeera-ca53e9210f24",
-      "reuters-1104c7c47749"
-    ],
-    "sourceKeys": [
-      "tass",
-      "aljazeera",
-      "reuters"
-    ],
-    "coverageCount": 3,
-    "divergenceScore": 0.88,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "energy",
-      "middle-east",
-      "iran",
-      "usa",
-      "defense",
-      "nuclear"
-    ],
-    "updatedAt": "2026-12-10T16:57:33.000Z"
-  },
-  {
-    "id": "cluster-b2dd85130327979b",
-    "slug": "eu-summit-drops-additional-ukraine-funding-from-december-age",
-    "title": "Ukraine og Israel: topmøde",
-    "summary": "4 kilder dækker denne historie: TASS, Reuters, Al Jazeera, Kyiv Independent. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "tass-1d9cecace428",
-      "reuters-eafc3251601a",
-      "aljazeera-851121738f0e",
-      "kyivindependent-82b290fc4bfd"
+      "tass-c68039e4f1f3",
+      "reuters-3fb2a3344960",
+      "kyivindependent-e18beda6f7c6"
     ],
     "sourceKeys": [
       "tass",
       "reuters",
-      "aljazeera",
       "kyivindependent"
     ],
-    "coverageCount": 4,
-    "divergenceScore": 0.93,
+    "coverageCount": 3,
+    "divergenceScore": 0.8,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
       "diplomacy",
       "eu",
-      "defense",
+      "sanctions"
+    ],
+    "updatedAt": "2026-12-10T17:42:26.000Z"
+  },
+  {
+    "id": "cluster-d4e15f5144ef0959",
+    "slug": "bank-of-russia-to-assess-possibility-of-lowering-4-inflation",
+    "title": "Rusland: angreb",
+    "summary": "3 kilder dækker denne historie: TASS, Kyiv Independent, Reuters. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "tass-c42ad35fdb60",
+      "kyivindependent-942cdedb1844",
+      "reuters-628958f27248"
+    ],
+    "sourceKeys": [
+      "tass",
+      "kyivindependent",
+      "reuters"
+    ],
+    "coverageCount": 3,
+    "divergenceScore": 0.75,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "sanctions",
+      "conflict"
+    ],
+    "updatedAt": "2026-12-10T17:39:51.000Z"
+  },
+  {
+    "id": "cluster-a5e1e3ccb2aece1a",
+    "slug": "russian-stock-market-closes-with-growing-main-indices",
+    "title": "Rusland og Iran: atomprogram",
+    "summary": "3 kilder dækker denne historie: TASS, Al Jazeera, Reuters. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "tass-7b0e430f2a0f",
+      "aljazeera-ca53e9210f24",
+      "reuters-188ecf83fdb7"
+    ],
+    "sourceKeys": [
+      "tass",
+      "aljazeera",
+      "reuters"
+    ],
+    "coverageCount": 3,
+    "divergenceScore": 0.89,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "energy",
+      "middle-east",
+      "iran",
       "conflict",
-      "middle-east"
+      "defense"
+    ],
+    "updatedAt": "2026-12-10T16:51:46.000Z"
+  },
+  {
+    "id": "cluster-cf0d4423d98da18a",
+    "slug": "eu-summit-drops-additional-ukraine-funding-from-december-age",
+    "title": "Ukraine og Israel: atomprogram",
+    "summary": "3 kilder dækker denne historie: TASS, Al Jazeera, Reuters. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "tass-1d9cecace428",
+      "aljazeera-851121738f0e",
+      "reuters-01a1de038b16"
+    ],
+    "sourceKeys": [
+      "tass",
+      "aljazeera",
+      "reuters"
+    ],
+    "coverageCount": 3,
+    "divergenceScore": 0.87,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "diplomacy",
+      "eu",
+      "conflict",
+      "middle-east",
+      "usa"
     ],
     "updatedAt": "2026-12-10T16:46:56.000Z"
   },
@@ -1248,37 +1731,67 @@
     "updatedAt": "2026-12-10T16:23:01.000Z"
   },
   {
-    "id": "cluster-2adeff891777a863",
-    "slug": "japan-protests-after-moscow-court-orders-journalist-accused-",
-    "title": "Iran: protester",
-    "summary": "2 kilder dækker denne historie: AP, Reuters. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "id": "cluster-0b5030f217dc3eca",
+    "slug": "japan-deepens-middle-east-oil-ties-despite-iran-war-risks-re",
+    "title": "Iran: krig",
+    "summary": "3 kilder dækker denne historie: Reuters, AP, SCMP. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
+      "reuters-1104c7c47749",
       "ap-b1764dc61161",
-      "reuters-6d5609911faa"
+      "scmp-34deb24a93e4"
     ],
     "sourceKeys": [
+      "reuters",
       "ap",
+      "scmp"
+    ],
+    "coverageCount": 3,
+    "divergenceScore": 0.88,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "conflict",
+      "energy",
+      "middle-east",
+      "iran",
+      "ukraine-russia",
+      "usa"
+    ],
+    "updatedAt": "2026-12-10T09:57:27.000Z"
+  },
+  {
+    "id": "cluster-dba22b2a1dbf037c",
+    "slug": "colombian-president-says-his-helicopter-was-targeted-in-dron",
+    "title": "Rusland: angreb",
+    "summary": "2 kilder dækker denne historie: BBC, Reuters. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "bbc-30168ee06bd8",
+      "reuters-ae3ca76884a5"
+    ],
+    "sourceKeys": [
+      "bbc",
       "reuters"
     ],
     "coverageCount": 2,
-    "divergenceScore": 0.74,
+    "divergenceScore": 0.73,
     "divergenceLevel": "high",
     "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
-      "middle-east",
-      "iran"
+      "conflict",
+      "climate"
     ],
-    "updatedAt": "2026-12-10T07:27:00.000Z"
+    "updatedAt": "2026-12-10T06:07:39.000Z"
   },
   {
-    "id": "cluster-88433b1cc96d2e0d",
+    "id": "cluster-4b4799e0f8ac7cc7",
     "slug": "us-congress-backs-more-money-for-military-drops-plan-for-clo",
     "title": "Ukraine og Rusland: krig",
-    "summary": "6 kilder dækker denne historie: Reuters, Kyiv Independent, BBC, TASS, SCMP, Al Jazeera. Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "summary": "7 kilder dækker denne historie: Reuters, AP, Kyiv Independent, BBC, TASS, SCMP, Al Jazeera. Markant divergens: 7 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "reuters-55eb128b0328",
-      "kyivindependent-e18beda6f7c6",
+      "ap-bd8317166ba1",
+      "kyivindependent-4d7f24e37293",
       "bbc-93d435af5717",
       "tass-d830bb66158e",
       "scmp-46c89feaa83b",
@@ -1286,34 +1799,35 @@
     ],
     "sourceKeys": [
       "reuters",
+      "ap",
       "kyivindependent",
       "bbc",
       "tass",
       "scmp",
       "aljazeera"
     ],
-    "coverageCount": 6,
-    "divergenceScore": 0.88,
+    "coverageCount": 7,
+    "divergenceScore": 0.86,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 7 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "conflict",
       "middle-east",
       "usa",
       "defense",
       "ukraine-russia",
-      "eu"
+      "china"
     ],
     "updatedAt": "2026-12-10T01:38:49.000Z"
   },
   {
-    "id": "cluster-41c8763e6198557f",
+    "id": "cluster-95e7d40b0c03469a",
     "slug": "us-democrats-vowed-to-end-the-iran-war-is-now-their-time-reu",
     "title": "Iran og Zelensky: krig",
-    "summary": "6 kilder dækker denne historie: Reuters, SCMP, Kyiv Independent, Al Jazeera, TASS, BBC. Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "summary": "6 kilder dækker denne historie: Reuters, AP, Kyiv Independent, Al Jazeera, TASS, BBC. Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "reuters-4f0a702a5ee2",
-      "scmp-34deb24a93e4",
+      "ap-817c5f59b1e2",
       "kyivindependent-048a3a9ea883",
       "aljazeera-956a130c3bbf",
       "tass-6466e0fd0a6e",
@@ -1321,71 +1835,73 @@
     ],
     "sourceKeys": [
       "reuters",
-      "scmp",
+      "ap",
       "kyivindependent",
       "aljazeera",
       "tass",
       "bbc"
     ],
     "coverageCount": 6,
-    "divergenceScore": 0.91,
+    "divergenceScore": 0.89,
     "divergenceLevel": "high",
     "divergenceLabel": "Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "conflict",
       "middle-east",
       "iran",
-      "energy",
+      "ukraine-russia",
       "usa",
-      "trade"
+      "geopolitics"
     ],
     "updatedAt": "2026-12-10T00:55:32.000Z"
   },
   {
-    "id": "cluster-533e0668b4db72c5",
+    "id": "cluster-ef21b4c3169ca6db",
     "slug": "japan-firms-see-middle-east-conflict-oil-prices-as-top-risk-",
     "title": "Ukraine, Rusland, Kina",
-    "summary": "4 kilder dækker denne historie: Reuters, Kyiv Independent, TASS, SCMP. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "summary": "5 kilder dækker denne historie: Reuters, AP, Kyiv Independent, TASS, SCMP. Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "reuters-2193fe28a191",
+      "ap-03452792d09f",
       "kyivindependent-7c043e53551b",
       "tass-9592e6e9c3b7",
       "scmp-41586827e6b2"
     ],
     "sourceKeys": [
       "reuters",
+      "ap",
       "kyivindependent",
       "tass",
       "scmp"
     ],
-    "coverageCount": 4,
-    "divergenceScore": 0.93,
+    "coverageCount": 5,
+    "divergenceScore": 0.95,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "conflict",
       "energy",
       "middle-east",
       "ukraine-russia",
-      "geopolitics",
-      "defense"
+      "usa",
+      "geopolitics"
     ],
     "updatedAt": "2026-12-09T23:05:59.000Z"
   },
   {
-    "id": "cluster-3f74265f753317c2",
+    "id": "cluster-238e731d6cc9f53c",
     "slug": "fbi-director-kash-patel-made-unannounced-visit-to-russia-us-",
-    "title": "Rusland: angreb",
-    "summary": "3 kilder dækker denne historie: AP, Reuters, TASS. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "title": "Ukraine, Rusland",
+    "summary": "3 kilder dækker denne historie: AP, TASS, Reuters. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "ap-fa0591b93f62",
-      "reuters-ae3ca76884a5",
-      "tass-8f68ff4232bc"
+      "tass-8f68ff4232bc",
+      "reuters-3cceaefd7f75"
     ],
     "sourceKeys": [
       "ap",
-      "reuters",
-      "tass"
+      "tass",
+      "reuters"
     ],
     "coverageCount": 3,
     "divergenceScore": 0.71,
@@ -1393,7 +1909,7 @@
     "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
-      "conflict"
+      "energy"
     ],
     "updatedAt": "2026-12-09T22:53:00.000Z"
   },
@@ -1431,28 +1947,26 @@
     "updatedAt": "2026-12-09T20:25:11.000Z"
   },
   {
-    "id": "cluster-5cf1a7a54ef60e62",
+    "id": "cluster-71e9e47d437075e5",
     "slug": "asml-warns-on-us-bill-that-could-curb-its-china-sales-reuter",
     "title": "Rusland, Kina, Iran",
-    "summary": "5 kilder dækker denne historie: Reuters, SCMP, TASS, Al Jazeera, Kyiv Independent. Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
+    "summary": "4 kilder dækker denne historie: Reuters, SCMP, TASS, Al Jazeera. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "reuters-568a25f70752",
       "scmp-4c8915ba9bf5",
       "tass-3b7959104619",
-      "aljazeera-4d27aa6fffcb",
-      "kyivindependent-4d7f24e37293"
+      "aljazeera-4d27aa6fffcb"
     ],
     "sourceKeys": [
       "reuters",
       "scmp",
       "tass",
-      "aljazeera",
-      "kyivindependent"
+      "aljazeera"
     ],
-    "coverageCount": 5,
-    "divergenceScore": 0.91,
+    "coverageCount": 4,
+    "divergenceScore": 0.87,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "conflict",
       "china",
@@ -1464,24 +1978,24 @@
     "updatedAt": "2026-12-09T18:02:35.000Z"
   },
   {
-    "id": "cluster-3f5895f41d4978e8",
+    "id": "cluster-fde95aac58528442",
     "slug": "zaporozhye-nuclear-plant-suffered-short-term-loss-of-externa",
     "title": "Kina og Israel: atomprogram",
-    "summary": "4 kilder dækker denne historie: TASS, Reuters, BBC, SCMP. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "summary": "4 kilder dækker denne historie: TASS, BBC, SCMP, Reuters. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-3f96763122be",
-      "reuters-01a1de038b16",
       "bbc-f9e09f50a23d",
-      "scmp-63ee727c3b43"
+      "scmp-63ee727c3b43",
+      "reuters-b3b133e942d5"
     ],
     "sourceKeys": [
       "tass",
-      "reuters",
       "bbc",
-      "scmp"
+      "scmp",
+      "reuters"
     ],
     "coverageCount": 4,
-    "divergenceScore": 0.9,
+    "divergenceScore": 0.91,
     "divergenceLevel": "high",
     "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
@@ -1613,6 +2127,33 @@
     "updatedAt": "2026-12-09T17:02:06.000Z"
   },
   {
+    "id": "cluster-78f0160d620c3d19",
+    "slug": "uk-iranian-national-in-court-charged-with-spying-on-uk-forei",
+    "title": "Rusland og Iran: protester",
+    "summary": "3 kilder dækker denne historie: Reuters, TASS, Al Jazeera. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "reuters-6d5609911faa",
+      "tass-b489be838a37",
+      "aljazeera-711899b4a8b0"
+    ],
+    "sourceKeys": [
+      "reuters",
+      "tass",
+      "aljazeera"
+    ],
+    "coverageCount": 3,
+    "divergenceScore": 0.81,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "middle-east",
+      "iran",
+      "ukraine-russia",
+      "sanctions"
+    ],
+    "updatedAt": "2026-12-09T16:55:04.000Z"
+  },
+  {
     "id": "cluster-9036235b9add6b5a",
     "slug": "international-ski-and-snowboard-federation-grants-neutral-st",
     "title": "Ukraine og Rusland: droneangreb",
@@ -1669,39 +2210,6 @@
       "energy"
     ],
     "updatedAt": "2026-12-09T16:33:24.000Z"
-  },
-  {
-    "id": "cluster-946fe1d7c00f8a35",
-    "slug": "ukraine-says-it-struck-two-oil-depots-in-russia-s-krasnodar-",
-    "title": "Ukraine og Rusland: atomprogram",
-    "summary": "5 kilder dækker denne historie: Reuters, TASS, Al Jazeera, AP, BBC. Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "reuters-3cceaefd7f75",
-      "tass-c64f7ef5feec",
-      "aljazeera-d63d539349fc",
-      "ap-af8fe232bc18",
-      "bbc-aab72079f1d4"
-    ],
-    "sourceKeys": [
-      "reuters",
-      "tass",
-      "aljazeera",
-      "ap",
-      "bbc"
-    ],
-    "coverageCount": 5,
-    "divergenceScore": 0.88,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "ukraine-russia",
-      "energy",
-      "nuclear",
-      "conflict",
-      "middle-east",
-      "iran"
-    ],
-    "updatedAt": "2026-12-09T16:07:59.000Z"
   },
   {
     "id": "cluster-86edead7a90fa7a4",
@@ -1787,31 +2295,55 @@
     "updatedAt": "2026-12-09T15:30:24.000Z"
   },
   {
-    "id": "cluster-a7d7f3366e1cacf9",
+    "id": "cluster-c980e7c8c4515e21",
+    "slug": "russia-reserves-right-to-nuclear-response-in-extreme-circums",
+    "title": "Rusland og EU: sanktioner",
+    "summary": "2 kilder dækker denne historie: TASS, Reuters. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "tass-c64f7ef5feec",
+      "reuters-59ba54d5ff7a"
+    ],
+    "sourceKeys": [
+      "tass",
+      "reuters"
+    ],
+    "coverageCount": 2,
+    "divergenceScore": 0.83,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "energy",
+      "nuclear",
+      "diplomacy",
+      "sanctions",
+      "eu"
+    ],
+    "updatedAt": "2026-12-09T15:29:11.000Z"
+  },
+  {
+    "id": "cluster-6e9ace6978fa376f",
     "slug": "saudi-kingdom-tower-damaged-13-wounded-in-latest-houthi-atta",
     "title": "Iran og Houthi: angreb",
-    "summary": "4 kilder dækker denne historie: Reuters, BBC, TASS, Al Jazeera. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "summary": "3 kilder dækker denne historie: Reuters, BBC, TASS. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "reuters-7f15783d6b0a",
       "bbc-168b07007d8d",
-      "tass-cc98cc3e9b34",
-      "aljazeera-711899b4a8b0"
+      "tass-cc98cc3e9b34"
     ],
     "sourceKeys": [
       "reuters",
       "bbc",
-      "tass",
-      "aljazeera"
+      "tass"
     ],
-    "coverageCount": 4,
-    "divergenceScore": 0.79,
+    "coverageCount": 3,
+    "divergenceScore": 0.72,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "conflict",
       "middle-east",
-      "iran",
-      "sanctions"
+      "iran"
     ],
     "updatedAt": "2026-12-09T15:24:41.000Z"
   },
@@ -1842,29 +2374,53 @@
     "updatedAt": "2026-12-09T15:19:06.000Z"
   },
   {
-    "id": "cluster-a3fac82605143ada",
-    "slug": "russia-not-to-allow-baltic-to-become-someone-s-inland-sea-fo",
-    "title": "Rusland og EU: sanktioner",
-    "summary": "2 kilder dækker denne historie: TASS, Reuters. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "id": "cluster-85ae885f3c011aac",
+    "slug": "zelensky-admits-effectiveness-of-russian-strikes-on-military",
+    "title": "Rusland og Iran: angreb",
+    "summary": "2 kilder dækker denne historie: TASS, Al Jazeera. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
-      "tass-b489be838a37",
-      "reuters-59ba54d5ff7a"
+      "tass-e7fed17ed8a1",
+      "aljazeera-d63d539349fc"
     ],
     "sourceKeys": [
       "tass",
-      "reuters"
+      "aljazeera"
     ],
     "coverageCount": 2,
-    "divergenceScore": 0.82,
+    "divergenceScore": 0.84,
     "divergenceLevel": "high",
     "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
-      "diplomacy",
-      "sanctions",
-      "eu"
+      "conflict",
+      "defense",
+      "middle-east",
+      "iran"
     ],
-    "updatedAt": "2026-12-09T15:13:37.000Z"
+    "updatedAt": "2026-12-09T15:13:55.000Z"
+  },
+  {
+    "id": "cluster-adbef8ada812783e",
+    "slug": "italy-vows-to-keep-backing-ukraine-despite-coalition-split-r",
+    "title": "Ukraine: angreb",
+    "summary": "2 kilder dækker denne historie: Reuters, BBC. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "articleIds": [
+      "reuters-1219835295d8",
+      "bbc-aab72079f1d4"
+    ],
+    "sourceKeys": [
+      "reuters",
+      "bbc"
+    ],
+    "coverageCount": 2,
+    "divergenceScore": 0.71,
+    "divergenceLevel": "high",
+    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict"
+    ],
+    "updatedAt": "2026-12-09T12:45:38.000Z"
   },
   {
     "id": "cluster-ddc1d25f258a79f5",
@@ -2108,24 +2664,24 @@
     "updatedAt": "2026-12-08T17:28:56.000Z"
   },
   {
-    "id": "cluster-88b7bf2c49affd1d",
+    "id": "cluster-b52f45da867d0b0d",
     "slug": "estonia-questions-whether-nato-ready-to-fend-off-russian-thr",
     "title": "Ukraine og Rusland: angreb",
-    "summary": "4 kilder dækker denne historie: BBC, Kyiv Independent, TASS, Al Jazeera. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
+    "summary": "4 kilder dækker denne historie: BBC, TASS, Al Jazeera, Kyiv Independent. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "bbc-2a0f1a58dc38",
-      "kyivindependent-e6be6555b02e",
       "tass-c58ea10c713e",
-      "aljazeera-e324f17c1aa1"
+      "aljazeera-e324f17c1aa1",
+      "kyivindependent-9610ae626134"
     ],
     "sourceKeys": [
       "bbc",
-      "kyivindependent",
       "tass",
-      "aljazeera"
+      "aljazeera",
+      "kyivindependent"
     ],
     "coverageCount": 4,
-    "divergenceScore": 0.92,
+    "divergenceScore": 0.93,
     "divergenceLevel": "high",
     "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
@@ -2168,81 +2724,75 @@
     "updatedAt": "2026-12-08T16:45:35.000Z"
   },
   {
-    "id": "cluster-2037bcff211a3133",
+    "id": "cluster-9013899850ee3dfe",
     "slug": "poland-s-tusk-raises-ukraine-trade-with-china-s-xi-in-beijin",
-    "title": "Ukraine og Rusland: angreb",
-    "summary": "6 kilder dækker denne historie: Reuters, SCMP, TASS, BBC, Kyiv Independent, AP. Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "title": "Ukraine og Rusland: forhandlinger",
+    "summary": "4 kilder dækker denne historie: Reuters, SCMP, TASS, BBC. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "reuters-f433f8248b67",
       "scmp-29588c3b3525",
       "tass-bbb832ce7a9c",
-      "bbc-881b34dbb263",
-      "kyivindependent-9610ae626134",
-      "ap-e77d1edc675c"
+      "bbc-1454dfc4228d"
     ],
     "sourceKeys": [
       "reuters",
       "scmp",
       "tass",
-      "bbc",
-      "kyivindependent",
-      "ap"
+      "bbc"
     ],
-    "coverageCount": 6,
-    "divergenceScore": 0.89,
+    "coverageCount": 4,
+    "divergenceScore": 0.88,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
       "diplomacy",
       "china",
       "trade",
       "eu",
-      "middle-east"
+      "conflict"
     ],
     "updatedAt": "2026-12-08T16:27:32.000Z"
   },
   {
-    "id": "cluster-3421120164bbd0a5",
+    "id": "cluster-1d11ad877bddbbfa",
     "slug": "expenditures-on-national-projects-in-russia-total-65-8-bln-a",
-    "title": "Ukraine og Rusland: angreb",
-    "summary": "5 kilder dækker denne historie: TASS, Reuters, BBC, Al Jazeera, SCMP. Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
+    "title": "Rusland og Kina: angreb",
+    "summary": "4 kilder dækker denne historie: TASS, Reuters, Al Jazeera, SCMP. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-b4ad565b310b",
       "reuters-d618707d96e6",
-      "bbc-1454dfc4228d",
       "aljazeera-77fb2d8f4a93",
       "scmp-37847e2e762d"
     ],
     "sourceKeys": [
       "tass",
       "reuters",
-      "bbc",
       "aljazeera",
       "scmp"
     ],
-    "coverageCount": 5,
-    "divergenceScore": 0.96,
+    "coverageCount": 4,
+    "divergenceScore": 0.87,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
       "conflict",
       "energy",
-      "diplomacy",
-      "eu",
-      "usa"
+      "middle-east",
+      "china",
+      "climate"
     ],
     "updatedAt": "2026-12-08T15:05:12.000Z"
   },
   {
-    "id": "cluster-35259de3a08e6461",
+    "id": "cluster-1e0c208e0cc96031",
     "slug": "russia-supports-ioc-chief-coventry-s-all-inclusive-stance-de",
-    "title": "Ukraine og Rusland: krig",
+    "title": "Rusland, Iran",
     "summary": "4 kilder dækker denne historie: TASS, Reuters, Al Jazeera, SCMP. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-925524105de5",
-      "reuters-9542617b1c3d",
+      "reuters-75fb95aabb44",
       "aljazeera-d6e0d6a78132",
       "scmp-2325f1124c2e"
     ],
@@ -2258,33 +2808,31 @@
     "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
-      "conflict",
-      "sanctions",
       "diplomacy",
+      "sanctions",
       "middle-east",
-      "iran"
+      "iran",
+      "conflict"
     ],
     "updatedAt": "2026-12-08T14:54:30.000Z"
   },
   {
-    "id": "cluster-794b7d8380687403",
+    "id": "cluster-25fae43b7473cb18",
     "slug": "at-least-55-russian-civilians-including-3-children-killed-in",
-    "title": "Rusland og Indien: fredsforhandlinger",
-    "summary": "3 kilder dækker denne historie: TASS, SCMP, Kyiv Independent. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "title": "Rusland og Indien: angreb",
+    "summary": "2 kilder dækker denne historie: TASS, SCMP. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-998a944ebd3b",
-      "scmp-bd467f2f1580",
-      "kyivindependent-3e5e7f4880ab"
+      "scmp-bd467f2f1580"
     ],
     "sourceKeys": [
       "tass",
-      "scmp",
-      "kyivindependent"
+      "scmp"
     ],
-    "coverageCount": 3,
-    "divergenceScore": 0.88,
+    "coverageCount": 2,
+    "divergenceScore": 0.83,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
       "conflict",
@@ -2345,26 +2893,26 @@
     "updatedAt": "2026-12-08T14:51:09.000Z"
   },
   {
-    "id": "cluster-ac00e5c0366113ed",
+    "id": "cluster-b7ecc101ddf56483",
     "slug": "russian-gdp-gained-1-in-q3-2026-putin",
-    "title": "Rusland, Putin",
-    "summary": "3 kilder dækker denne historie: TASS, Reuters, Kyiv Independent. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "title": "Ukraine og Rusland: bistand",
+    "summary": "2 kilder dækker denne historie: TASS, Reuters. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-f71627b14a93",
-      "reuters-75fb95aabb44",
-      "kyivindependent-819b4c12d94e"
+      "reuters-73c62ae23198"
     ],
     "sourceKeys": [
       "tass",
-      "reuters",
-      "kyivindependent"
+      "reuters"
     ],
-    "coverageCount": 3,
-    "divergenceScore": 0.65,
+    "coverageCount": 2,
+    "divergenceScore": 0.77,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
-      "ukraine-russia"
+      "ukraine-russia",
+      "eu",
+      "usa"
     ],
     "updatedAt": "2026-12-08T14:42:45.000Z"
   },
@@ -2397,28 +2945,26 @@
     "updatedAt": "2026-12-08T14:40:41.000Z"
   },
   {
-    "id": "cluster-fb11dacd3bc28f27",
+    "id": "cluster-87d6b5fab77b9164",
     "slug": "americans-europeans-move-to-russia-to-enjoy-rich-cultural-sc",
-    "title": "Rusland og Kina: angreb",
-    "summary": "5 kilder dækker denne historie: TASS, Reuters, AP, SCMP, Al Jazeera. Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
+    "title": "Rusland, Kina, Trump",
+    "summary": "4 kilder dækker denne historie: TASS, Reuters, SCMP, Al Jazeera. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-7c5509b703db",
       "reuters-1f659d1f8e6c",
-      "ap-fa56df0bd917",
       "scmp-4e85e6b262ae",
       "aljazeera-c5781ad41153"
     ],
     "sourceKeys": [
       "tass",
       "reuters",
-      "ap",
       "scmp",
       "aljazeera"
     ],
-    "coverageCount": 5,
+    "coverageCount": 4,
     "divergenceScore": 0.91,
     "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
+    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
       "eu",
@@ -2430,31 +2976,31 @@
     "updatedAt": "2026-12-08T14:31:44.000Z"
   },
   {
-    "id": "cluster-8d151c4aa9d51dbd",
+    "id": "cluster-8d3b0e1ffc88caf3",
     "slug": "russian-security-council-secretary-for-linking-moscow-beijin",
-    "title": "Ukraine og Rusland: krig",
-    "summary": "3 kilder dækker denne historie: TASS, SCMP, Reuters. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
+    "title": "Rusland og Kina: krig",
+    "summary": "3 kilder dækker denne historie: TASS, Reuters, SCMP. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "articleIds": [
       "tass-38e96530da07",
-      "scmp-856ce6a0cbd6",
-      "reuters-b8ebe4613872"
+      "reuters-b8ebe4613872",
+      "scmp-94bcbb510c3f"
     ],
     "sourceKeys": [
       "tass",
-      "scmp",
-      "reuters"
+      "reuters",
+      "scmp"
     ],
     "coverageCount": 3,
-    "divergenceScore": 0.87,
+    "divergenceScore": 0.88,
     "divergenceLevel": "high",
     "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
     "topicTags": [
       "ukraine-russia",
       "china",
       "trade",
-      "conflict",
-      "diplomacy",
-      "eu"
+      "energy",
+      "nuclear",
+      "conflict"
     ],
     "updatedAt": "2026-12-08T14:29:40.000Z"
   },
@@ -2485,33 +3031,6 @@
     "updatedAt": "2026-12-08T14:14:40.000Z"
   },
   {
-    "id": "cluster-a05273b0cc60e511",
-    "slug": "cis-successfully-implements-security-projects-top-russian-di",
-    "title": "Rusland og Trump: krig",
-    "summary": "2 kilder dækker denne historie: TASS, SCMP. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "tass-f65467caf81e",
-      "scmp-94bcbb510c3f"
-    ],
-    "sourceKeys": [
-      "tass",
-      "scmp"
-    ],
-    "coverageCount": 2,
-    "divergenceScore": 0.83,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "diplomacy",
-      "trade",
-      "energy",
-      "usa"
-    ],
-    "updatedAt": "2026-12-08T14:02:36.000Z"
-  },
-  {
     "id": "cluster-351997186f389542",
     "slug": "trilateral-russia-us-china-summit-embodies-global-changes-ru",
     "title": "Rusland og Kina: angreb",
@@ -2539,30 +3058,6 @@
     "updatedAt": "2026-12-08T13:46:15.000Z"
   },
   {
-    "id": "cluster-8c279477c21ec738",
-    "slug": "pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if",
-    "title": "Ukraine: bistand",
-    "summary": "2 kilder dækker denne historie: Reuters, Kyiv Independent. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "reuters-73c62ae23198",
-      "kyivindependent-db474b2c6e25"
-    ],
-    "sourceKeys": [
-      "reuters",
-      "kyivindependent"
-    ],
-    "coverageCount": 2,
-    "divergenceScore": 0.75,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "ukraine-russia",
-      "eu",
-      "usa"
-    ],
-    "updatedAt": "2026-12-08T13:07:52.000Z"
-  },
-  {
     "id": "cluster-df377e929b2f7bef",
     "slug": "chess-racist-commentary-allegations-overshadow-gukesh-s-game",
     "title": "Indien: sanktioner",
@@ -2586,462 +3081,5 @@
       "africa"
     ],
     "updatedAt": "2026-12-08T13:04:43.000Z"
-  },
-  {
-    "id": "cluster-f236f1a29e2ebe43",
-    "slug": "renault-india-hikes-vehicle-prices-by-up-to-3-5-reuters",
-    "title": "Indien",
-    "summary": "2 kilder dækker denne historie: Reuters, TASS. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "reuters-63c9414a4246",
-      "tass-9541162d140e"
-    ],
-    "sourceKeys": [
-      "reuters",
-      "tass"
-    ],
-    "coverageCount": 2,
-    "divergenceScore": 0.77,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "india",
-      "defense",
-      "trade"
-    ],
-    "updatedAt": "2026-12-08T07:06:43.000Z"
-  },
-  {
-    "id": "cluster-87e71305f00c3456",
-    "slug": "two-years-after-assad-optimism-gives-way-to-realism-in-syria",
-    "title": "Iran og Syrien: sanktioner",
-    "summary": "2 kilder dækker denne historie: BBC, Reuters. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "bbc-cc014b198b2c",
-      "reuters-1652d6c02a4b"
-    ],
-    "sourceKeys": [
-      "bbc",
-      "reuters"
-    ],
-    "coverageCount": 2,
-    "divergenceScore": 0.76,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "middle-east",
-      "sanctions",
-      "iran"
-    ],
-    "updatedAt": "2026-12-08T05:53:15.000Z"
-  },
-  {
-    "id": "cluster-3f6446b2091c22d3",
-    "slug": "us-senator-blasts-nvidia-donation-for-trump-ballroom-as-pay-",
-    "title": "Kina og Iran: sanktioner",
-    "summary": "3 kilder dækker denne historie: Reuters, TASS, SCMP. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "reuters-f546e1953549",
-      "tass-cb70612d24c4",
-      "scmp-de9bc1ae587d"
-    ],
-    "sourceKeys": [
-      "reuters",
-      "tass",
-      "scmp"
-    ],
-    "coverageCount": 3,
-    "divergenceScore": 0.88,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "usa",
-      "geopolitics",
-      "sanctions",
-      "middle-east",
-      "iran",
-      "china"
-    ],
-    "updatedAt": "2026-12-08T05:28:42.000Z"
-  },
-  {
-    "id": "cluster-3313defd6aeffbef",
-    "slug": "can-nigeria-s-opposition-unite-to-stop-tinubu-from-winning-a",
-    "title": "Zelensky: topmøde",
-    "summary": "2 kilder dækker denne historie: BBC, TASS. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "bbc-b20710ea71e8",
-      "tass-385bf1e93493"
-    ],
-    "sourceKeys": [
-      "bbc",
-      "tass"
-    ],
-    "coverageCount": 2,
-    "divergenceScore": 0.75,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "africa",
-      "ukraine-russia",
-      "diplomacy"
-    ],
-    "updatedAt": "2026-12-08T02:51:57.000Z"
-  },
-  {
-    "id": "cluster-bee20bbca1dadd17",
-    "slug": "oil-prices-rise-as-middle-east-supply-concerns-offset-demand",
-    "title": "Ukraine, Rusland",
-    "summary": "3 kilder dækker denne historie: Reuters, AP, TASS. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "reuters-6bdfbfcfe753",
-      "ap-fbeb263ea02c",
-      "tass-95ff872e32ff"
-    ],
-    "sourceKeys": [
-      "reuters",
-      "ap",
-      "tass"
-    ],
-    "coverageCount": 3,
-    "divergenceScore": 0.87,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "energy",
-      "middle-east",
-      "ukraine-russia",
-      "civilian-impact",
-      "africa",
-      "conflict"
-    ],
-    "updatedAt": "2026-12-08T01:57:00.000Z"
-  },
-  {
-    "id": "cluster-01da9f5fef4ad8b4",
-    "slug": "hemp-iran-war-food-stamps-what-is-in-play-as-congress-weighs",
-    "title": "Iran og Israel: krig",
-    "summary": "3 kilder dækker denne historie: Reuters, Al Jazeera, BBC. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "reuters-dd5d92bd3c90",
-      "aljazeera-f632d29d7605",
-      "bbc-267bb72fcc0c"
-    ],
-    "sourceKeys": [
-      "reuters",
-      "aljazeera",
-      "bbc"
-    ],
-    "coverageCount": 3,
-    "divergenceScore": 0.88,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "conflict",
-      "middle-east",
-      "iran",
-      "usa",
-      "sanctions",
-      "trade"
-    ],
-    "updatedAt": "2026-12-07T22:24:50.000Z"
-  },
-  {
-    "id": "cluster-6c50278f424dc8a0",
-    "slug": "vance-us-not-in-major-combat-operations-with-iran-after-down",
-    "title": "Ukraine og Rusland: atomprogram",
-    "summary": "5 kilder dækker denne historie: Reuters, Al Jazeera, TASS, BBC, AP. Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "reuters-40a053cf09e5",
-      "aljazeera-4de46f1e6583",
-      "tass-f9db2048e273",
-      "bbc-a5f8f81a927c",
-      "ap-b565426abbd1"
-    ],
-    "sourceKeys": [
-      "reuters",
-      "aljazeera",
-      "tass",
-      "bbc",
-      "ap"
-    ],
-    "coverageCount": 5,
-    "divergenceScore": 0.93,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 5 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "conflict",
-      "middle-east",
-      "iran",
-      "diplomacy",
-      "energy",
-      "nuclear"
-    ],
-    "updatedAt": "2026-12-07T19:59:51.000Z"
-  },
-  {
-    "id": "cluster-198e6f197bcaec4a",
-    "slug": "iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-o",
-    "title": "Rusland og Iran: angreb",
-    "summary": "2 kilder dækker denne historie: Reuters, TASS. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "reuters-60ebfbf212b6",
-      "tass-7601099ccb61"
-    ],
-    "sourceKeys": [
-      "reuters",
-      "tass"
-    ],
-    "coverageCount": 2,
-    "divergenceScore": 0.83,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "energy",
-      "middle-east",
-      "iran",
-      "ukraine-russia",
-      "conflict",
-      "civilian-impact"
-    ],
-    "updatedAt": "2026-12-07T18:09:03.000Z"
-  },
-  {
-    "id": "cluster-45f68f495d8d7543",
-    "slug": "nato-s-eastern-positions-not-up-for-discussion-in-any-peace-",
-    "title": "Ukraine og Rusland: krig",
-    "summary": "6 kilder dækker denne historie: Reuters, Kyiv Independent, TASS, Al Jazeera, BBC, AP. Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "reuters-b70bbf1dfbaa",
-      "kyivindependent-b04371eb5a13",
-      "tass-f33927820a6b",
-      "aljazeera-988d7250cae7",
-      "bbc-2dafd6881bd6",
-      "ap-eec48eb6319c"
-    ],
-    "sourceKeys": [
-      "reuters",
-      "kyivindependent",
-      "tass",
-      "aljazeera",
-      "bbc",
-      "ap"
-    ],
-    "coverageCount": 6,
-    "divergenceScore": 0.89,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "diplomacy",
-      "geopolitics",
-      "ukraine-russia",
-      "usa",
-      "conflict",
-      "middle-east"
-    ],
-    "updatedAt": "2026-12-07T17:56:00.000Z"
-  },
-  {
-    "id": "cluster-d6dab3fcab987e90",
-    "slug": "icc-states-adopt-resolution-for-trying-to-mitigate-or-delay-",
-    "title": "Rusland og Iran: sanktioner",
-    "summary": "3 kilder dækker denne historie: Reuters, Al Jazeera, TASS. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "reuters-3e11b9d158c4",
-      "aljazeera-ceb795fa1f4a",
-      "tass-ecf884177878"
-    ],
-    "sourceKeys": [
-      "reuters",
-      "aljazeera",
-      "tass"
-    ],
-    "coverageCount": 3,
-    "divergenceScore": 0.84,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "sanctions",
-      "middle-east",
-      "iran",
-      "ukraine-russia",
-      "eu"
-    ],
-    "updatedAt": "2026-12-07T17:38:53.000Z"
-  },
-  {
-    "id": "cluster-bd6f7d0327e01a0f",
-    "slug": "petition-to-dismiss-ukraine-s-veterans-affairs-minister-gain",
-    "title": "Ukraine og Rusland: krig",
-    "summary": "6 kilder dækker denne historie: Kyiv Independent, TASS, Reuters, BBC, Al Jazeera, SCMP. Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "kyivindependent-0753419c43c5",
-      "tass-e815b886d3fe",
-      "reuters-08e7c280f35f",
-      "bbc-dfee4d64f3fb",
-      "aljazeera-fab3dca0f616",
-      "scmp-660b2027eb6f"
-    ],
-    "sourceKeys": [
-      "kyivindependent",
-      "tass",
-      "reuters",
-      "bbc",
-      "aljazeera",
-      "scmp"
-    ],
-    "coverageCount": 6,
-    "divergenceScore": 0.94,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 6 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "diplomacy",
-      "civilian-impact",
-      "middle-east",
-      "iran"
-    ],
-    "updatedAt": "2026-12-07T15:26:54.000Z"
-  },
-  {
-    "id": "cluster-8fdb0c30c6b305c2",
-    "slug": "kalashnikov-group-delivers-ppk-20-submachine-guns-to-governm",
-    "title": "Kina og Israel: fredsforhandlinger",
-    "summary": "4 kilder dækker denne historie: TASS, Al Jazeera, SCMP, Kyiv Independent. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "tass-c40d67547dd0",
-      "aljazeera-93a612d4c526",
-      "scmp-033b7f38e40a",
-      "kyivindependent-f090f19a340b"
-    ],
-    "sourceKeys": [
-      "tass",
-      "aljazeera",
-      "scmp",
-      "kyivindependent"
-    ],
-    "coverageCount": 4,
-    "divergenceScore": 0.88,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "conflict",
-      "defense",
-      "ukraine-russia",
-      "middle-east",
-      "china",
-      "diplomacy"
-    ],
-    "updatedAt": "2026-12-07T14:42:47.000Z"
-  },
-  {
-    "id": "cluster-65640483e25a31e6",
-    "slug": "injuries-to-russian-civilians-in-november-almost-exclusively",
-    "title": "Ukraine og Rusland: angreb",
-    "summary": "4 kilder dækker denne historie: TASS, Reuters, SCMP, Al Jazeera. Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "tass-94c6636e67ca",
-      "reuters-5d97040b2315",
-      "scmp-0c7095aedc4c",
-      "aljazeera-b22012a2017b"
-    ],
-    "sourceKeys": [
-      "tass",
-      "reuters",
-      "scmp",
-      "aljazeera"
-    ],
-    "coverageCount": 4,
-    "divergenceScore": 0.94,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 4 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "diplomacy",
-      "civilian-impact",
-      "defense",
-      "energy"
-    ],
-    "updatedAt": "2026-12-07T14:29:30.000Z"
-  },
-  {
-    "id": "cluster-a664e9155f1da339",
-    "slug": "russia-showcases-su-57-yak-130-aircraft-at-airshow-china-202",
-    "title": "Rusland, Kina",
-    "summary": "2 kilder dækker denne historie: TASS, Al Jazeera. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "tass-ae1c1b980ce0",
-      "aljazeera-2988ca738265"
-    ],
-    "sourceKeys": [
-      "tass",
-      "aljazeera"
-    ],
-    "coverageCount": 2,
-    "divergenceScore": 0.81,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "ukraine-russia",
-      "china",
-      "defense",
-      "conflict"
-    ],
-    "updatedAt": "2026-12-07T14:28:02.000Z"
-  },
-  {
-    "id": "cluster-a297f223e0990dcd",
-    "slug": "russian-helicopter-fleet-in-china-comprises-about-500-aircra",
-    "title": "Rusland og Kina: angreb",
-    "summary": "3 kilder dækker denne historie: TASS, Reuters, Al Jazeera. Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "tass-4f6ca07cbbc2",
-      "reuters-29d02577d7e5",
-      "aljazeera-b3683aedbf1a"
-    ],
-    "sourceKeys": [
-      "tass",
-      "reuters",
-      "aljazeera"
-    ],
-    "coverageCount": 3,
-    "divergenceScore": 0.89,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 3 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "ukraine-russia",
-      "china",
-      "climate",
-      "defense",
-      "conflict",
-      "diplomacy"
-    ],
-    "updatedAt": "2026-12-07T14:12:42.000Z"
-  },
-  {
-    "id": "cluster-cadcfe22d3029530",
-    "slug": "russia-s-international-reserves-down-by-4-69-in-november-to-",
-    "title": "Rusland, Indien, Modi",
-    "summary": "2 kilder dækker denne historie: TASS, Reuters. Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "articleIds": [
-      "tass-f0396954f4eb",
-      "reuters-4a2bf48d6b16"
-    ],
-    "sourceKeys": [
-      "tass",
-      "reuters"
-    ],
-    "coverageCount": 2,
-    "divergenceScore": 0.77,
-    "divergenceLevel": "high",
-    "divergenceLabel": "Markant divergens: 2 kilder framer historien væsentligt forskelligt.",
-    "topicTags": [
-      "ukraine-russia",
-      "sanctions",
-      "india"
-    ],
-    "updatedAt": "2026-12-07T13:49:39.000Z"
   }
 ]
