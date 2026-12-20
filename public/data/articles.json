@@ -1,5 +1,1597 @@
 [
   {
+    "id": "bbc-abe1efc0d9f7",
+    "sourceKey": "bbc",
+    "sourceName": "BBC News",
+    "title": "Iran bans sale of GTA 6 over violence and nudity",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-20T09:37:08.000Z",
+    "excerpt": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+    "topicTags": [
+      "sanctions",
+      "middle-east",
+      "iran"
+    ],
+    "language": "en",
+    "region": "europe",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "iran bans sale gta violence nudity country gaming regulator says features unconventional relationships unsuitable children"
+  },
+  {
+    "id": "aljazeera-c4415a318133",
+    "sourceKey": "aljazeera",
+    "sourceName": "Al Jazeera",
+    "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+    "publishedAt": "2026-12-20T09:24:33.000Z",
+    "excerpt": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "energy"
+    ],
+    "language": "en",
+    "region": "middle-east",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "saudi led coalition says houthi drone hits jeddah gas facility khazeen gas company attacked hours houthis warned they target saudi red sea ports"
+  },
+  {
+    "id": "bbc-b0897459b50d",
+    "sourceKey": "bbc",
+    "sourceName": "BBC News",
+    "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-20T09:24:29.000Z",
+    "excerpt": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+    "topicTags": [
+      "middle-east"
+    ],
+    "language": "en",
+    "region": "europe",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "eisenkot says government surrender israel protests turn violent thousands took streets tel aviv following calls former prime minister benjamin netanyahu"
+  },
+  {
+    "id": "aljazeera-1fa5bb4ec035",
+    "sourceKey": "aljazeera",
+    "sourceName": "Al Jazeera",
+    "title": "Rhetoric vs reality: Israel’s new PR offensive",
+    "originalUrl": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
+    "publishedAt": "2026-12-20T09:08:59.000Z",
+    "excerpt": "Israel’s new government tries to rehabilitate the state’s image as violence against Palestinians continues.",
+    "topicTags": [
+      "conflict",
+      "middle-east"
+    ],
+    "language": "en",
+    "region": "middle-east",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "rhetoric reality israel new offensive israel new government tries rehabilitate state image violence against palestinians continues"
+  },
+  {
+    "id": "tass-3110192aa91a",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "Russian oil supplies to China rise by 17.5% in January-November",
+    "originalUrl": "https://tass.com/economy/2238435",
+    "publishedAt": "2026-12-20T08:06:04.000Z",
+    "excerpt": "Russia ranks first in terms of oil exports to China by volume",
+    "topicTags": [
+      "ukraine-russia",
+      "energy",
+      "china",
+      "trade"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "russian oil supplies china rise january november russia ranks first terms oil exports china volume"
+  },
+  {
+    "id": "tass-60acdf54e449",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "Ukrainian troops attack Crimean Bridge, launch over 200 drones and missiles",
+    "originalUrl": "https://tass.com/emergencies/2238431",
+    "publishedAt": "2026-12-20T07:20:50.000Z",
+    "excerpt": "Traffic across the bridge has been suspended",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "defense"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "ukrainian troops attack crimean bridge launch 200 drones missiles traffic across bridge suspended"
+  },
+  {
+    "id": "ap-b7c6917d492d",
+    "sourceKey": "ap",
+    "sourceName": "Associated Press",
+    "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea - AP News",
+    "originalUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5",
+    "publishedAt": "2026-12-20T06:43:00.000Z",
+    "excerpt": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea  AP News",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "romanian president blames russia drone attacks ships black sea news romanian president blames russia drone attacks ships black sea news"
+  },
+  {
+    "id": "scmp-2a7779f1cc0f",
+    "sourceKey": "scmp",
+    "sourceName": "South China Morning Post",
+    "title": "China widens science corruption net to civilian researchers. So who is next?",
+    "originalUrl": "https://www.scmp.com/news/china/politics/article/3378441/china-widens-science-corruption-net-civilian-researchers-so-who-next",
+    "publishedAt": "2026-12-20T06:00:10.000Z",
+    "excerpt": "A flurry of corruption investigations targeting key funding gatekeepers at China’s science ministry and national research fund points to deeper fallout across China’s top scientific ranks, as the historic crackdown expands from defence specialists to prominent civilian researchers.\nIn less than thre",
+    "topicTags": [
+      "china",
+      "defense",
+      "civilian-impact"
+    ],
+    "language": "en",
+    "region": "east-asia",
+    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/29c204f6-b765-4418-92d1-fa1eb6a5c655_f0f6f756.jpg?itok=2JhRkj1u&v=1797490785",
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "china widens science corruption net civilian researchers who next flurry corruption investigations targeting key funding gatekeepers china science ministry national research fund points deeper fallout across china top scientific ranks historic crackdown expands defence specialists prominent civilian researchers less thre"
+  },
+  {
+    "id": "ap-8c83054b061b",
+    "sourceKey": "ap",
+    "sourceName": "Associated Press",
+    "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom - AP News",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2xvaGdfdEhwQWZvN3pxSjk5eS1EZjZrYUczZEVoWnZhLXVSanV3QTNJUnN1VzZTVG9PNk4tTXRhVjVqOWxENkdoZkl0VEg2bW1nTWNPZWZvaDF5MVFMSERuZlVKTHJLc2tBZWpHaGVjMkc5N1ZwSEpxdHhubmg4RlFEakc1MTdNR19SMjJ6T0llcEtyd0U0ejlyWEtVQWxUZWl6dmpMRm5ldzRKUkhxeWNGUQ?oc=5",
+    "publishedAt": "2026-12-20T06:00:00.000Z",
+    "excerpt": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom  AP News",
+    "topicTags": [
+      "conflict",
+      "diplomacy",
+      "geopolitics"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "neither war nor peace nato weighs security needs eastern flank new challenges loom news neither war nor peace nato weighs security needs eastern flank new challenges loom news"
+  },
+  {
+    "id": "scmp-a0494fc24e71",
+    "sourceKey": "scmp",
+    "sourceName": "South China Morning Post",
+    "title": "‘Dune: Part Three’ distributor apologises amid Dalai Lama robe row",
+    "originalUrl": "https://www.scmp.com/news/china/politics/article/3378741/dune-part-3-distributor-apologises-amid-dalai-lama-robe-row",
+    "publishedAt": "2026-12-20T05:48:54.000Z",
+    "excerpt": "The Chinese distributor of Dune: Part Three has apologised after early screenings were cancelled across China this weekend following comments by the film’s costume designer linking the lead character to the Dalai Lama.\nJacqueline West told the fashion-focused W Magazine earlier this month that a sym",
+    "topicTags": [
+      "china"
+    ],
+    "language": "en",
+    "region": "east-asia",
+    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/4198dae6-8164-4929-bf55-4d7dc016d00e_5bbf66de.jpg?itok=KN9mALJ2&v=1797745727",
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "dune part three distributor apologises amid dalai lama robe row chinese distributor dune part three apologised early screenings cancelled across china weekend following comments film costume designer linking lead character dalai lama jacqueline west told fashion focused magazine earlier month sym"
+  },
+  {
+    "id": "aljazeera-2f43ebc94550",
+    "sourceKey": "aljazeera",
+    "sourceName": "Al Jazeera",
+    "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
+    "originalUrl": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
+    "publishedAt": "2026-12-20T05:44:55.000Z",
+    "excerpt": "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
+    "topicTags": [
+      "india",
+      "south-asia"
+    ],
+    "language": "en",
+    "region": "middle-east",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "virat kohli shubman gill tons guide india odi series win sri lanka india lost opener three match series bounced back next two clinch victory style"
+  },
+  {
+    "id": "tass-55dc6d132074",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "Russia, Ukraine still have work on conflict settlement — US Marco Rubio",
+    "originalUrl": "https://tass.com/world/2238417",
+    "publishedAt": "2026-12-20T05:25:31.000Z",
+    "excerpt": "US Secretary of State Marco Rubio mentioned 3,000 people who were released in an exchange",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "russia ukraine still work conflict settlement marco rubio secretary state marco rubio mentioned 000 people who released exchange"
+  },
+  {
+    "id": "aljazeera-86cef88552ab",
+    "sourceKey": "aljazeera",
+    "sourceName": "Al Jazeera",
+    "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+    "originalUrl": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
+    "publishedAt": "2026-12-20T05:17:46.000Z",
+    "excerpt": "Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.",
+    "topicTags": [
+      "india"
+    ],
+    "language": "en",
+    "region": "middle-east",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "operation lame muslims targeted police india shoot suspects leg police across uttar pradesh shoot accused half encounters part pattern extrajudicial punishment"
+  },
+  {
+    "id": "ap-d6be11437c41",
+    "sourceKey": "ap",
+    "sourceName": "Associated Press",
+    "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents - AP News",
+    "originalUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB?oc=5",
+    "publishedAt": "2026-12-20T05:11:00.000Z",
+    "excerpt": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents  AP News",
+    "topicTags": [
+      "ukraine-russia"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "russian drones turned ukrainian city kill zone remaining residents news russian drones turned ukrainian city kill zone remaining residents news"
+  },
+  {
+    "id": "scmp-2c3797542caf",
+    "sourceKey": "scmp",
+    "sourceName": "South China Morning Post",
+    "title": "What a rare parade invite reveals about India-Sri Lanka ties",
+    "originalUrl": "https://www.scmp.com/week-asia/politics/article/3378687/what-rare-parade-invite-reveals-about-india-sri-lanka-ties",
+    "publishedAt": "2026-12-20T05:00:07.000Z",
+    "excerpt": "Sri Lanka’s president is set to appear as guest of honour at India’s Republic Day parade next month, a rare invitation that analysts say reflects Colombo’s growing tilt towards New Delhi and away from Beijing.\nAnura Kumara Dissanayake is expected to attend the celebrations on January 26 that mark th",
+    "topicTags": [
+      "conflict",
+      "china",
+      "india",
+      "south-asia"
+    ],
+    "language": "en",
+    "region": "east-asia",
+    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/8a4b8e8f-68c9-464a-b7cf-61a56e773453_ad1f3deb.jpg?itok=r3U-b2IJ&v=1797643713",
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "what rare parade invite reveals india sri lanka ties sri lanka president set appear guest honour india republic day parade next month rare invitation analysts say reflects colombo growing tilt towards new delhi away beijing anura kumara dissanayake expected attend celebrations january mark"
+  },
+  {
+    "id": "tass-0b5a76509c2a",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "Russia remains major global economy, says US Secretary of State Rubio",
+    "originalUrl": "https://tass.com/economy/2238413",
+    "publishedAt": "2026-12-20T04:50:00.000Z",
+    "excerpt": "Marco Rubio noted that the Group of Twenty was originally created to bring all leading economic powers together",
+    "topicTags": [
+      "ukraine-russia",
+      "energy",
+      "trade"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "russia remains major global economy says secretary state rubio marco rubio noted group twenty originally created bring leading economic powers together"
+  },
+  {
+    "id": "scmp-b86633d1c9be",
+    "sourceKey": "scmp",
+    "sourceName": "South China Morning Post",
+    "title": "Relics of 10,000-year-old marine civilisation unearthed in eastern China",
+    "originalUrl": "https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china",
+    "publishedAt": "2026-12-20T04:00:14.000Z",
+    "excerpt": "In northern Ningbo, Zhejiang province, not far from China’s east coast, a routine pre-construction geological survey for a wholesale seafood market unexpectedly breached an ancient “time capsule” – a slice of prehistory sealed nearly 40 metres (over 130 feet) underground.\nWhen a deep-drilling mechan",
+    "topicTags": [
+      "china"
+    ],
+    "language": "en",
+    "region": "east-asia",
+    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/4783b4b1-3930-4909-9160-c9487694591e_fb01a56f.jpg?itok=y-rUuwgd&v=1797605410",
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "relics 000 year old marine civilisation unearthed eastern china northern ningbo zhejiang province far china east coast routine pre construction geological survey wholesale seafood market unexpectedly breached ancient time capsule slice prehistory sealed nearly metres 130 feet underground deep drilling mechan"
+  },
+  {
+    "id": "scmp-e5bac2239562",
+    "sourceKey": "scmp",
+    "sourceName": "South China Morning Post",
+    "title": "Can China’s CATL power Indonesia’s EV battery ambitions?",
+    "originalUrl": "https://www.scmp.com/week-asia/economics/article/3378640/can-chinas-catl-power-indonesias-ev-battery-ambitions",
+    "publishedAt": "2026-12-20T04:00:08.000Z",
+    "excerpt": "Indonesia’s new joint venture with the world’s largest maker of electric-vehicle batteries has given the country a major boost in its bid to build a comprehensive EV supply chain, according to analysts.\nBut they warn that untapped domestic demand, gaps in infrastructure and capability, and environme",
+    "topicTags": [
+      "conflict",
+      "energy",
+      "china"
+    ],
+    "language": "en",
+    "region": "east-asia",
+    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/4bd2a1f2-ef11-4f90-bf00-bbf7f9fed6c2_1f9ca04e.jpg?itok=nP9k0TFq&v=1797589220",
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "china catl power indonesia battery ambitions indonesia new joint venture world largest maker electric vehicle batteries given country major boost bid build comprehensive supply chain according analysts they warn untapped domestic demand gaps infrastructure capability environme"
+  },
+  {
+    "id": "tass-21c401e0eff2",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "West’s attempts to block Kaliningrad may end up with war against nuclear power — Pushilin",
+    "originalUrl": "https://tass.com/politics/2238409",
+    "publishedAt": "2026-12-20T03:40:00.000Z",
+    "excerpt": "Head of the Donetsk People’s Republic Denis Pushilin slammed as nonsense Western politicians’ repeated statements regarding a possible blockade of Russia’s Kaliningrad",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "energy",
+      "nuclear"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "west attempts block kaliningrad end war against nuclear power pushilin head donetsk people republic denis pushilin slammed nonsense western politicians repeated statements regarding possible blockade russia kaliningrad"
+  },
+  {
+    "id": "tass-b28067b0c01f",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "Russia’s Special Presidential envoy Dmitriev arrives in Vatican",
+    "originalUrl": "https://tass.com/politics/2238407",
+    "publishedAt": "2026-12-20T02:51:01.000Z",
+    "excerpt": "Earlier, Vatican Secretary for Relations with States Archbishop Paul Richard Gallagher visited Moscow",
+    "topicTags": [
+      "ukraine-russia"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "russia special presidential envoy dmitriev arrives vatican earlier vatican secretary relations states archbishop paul richard gallagher visited moscow"
+  },
+  {
+    "id": "scmp-66e1125a5b2e",
+    "sourceKey": "scmp",
+    "sourceName": "South China Morning Post",
+    "title": "Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war",
+    "originalUrl": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
+    "publishedAt": "2026-12-20T02:24:58.000Z",
+    "excerpt": "US Vice-President J.D. Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party over the Iran war and its future following losses in last month’s midterm elections.\n“I hear the",
+    "topicTags": [
+      "conflict",
+      "middle-east",
+      "iran"
+    ],
+    "language": "en",
+    "region": "east-asia",
+    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/ddea80d4-be5c-47ae-9f0e-fa44d82b2287_20550866.jpg?itok=vAlhzQen&v=1797733493",
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "vance confronts hecklers americafest republican rift deepens iran war vice president vance faced repeated heckling scattered boos addressed major gathering young conservatives phoenix saturday laying bare divisions within republican party iran war future following losses last month midterm elections hear"
+  },
+  {
+    "id": "aljazeera-e6472cbced23",
+    "sourceKey": "aljazeera",
+    "sourceName": "Al Jazeera",
+    "title": "Dozens injured at Israel’s biggest protest yet against new government",
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+    "publishedAt": "2026-12-20T02:13:56.000Z",
+    "excerpt": "Police say 43 officers injured and 45 people arrested as demonstrators light bonfires and block a highway.",
+    "topicTags": [
+      "middle-east"
+    ],
+    "language": "en",
+    "region": "middle-east",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "dozens injured israel biggest protest yet against new government police say officers injured people arrested demonstrators light bonfires block highway"
+  },
+  {
+    "id": "scmp-162fe5e50ec9",
+    "sourceKey": "scmp",
+    "sourceName": "South China Morning Post",
+    "title": "‘Shanghai Papa’ funds surgery for Chinese girl who crawled to move – now wins races",
+    "originalUrl": "https://www.scmp.com/news/people-culture/trending-china/article/3378735/shanghai-papa-funds-surgery-chinese-girl-who-crawled-move-now-wins-races",
+    "publishedAt": "2026-12-20T02:11:53.000Z",
+    "excerpt": "A 15-year-old girl from China recently won gold at her provincial games for persons with disabilities. But eight years ago, she could not even stand – and might never have learned to walk without the help of a group of kind-hearted people in Shanghai.\nLi Yaofen, from Yunnan province in southwestern",
+    "topicTags": [
+      "china"
+    ],
+    "language": "en",
+    "region": "east-asia",
+    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/33ab609b-7664-4659-b164-e778460085a6_551370b7.jpg?itok=a4hjSB48&v=1797732704",
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "shanghai papa funds surgery chinese girl who crawled move now wins races year old girl china recently won gold her provincial games persons disabilities eight years ago she even stand never learned walk without help group kind hearted people shanghai yaofen yunnan province southwestern"
+  },
+  {
+    "id": "bbc-7a999d1910d1",
+    "sourceKey": "bbc",
+    "sourceName": "BBC News",
+    "title": "Serbia seeks international help to investigate factory explosion",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-20T02:00:53.000Z",
+    "excerpt": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+    "topicTags": [
+      "ukraine-russia"
+    ],
+    "language": "en",
+    "region": "europe",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "serbia seeks international help investigate factory explosion serbia says ruling any cause explosion killed people while alleged officials blame russian spies"
+  },
+  {
+    "id": "kyivindependent-39fd58d2f074",
+    "sourceKey": "kyivindependent",
+    "sourceName": "Kyiv Independent",
+    "title": "Russian airstrikes kill 3, injure 20 in Zaporizhzhia - The Kyiv Independent",
+    "originalUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOWZDOE9RMWZnTEE4Tlpzai13a1J5Y0M1elJuU2hIQk00elAtdkZiU2dhOF83bEV0RHpqbHBhUlZKaGtXa0pyRlB5NG9IYzliSElaSGtDWG9seGtoSmN6VXh2ZkNtUzNSQ2R3M2tBNVZZUVVBUl9FVmhUd1o0NjhwNU9qVnl1Vmc?oc=5",
+    "publishedAt": "2026-12-20T01:53:14.000Z",
+    "excerpt": "Russian airstrikes kill 3, injure 20 in Zaporizhzhia  The Kyiv Independent",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict"
+    ],
+    "language": "en",
+    "region": "eastern-europe",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "russian airstrikes kill injure zaporizhzhia kyiv independent russian airstrikes kill injure zaporizhzhia kyiv independent"
+  },
+  {
+    "id": "aljazeera-0b29c9963ab1",
+    "sourceKey": "aljazeera",
+    "sourceName": "Al Jazeera",
+    "title": "13 year old Iranian girl invades pitch to hug favourite player",
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+    "publishedAt": "2026-12-20T01:41:09.000Z",
+    "excerpt": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
+    "topicTags": [
+      "middle-east",
+      "iran"
+    ],
+    "language": "en",
+    "region": "middle-east",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "year old iranian girl invades pitch hug favourite player crowds cheered year old iranian girl who ran onto football pitch hug her favourite player"
+  },
+  {
+    "id": "tass-8dbff29595a9",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "Russian president extends congratulations on Security Agency Worker’s Day",
+    "originalUrl": "https://tass.com/politics/2238405",
+    "publishedAt": "2026-12-20T01:33:01.000Z",
+    "excerpt": "Russian President Vladimir Putin thanked the employees of the Russian security agencies for their faithful service, responsibility and personal courage",
+    "topicTags": [
+      "ukraine-russia"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "russian president extends congratulations security agency worker day russian president vladimir putin thanked employees russian security agencies their faithful service responsibility personal courage"
+  },
+  {
+    "id": "scmp-d74526561ea6",
+    "sourceKey": "scmp",
+    "sourceName": "South China Morning Post",
+    "title": "How Hong Kong can play a vital role in China’s reunification project",
+    "originalUrl": "https://www.scmp.com/opinion/china-opinion/article/3378356/how-hong-kong-can-play-vital-role-chinas-reunification-project",
+    "publishedAt": "2026-12-20T01:30:06.000Z",
+    "excerpt": "The commemorations in China marking the 160th anniversary of Dr Sun Yat-sen’s birth offered an occasion to honour one of its most celebrated historical figures, and an opportunity to reflect on the unfinished task of national reunification and the important role Hong Kong can play.\nSun, the revoluti",
+    "topicTags": [
+      "china",
+      "trade"
+    ],
+    "language": "en",
+    "region": "east-asia",
+    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/bf2d2d31-afdd-4622-98b4-bb271347c03f_21414b2b.jpg?itok=wTaMqunK&v=1797497273",
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "hong kong play vital role china reunification project commemorations china marking 160th anniversary sun yat sen birth offered occasion honour one celebrated historical figures opportunity reflect unfinished task national reunification important role hong kong play sun revoluti"
+  },
+  {
+    "id": "aljazeera-d41ee0f096d5",
+    "sourceKey": "aljazeera",
+    "sourceName": "Al Jazeera",
+    "title": "Why are US servicemen leaving the military?",
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+    "publishedAt": "2026-12-20T01:12:41.000Z",
+    "excerpt": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+    "topicTags": [
+      "conflict",
+      "middle-east",
+      "iran",
+      "defense"
+    ],
+    "language": "en",
+    "region": "middle-east",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "servicemen leaving military airforce pilot alejandro muniz quit war iran far alone"
+  },
+  {
+    "id": "aljazeera-240da5676934",
+    "sourceKey": "aljazeera",
+    "sourceName": "Al Jazeera",
+    "title": "Iraqi militias protest government disarmament order",
+    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+    "publishedAt": "2026-12-20T01:00:05.000Z",
+    "excerpt": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+    "topicTags": [
+      "middle-east"
+    ],
+    "language": "en",
+    "region": "middle-east",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "iraqi militias protest government disarmament order supporters iraq kataib hezbollah rallied basra government issued disarmament order"
+  },
+  {
+    "id": "tass-476a968f331d",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "Adequate response to follow no matter who tries testing 'Russia’s limits' — Putin",
+    "originalUrl": "https://tass.com/politics/2238403",
+    "publishedAt": "2026-12-20T00:42:01.000Z",
+    "excerpt": "The guarantee of this is the unity of the people, the strength of civil society, political system and the great potential of Russian domestic special services, Vladimir Putin said",
+    "topicTags": [
+      "ukraine-russia"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "adequate response follow matter who tries testing russia limits putin guarantee unity people strength civil society political system great potential russian domestic special services vladimir putin said"
+  },
+  {
+    "id": "tass-0e77f2e6a1a5",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "Foreign intel services resort to all means to undermine Russia’s sovereignty — Putin",
+    "originalUrl": "https://tass.com/politics/2238401",
+    "publishedAt": "2026-12-20T00:09:58.000Z",
+    "excerpt": "The Russian President noted that they also practice economic and information pressure",
+    "topicTags": [
+      "ukraine-russia",
+      "trade"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "foreign intel services resort means undermine russia sovereignty putin russian president noted they practice economic information pressure"
+  },
+  {
+    "id": "reuters-1921cc74a7d0",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+    "publishedAt": "2026-12-19T22:28:08.000Z",
+    "excerpt": "Yemen's Houthis threaten Saudi ports after Ras Isa operation  Reuters",
+    "topicTags": [
+      "geopolitics",
+      "conflict"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "yemen houthis threaten saudi ports ras isa operation reuters yemen houthis threaten saudi ports ras isa operation reuters"
+  },
+  {
+    "id": "reuters-0c235eeac28f",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "Vandals daub paint on mural at Ukraine's Babyn Yar, site of mass Nazi killings - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0Z5Y3VCbVVpVU5VaXZ4UmphcXp5NWtvMEg5bkdsNmh3MWhDR0gzVC0xUWZ3a3p5SGl5OFoyb3h4NTB3ZE9CMHB1b3l2a1BXRUR3Mkh5UFlZekc1V3pwcFRIV3NIcXBBaGN6UTI3MVA2aWlHa05BUUxQSFNxZDNEMjJIdHFFSmRvajlVTHkyWHJucUcxcjV5aWFNdUE2VlVDM1haTUg3dk0wdjdBYUE?oc=5",
+    "publishedAt": "2026-12-19T21:54:49.000Z",
+    "excerpt": "Vandals daub paint on mural at Ukraine's Babyn Yar, site of mass Nazi killings  Reuters",
+    "topicTags": [
+      "ukraine-russia"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "vandals daub paint mural ukraine babyn yar site mass nazi killings reuters vandals daub paint mural ukraine babyn yar site mass nazi killings reuters"
+  },
+  {
+    "id": "kyivindependent-5cf46d7c298b",
+    "sourceKey": "kyivindependent",
+    "sourceName": "Kyiv Independent",
+    "title": "Ukraine wants to return 2,000 civilians imprisoned by Russia, ombudsman says - The Kyiv Independent",
+    "originalUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcmV0djNBemN3VHl6N0xXd05RbDFXNzVMYjV6VUJLWnd4NjgxRUhINDZzVDBNd19XVWRuTjBPTGxrcUhIYkpMMFBIa3JpckJDWElxdVBEclplU2w2TVZZNGNQbTJmMVVRdmdUajlVaGY5NF9OM3UwUEJtbndMZG1NOUJkVDcyRFRidTltbm1JbTFMMUZZcWRhcEdWcVBpYmZXNXJUcHpiSQ?oc=5",
+    "publishedAt": "2026-12-19T21:50:34.000Z",
+    "excerpt": "Ukraine wants to return 2,000 civilians imprisoned by Russia, ombudsman says  The Kyiv Independent",
+    "topicTags": [
+      "ukraine-russia",
+      "civilian-impact"
+    ],
+    "language": "en",
+    "region": "eastern-europe",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "ukraine wants return 000 civilians imprisoned russia ombudsman says kyiv independent ukraine wants return 000 civilians imprisoned russia ombudsman says kyiv independent"
+  },
+  {
+    "id": "reuters-ccd0e51520a9",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "Trump says he wants group probing alleged China interference to work longer - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnRXX3FaV3RQN0R2VE5IOEtRSzFPQUpnenI4NWI1S253XzE1R3lMVWRxbTB6LU03NEkxYklBREJZRWtoY0xGUUoyMVJCXzJGdV9DRlIyMVR2SnF6NTZyd0pkazV3Mk9sY1NNbGtlaVI4M2tVM1J0RWlVQkxzdEJjYks5cHREMXl5c19GVzh5TWI0M3JMenhvaG8wYnZwM0hROHVUQkI3aC0xV3NPSEdDUXlYX1c?oc=5",
+    "publishedAt": "2026-12-19T21:13:06.000Z",
+    "excerpt": "Trump says he wants group probing alleged China interference to work longer  Reuters",
+    "topicTags": [
+      "china",
+      "usa"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "trump says wants group probing alleged china interference work longer reuters trump says wants group probing alleged china interference work longer reuters"
+  },
+  {
+    "id": "tass-aa2b85392503",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "Slovakia to defend its interests in negotiations on Ukraine’s EU membership — PM",
+    "originalUrl": "https://tass.com/world/2238383",
+    "publishedAt": "2026-12-19T21:05:47.000Z",
+    "excerpt": "Robert Fico stressed that Slovakia will firmly defend its agriculture",
+    "topicTags": [
+      "ukraine-russia",
+      "diplomacy",
+      "eu"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "slovakia defend interests negotiations ukraine membership robert fico stressed slovakia firmly defend agriculture"
+  },
+  {
+    "id": "tass-092b5bbd7b6e",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "Pentagon sees positive signs in settlement in Ukraine",
+    "originalUrl": "https://tass.com/world/2238377",
+    "publishedAt": "2026-12-19T20:27:01.000Z",
+    "excerpt": "Under Secretary of Defense for Political Affairs Elbridge Colby cited the exchange of prisoners of war as an example",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "usa",
+      "defense"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "pentagon sees positive signs settlement ukraine secretary defense political affairs elbridge colby cited exchange prisoners war example"
+  },
+  {
+    "id": "reuters-d8c6e4f7d033",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc?oc=5",
+    "publishedAt": "2026-12-19T20:21:06.000Z",
+    "excerpt": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports  Reuters",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "defense"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "links russia gru military intelligence serbia plant blasts nyt reports reuters links russia gru military intelligence serbia plant blasts nyt reports reuters"
+  },
+  {
+    "id": "tass-c79ae2d33044",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "Pentagon does not see US stuck in war against Iran",
+    "originalUrl": "https://tass.com/world/2238375",
+    "publishedAt": "2026-12-19T20:17:07.000Z",
+    "excerpt": "Deputy Secretary of War for Political Affairs Elbridge Colby noted that the US have achieved in degrading Iran's ability to project military force in the region",
+    "topicTags": [
+      "conflict",
+      "middle-east",
+      "iran",
+      "usa",
+      "defense"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "pentagon see stuck war against iran deputy secretary war political affairs elbridge colby noted achieved degrading iran ability project military force region"
+  },
+  {
+    "id": "tass-0ac6dc902255",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "Saudi Arabia intercepts three vessels carrying contraband for Houthis",
+    "originalUrl": "https://tass.com/world/2238373",
+    "publishedAt": "2026-12-19T20:09:00.000Z",
+    "excerpt": "According to Major General Turki al-Maliki, these vessels violated the UN Verification and Inspection Mechanism for Yemen by entering the republic’s territorial waters without the necessary permits",
+    "topicTags": [
+      "sanctions",
+      "defense"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "saudi arabia intercepts three vessels carrying contraband houthis according major general turki maliki vessels violated verification inspection mechanism yemen entering republic territorial waters without necessary permits"
+  },
+  {
+    "id": "tass-a7a0db843a41",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "NATO calls on large companies to prepare for war",
+    "originalUrl": "https://tass.com/world/2238369",
+    "publishedAt": "2026-12-19T19:37:58.000Z",
+    "excerpt": "He also said that he is discussing whether the companies would meet the alliance’s needs in a conflict",
+    "topicTags": [
+      "conflict",
+      "geopolitics"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "nato calls large companies prepare war said discussing whether companies meet alliance needs conflict"
+  },
+  {
+    "id": "kyivindependent-fc91e75267db",
+    "sourceKey": "kyivindependent",
+    "sourceName": "Kyiv Independent",
+    "title": "Fire breaks out at major aviation, defense company in France - The Kyiv Independent",
+    "originalUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMERDcnoyNHpzbEhnYzhxdVlERDVFQlJyb3liSFJ1SVZ2MUl1ZUxYM3VlenprRGEwZThVSGdoWTZ2NnlLcW5wZmRDYThva0JjSDluZW55S1dkc1Bncm05SzVmb0c2cm9ZUUxYOWdqUk9MZ1VodGp5MEdoaER4dzVuVjA4dXBhTzhtc3hHelJXTG1DZw?oc=5",
+    "publishedAt": "2026-12-19T19:30:45.000Z",
+    "excerpt": "Fire breaks out at major aviation, defense company in France  The Kyiv Independent",
+    "topicTags": [
+      "ukraine-russia",
+      "defense"
+    ],
+    "language": "en",
+    "region": "eastern-europe",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "fire breaks major aviation defense company france kyiv independent fire breaks major aviation defense company france kyiv independent"
+  },
+  {
+    "id": "tass-6a6f5e017df8",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "Iran seeks to suspend shipping in Strait of Hormuz until December 20 over bad weather",
+    "originalUrl": "https://tass.com/world/2238365",
+    "publishedAt": "2026-12-19T19:14:40.000Z",
+    "excerpt": "According to him, the movement of large·tonnage and passenger vessels, fishing and pleasure boats should be suspended, while commercial vessels should be prohibited from entering or leaving ports",
+    "topicTags": [
+      "middle-east",
+      "iran"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "iran seeks suspend shipping strait hormuz until december bad weather according him movement large tonnage passenger vessels fishing pleasure boats suspended while commercial vessels prohibited entering leaving ports"
+  },
+  {
+    "id": "tass-70c12b40f659",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "New Congress to investigate circumstances of start of war with Iran — senator",
+    "originalUrl": "https://tass.com/world/2238361",
+    "publishedAt": "2026-12-19T19:14:17.000Z",
+    "excerpt": "The senator plans to hold a series of hearings on the issue",
+    "topicTags": [
+      "conflict",
+      "middle-east",
+      "iran",
+      "usa",
+      "geopolitics"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "new congress investigate circumstances start war iran senator senator plans hold series hearings issue"
+  },
+  {
+    "id": "bbc-863b5ae581e8",
+    "sourceKey": "bbc",
+    "sourceName": "BBC News",
+    "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T19:12:38.000Z",
+    "excerpt": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+    "topicTags": [
+      "middle-east",
+      "defense"
+    ],
+    "language": "en",
+    "region": "europe",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "top democrat outraged plan ship 6bn arms israel department state says sell 8bn 1bn weapons four allies"
+  },
+  {
+    "id": "tass-fa8b9d63074f",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "Figure skater Trusova wins Russian championship in Chelyabinsk",
+    "originalUrl": "https://tass.com/sports/2238357",
+    "publishedAt": "2026-12-19T18:55:13.000Z",
+    "excerpt": "She scored 241.69 points in total for the short and free programs",
+    "topicTags": [
+      "ukraine-russia"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "figure skater trusova wins russian championship chelyabinsk she scored 241 points total short free programs"
+  },
+  {
+    "id": "tass-85460e21f2fb",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "Figure skaters Boikova and Kozlovskii win Russian championship in pairs",
+    "originalUrl": "https://tass.com/sports/2238355",
+    "publishedAt": "2026-12-19T18:54:40.000Z",
+    "excerpt": "Second place was taken by Anastasia Mishina and Aleksander Galliamov",
+    "topicTags": [
+      "ukraine-russia"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "figure skaters boikova kozlovskii win russian championship pairs second place taken anastasia mishina aleksander galliamov"
+  },
+  {
+    "id": "tass-f42538c28bf0",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "Russian skeleton athlete Fettel wins silver at European Cup stage",
+    "originalUrl": "https://tass.com/sports/2238353",
+    "publishedAt": "2026-12-19T18:00:38.000Z",
+    "excerpt": "Fettel, 24, is the Russian champion and a bronze medalist of the Russian Cup in mixed team competitions",
+    "topicTags": [
+      "ukraine-russia",
+      "eu"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "russian skeleton athlete fettel wins silver european cup stage fettel russian champion bronze medalist russian cup mixed team competitions"
+  },
+  {
+    "id": "tass-b143b86a8fc7",
+    "sourceKey": "tass",
+    "sourceName": "TASS",
+    "title": "Russia downs 18 Ukrainian drones over regions and Black Sea",
+    "originalUrl": "https://tass.com/defense/2238343",
+    "publishedAt": "2026-12-19T17:56:54.000Z",
+    "excerpt": "During the day, between 8:00 a.m. Moscow time (5:00 a.m. GMT) and 8:00 p.m. Moscow time (5:00 p.m. GMT) the air defense forces on duty destroyed 18 Ukrainian aircraft·type unmanned aerial vehicles over the territory of the Belgorod Region and over the Black Sea",
+    "topicTags": [
+      "ukraine-russia",
+      "defense",
+      "conflict"
+    ],
+    "language": "en",
+    "region": "russia",
+    "imageUrl": null,
+    "linkStatus": "valid",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "russia downs ukrainian drones regions black sea during day moscow time gmt moscow time gmt air defense forces duty destroyed ukrainian aircraft type unmanned aerial vehicles territory belgorod region black sea"
+  },
+  {
+    "id": "bbc-d4d299a5fe23",
+    "sourceKey": "bbc",
+    "sourceName": "BBC News",
+    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T17:22:40.000Z",
+    "excerpt": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "eu",
+      "geopolitics"
+    ],
+    "language": "en",
+    "region": "europe",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "romania accuses russia attacking three cargo ships nato country waters concern growing across europe russian moves against countries backing ukraine"
+  },
+  {
+    "id": "ap-963e9e390b80",
+    "sourceKey": "ap",
+    "sourceName": "Associated Press",
+    "title": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander - AP News",
+    "originalUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5",
+    "publishedAt": "2026-12-19T17:07:00.000Z",
+    "excerpt": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander  AP News",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "defense"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "ukraine charges suspect kyiv car bomb killed military commander news ukraine charges suspect kyiv car bomb killed military commander news"
+  },
+  {
+    "id": "kyivindependent-c6f41c3c2796",
+    "sourceKey": "kyivindependent",
+    "sourceName": "Kyiv Independent",
+    "title": "Exclusive: Drone chief Magyar unveils Operation Griffin's Claws, Kyiv's master plan to cut off Crimea - The Kyiv Independent",
+    "originalUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1B1Y1F4Q3dHWmg5RXU2dXJTMlZZYVA1UTlERmJsXzMwajN1WEdRZHVXM2gxcmYtdjFKOTZueFpHLXlDakdQemdtMk5kT0xYMUMyd3RNMzNwU1NZSUNPWE1LaWYwTkREdGlHZkQ0Q05OV2ZhY2oxQzVnekFIekk2RTQxNDVyWWdRT3VONGxaajRxZ2h0WVR1NFVUX0tKZzN2TXFmRVNzeVltc3VzOWRYWUowZXBQb0NMeHJadUVuaE9PTU9Q?oc=5",
+    "publishedAt": "2026-12-19T16:41:41.000Z",
+    "excerpt": "Exclusive: Drone chief Magyar unveils Operation Griffin's Claws, Kyiv's master plan to cut off Crimea  The Kyiv Independent",
+    "topicTags": [
+      "ukraine-russia"
+    ],
+    "language": "en",
+    "region": "eastern-europe",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "exclusive drone chief magyar unveils operation griffin claws kyiv master plan cut off crimea kyiv independent exclusive drone chief magyar unveils operation griffin claws kyiv master plan cut off crimea kyiv independent"
+  },
+  {
+    "id": "bbc-64173852d5ae",
+    "sourceKey": "bbc",
+    "sourceName": "BBC News",
+    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T15:59:59.000Z",
+    "excerpt": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+    "topicTags": [
+      "ukraine-russia"
+    ],
+    "language": "en",
+    "region": "europe",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "ukraine says identified suspect kyiv car bomb killed senior general ukrainian officials released name man they want charge absentia terrorism offences"
+  },
+  {
+    "id": "reuters-7fc3ad9ac403",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "Trump administration moves to send Israel nearly $7 billion in arms, officials say - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
+    "publishedAt": "2026-12-19T15:53:20.000Z",
+    "excerpt": "Trump administration moves to send Israel nearly $7 billion in arms, officials say  Reuters",
+    "topicTags": [
+      "middle-east",
+      "usa",
+      "defense"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "trump administration moves send israel nearly billion arms officials say reuters trump administration moves send israel nearly billion arms officials say reuters"
+  },
+  {
+    "id": "reuters-cca7cd1c54d8",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2tKbm5KTmtiQWNQMjNkNWl5TFdkVUZTamd4V1lfVVBOdHFvb01IUl9fMFlJRHE3eE42eE5lSjF1TlFWU3FvbE9raF9adzU3ZzdtQTNHVVJXdUxFcmNlWjdoSHlWVUd5aTY2QjRlSkU5YXdJdjFuc0RyMXhmakdLNzdXd2V2UDZJQW1WZnUxTHBybktzV1E0QUkwZXhQM3gzWWd5dlg4NVBxVV9oYXRjd2RmRVE3TVhodEZsU1h2RmJRaGdXNDllbndxMjlQSFVZWkE?oc=5",
+    "publishedAt": "2026-12-19T15:32:54.000Z",
+    "excerpt": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest  Reuters",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "russian state backed blockbuster glorifies tsar praised putin war conquest reuters russian state backed blockbuster glorifies tsar praised putin war conquest reuters"
+  },
+  {
+    "id": "reuters-2f7bf692dfba",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+    "publishedAt": "2026-12-19T15:26:28.000Z",
+    "excerpt": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says  Reuters",
+    "topicTags": [
+      "conflict",
+      "middle-east",
+      "iran",
+      "usa"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "exclusive senate probe trump took war iran senior lawmaker says reuters exclusive senate probe trump took war iran senior lawmaker says reuters"
+  },
+  {
+    "id": "reuters-f0e3dc7c6a2e",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+    "publishedAt": "2026-12-19T14:17:35.000Z",
+    "excerpt": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region  Reuters",
+    "topicTags": [
+      "energy"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "yemen houthis say they hit power stations saudi arabia jazan region reuters yemen houthis say they hit power stations saudi arabia jazan region reuters"
+  },
+  {
+    "id": "reuters-9efd0151b0a2",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB?oc=5",
+    "publishedAt": "2026-12-19T14:12:24.000Z",
+    "excerpt": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks  Reuters",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "energy"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "ukraine says hit oil refinery southern russia while three injured drone attacks reuters ukraine says hit oil refinery southern russia while three injured drone attacks reuters"
+  },
+  {
+    "id": "reuters-afb7301bdfe7",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
+    "publishedAt": "2026-12-19T13:12:12.000Z",
+    "excerpt": "Romanian president blames Russia for drone strikes on ships in the Black Sea  Reuters",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "romanian president blames russia drone strikes ships black sea reuters romanian president blames russia drone strikes ships black sea reuters"
+  },
+  {
+    "id": "bbc-a7de8fb3f0fd",
+    "sourceKey": "bbc",
+    "sourceName": "BBC News",
+    "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T13:01:23.000Z",
+    "excerpt": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+    "topicTags": [
+      "ukraine-russia"
+    ],
+    "language": "en",
+    "region": "europe",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "sydney host william environmental earthshot prize 2027 prince wales says region frontline many challenges our planet faces"
+  },
+  {
+    "id": "kyivindependent-64886b505128",
+    "sourceKey": "kyivindependent",
+    "sourceName": "Kyiv Independent",
+    "title": "Japan pledges $3.5 billion World Bank 2027 budget support to Ukraine, Zelensky says - The Kyiv Independent",
+    "originalUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQllHcWJhT05SdGd2OS1HOGdsM0hiWjZlNjR0dmtranc4TURFczhNSjZVckhMQll2QmJ1LW9qSGVYSzJHVjhHNzUzNE1UZFBXVkZsUldaXzJMMmJpMm9xTzE4M0ptcGZ3bTRPcXJCQmVBX1oxclZJOWVSYklranBNZ3c5MFZXX1FKUVhEX01qZUtSRFh1TUJMYnlSZ1VHYS1BUjdpd21hSE1YSko5VzY0?oc=5",
+    "publishedAt": "2026-12-19T12:33:41.000Z",
+    "excerpt": "Japan pledges $3.5 billion World Bank 2027 budget support to Ukraine, Zelensky says  The Kyiv Independent",
+    "topicTags": [
+      "ukraine-russia",
+      "sanctions"
+    ],
+    "language": "en",
+    "region": "eastern-europe",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "japan pledges billion world bank 2027 budget support ukraine zelensky says kyiv independent japan pledges billion world bank 2027 budget support ukraine zelensky says kyiv independent"
+  },
+  {
+    "id": "reuters-03b08f7ace4d",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "US Treasury lifts sanctions on six companies and nine tankers - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
+    "publishedAt": "2026-12-19T09:17:43.000Z",
+    "excerpt": "US Treasury lifts sanctions on six companies and nine tankers  Reuters",
+    "topicTags": [
+      "sanctions"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "treasury lifts sanctions six companies nine tankers reuters treasury lifts sanctions six companies nine tankers reuters"
+  },
+  {
+    "id": "bbc-cb97c1e13fba",
+    "sourceKey": "bbc",
+    "sourceName": "BBC News",
+    "title": "US says thousands of Somali refugees could be deported",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T07:27:23.000Z",
+    "excerpt": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+    "topicTags": [
+      "civilian-impact"
+    ],
+    "language": "en",
+    "region": "europe",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "says thousands somali refugees deported state department claims somali refugees present persistent terrorist threat"
+  },
+  {
+    "id": "kyivindependent-366cce392dea",
+    "sourceKey": "kyivindependent",
+    "sourceName": "Kyiv Independent",
+    "title": "UN Security Council to appoint caretaker after failing to agree on new secretary-general, diplomats say - The Kyiv Independent",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOODZ6U3c0S19pZUZCa1dEZ3JCNGt5YXFOM2hHWHc1cmxwSGpuVVc0RTNPX3U5N0ZPd0g3MjB6SW9URVhEUUJjZnk0dlM5WnVKUXMxcldhanh6UmY5WWRRUlU4dGF5QVNaTmgyVHdlRUY5VHVNWVBOZm1na0M2ekJveTBJZFlRbXJsVXFDSi1Peno4WlIzQmdQaUxRZUxGQVEwM0ZTaUhVdlVjazR5Zy1ic0RnUkFVemxjclR1THQyUFp6cGtsUGpPY1BfYw?oc=5",
+    "publishedAt": "2026-12-19T02:21:24.000Z",
+    "excerpt": "UN Security Council to appoint caretaker after failing to agree on new secretary-general, diplomats say  The Kyiv Independent",
+    "topicTags": [
+      "ukraine-russia",
+      "diplomacy"
+    ],
+    "language": "en",
+    "region": "eastern-europe",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "security council appoint caretaker failing agree new secretary general diplomats say kyiv independent security council appoint caretaker failing agree new secretary general diplomats say kyiv independent"
+  },
+  {
+    "id": "reuters-abaab5932be3",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "Russia accuses Ukraine of Black Sea escalation - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5",
+    "publishedAt": "2026-12-19T00:33:43.000Z",
+    "excerpt": "Russia accuses Ukraine of Black Sea escalation  Reuters",
+    "topicTags": [
+      "ukraine-russia"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "russia accuses ukraine black sea escalation reuters russia accuses ukraine black sea escalation reuters"
+  },
+  {
+    "id": "reuters-ba6e21f116c3",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
+    "publishedAt": "2026-12-18T21:33:27.000Z",
+    "excerpt": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia  Reuters",
+    "topicTags": [
+      "energy"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "yemen houthis say they targeted energy facilities across saudi arabia reuters yemen houthis say they targeted energy facilities across saudi arabia reuters"
+  },
+  {
+    "id": "reuters-8e3f9dd2fcf4",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "Three Black Sea ships struck by drones, Romania says - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5",
+    "publishedAt": "2026-12-18T20:28:26.000Z",
+    "excerpt": "Three Black Sea ships struck by drones, Romania says  Reuters",
+    "topicTags": [
+      "ukraine-russia"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "three black sea ships struck drones romania says reuters three black sea ships struck drones romania says reuters"
+  },
+  {
+    "id": "ap-5f287a51ad57",
+    "sourceKey": "ap",
+    "sourceName": "Associated Press",
+    "title": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire - AP News",
+    "originalUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5",
+    "publishedAt": "2026-12-18T18:17:00.000Z",
+    "excerpt": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire  AP News",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "ukraine strikes crimea kerch bridge zelenskyy urges extended ceasefire news ukraine strikes crimea kerch bridge zelenskyy urges extended ceasefire news"
+  },
+  {
+    "id": "reuters-327efe7e80be",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA?oc=5",
+    "publishedAt": "2026-12-18T18:11:49.000Z",
+    "excerpt": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade  Reuters",
+    "topicTags": [
+      "sanctions",
+      "middle-east",
+      "iran",
+      "trade"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "issues iran related sanctions targeting petroleum petrochemical products trade reuters issues iran related sanctions targeting petroleum petrochemical products trade reuters"
+  },
+  {
+    "id": "kyivindependent-cd1820a6205d",
+    "sourceKey": "kyivindependent",
+    "sourceName": "Kyiv Independent",
+    "title": "Ukraine is given a choice between surrender and death - The Kyiv Independent",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVHQtVlB5bVVOSlJKaVBUWXRGdWxXTkFZZUdRNnJmY3JEUVRTZWpNRjEzakw2RkxwSW55dGVhQkp3MFZlOUxKQWJ6d3k0NmlvU2hmRnlrRGRTZkN4Q0hTXzVQSE41RnA0Q1laelVfQUI3am1MTUJNRzhUdUdueE5PV3gydUhpVEY0LVE?oc=5",
+    "publishedAt": "2026-12-18T17:40:01.000Z",
+    "excerpt": "Ukraine is given a choice between surrender and death  The Kyiv Independent",
+    "topicTags": [
+      "ukraine-russia"
+    ],
+    "language": "en",
+    "region": "eastern-europe",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "ukraine given choice surrender death kyiv independent ukraine given choice surrender death kyiv independent"
+  },
+  {
+    "id": "reuters-f620668b92db",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "Iran investigates shooting that killed four at Friday prayers - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZG5kUTg5VU5iNTE0X3pQd2ZVUHdHaExnTXNqREx2YkV0eTdtajRieWk2Y3E0YUZISWN4X2NVcFdHMmhkVUVsaVJCdzhfOVYtWmo5U2Rib1o3QWNCVzlDVE1RdjVnLUVLbHlfY1M3QWc1NHRFZDN5ZTJNU2I5cUY0ZHdCMXBveTl3ODBYZDFwaEFyLVlFdjJqQjA2aTNqQkZiU3YtbUxKSUltbmhtWTdMNW01VQ?oc=5",
+    "publishedAt": "2026-12-18T17:36:43.000Z",
+    "excerpt": "Iran investigates shooting that killed four at Friday prayers  Reuters",
+    "topicTags": [
+      "middle-east",
+      "iran"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "iran investigates shooting killed four friday prayers reuters iran investigates shooting killed four friday prayers reuters"
+  },
+  {
+    "id": "kyivindependent-d5555fcd4a42",
+    "sourceKey": "kyivindependent",
+    "sourceName": "Kyiv Independent",
+    "title": "Two Ukrainian soldiers evacuated from front line positions after over 14 months - The Kyiv Independent",
+    "originalUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcE1mWDBfMHgxNFNZQlJMVHhUOG1WRTdaZWVtSWgzY253SFNJS3M3Y1NuOUxVT1dLN0tTN2Q4cV9QdTZZaWJSQURqS1dzSUtyc1gtUkR1VE51anJCRzZxQ0hvdlRIb0Z2b01KdDlYenNYdEw4MkxWUWdKaEZHalBISjgzTVVvMlk0VWZ4U3F3ZUxGaTlwa2NGZndzYXpFS3NPbEpoVHFQMmlyanhZ?oc=5",
+    "publishedAt": "2026-12-18T16:13:22.000Z",
+    "excerpt": "Two Ukrainian soldiers evacuated from front line positions after over 14 months  The Kyiv Independent",
+    "topicTags": [
+      "ukraine-russia"
+    ],
+    "language": "en",
+    "region": "eastern-europe",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "two ukrainian soldiers evacuated front line positions months kyiv independent two ukrainian soldiers evacuated front line positions months kyiv independent"
+  },
+  {
+    "id": "ap-340c76ed8be3",
+    "sourceKey": "ap",
+    "sourceName": "Associated Press",
+    "title": "Japan adopts security strategy to boost the country's defense capability and weapons industry - AP News",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1BiRFN5b25HTUpnVUhMZmhPUldLWElpTEM0UWdCUjhmamVqSDFNbDhoQ1NicFpDdHh3WmpGNHI1UzNCejNjdFdGeFRNSnFQTVlzS1NjRmhncDFuMFZuUHRqcWJlNjlzRWI0SWFUMWdkc1ltMUVyQ2E5MnpaaWxPTnNVYklYV21qdmZuQU96NW5LRW11UlRDMEFDZTFySTRaXzR5T1MwNGx4TUxJYUZ2emM2RQ?oc=5",
+    "publishedAt": "2026-12-18T15:38:00.000Z",
+    "excerpt": "Japan adopts security strategy to boost the country's defense capability and weapons industry  AP News",
+    "topicTags": [
+      "defense"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "japan adopts security strategy boost country defense capability weapons industry news japan adopts security strategy boost country defense capability weapons industry news"
+  },
+  {
+    "id": "kyivindependent-8703c47f41d5",
+    "sourceKey": "kyivindependent",
+    "sourceName": "Kyiv Independent",
+    "title": "Russian attack on Zaporizhzhia kills ballerina Nataliia Korobochka - The Kyiv Independent",
+    "originalUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObVhvR3l1RWw0ZXlwdEwybWlLWFBEdXdNQWY5UXFjcTZ3Sk5KcDQxbG5yb1lHQWJBM3VrQUNiZWs1aXJ1cGZSUzN4LWRjaVRubnFWV2JTRmJqVDJzSDRQU3dpMVdrN0dxazlWQWE2Znc1N0ZULV8wUll2bDR1OGJlUm9mbG4yOVBERXdaZGx1TjF3Ykl4T0pYbG43cWhVT1Rf?oc=5",
+    "publishedAt": "2026-12-18T14:53:02.000Z",
+    "excerpt": "Russian attack on Zaporizhzhia kills ballerina Nataliia Korobochka  The Kyiv Independent",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict"
+    ],
+    "language": "en",
+    "region": "eastern-europe",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "russian attack zaporizhzhia kills ballerina nataliia korobochka kyiv independent russian attack zaporizhzhia kills ballerina nataliia korobochka kyiv independent"
+  },
+  {
+    "id": "reuters-711e697bb5a1",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjloblotR184U1RHSWc4QWpZdW9IcmdrbTBTRXpQbmtoT29hazZZLTFuLUdUMVZOMWN4ZFlFbFZJV2pLYjZsMWJSV3ZUY3lrVFNSR1hsd2JVTFZtVjJzNEg3V3EtMGk5OU9qTmhMRGFJWGNscXNsSzhadGRpU1haNHhoTm40bVdMNjBfdVZKZTRBcXdQVXh4UW1RUnhFWEJldWY5X3FiZXNiRWR2YUZpd19sd21LY0dPdjA0?oc=5",
+    "publishedAt": "2026-12-18T13:34:39.000Z",
+    "excerpt": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks  Reuters",
+    "topicTags": [
+      "conflict",
+      "diplomacy",
+      "energy",
+      "middle-east",
+      "iran"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "uae stocks slide iran strikes oil tankers denies serious talks reuters uae stocks slide iran strikes oil tankers denies serious talks reuters"
+  },
+  {
+    "id": "reuters-c263c2124c45",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "Water polo-Russia thrown out of women's World Cup event after EU sanctions - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWGRZNGR6V3dDSFlGWndIdGZHUnBzRFhTSEtCY0s2dDBLcFR3VGtRRVJHem11WGxXZFFsQ3ZUVFktUjIwT2loY3llMHAzVWlGUld5V3BwRUc0OFZDekNNSlBBRkJ3UXEzQkFxM05DbjVDNms5RTVLMXFDS0pobXd1RDlPX1NQWlNtX2NtSmExNnVxY3M4a0tMZlVPSEJLNDBhRUtrZnZpLXhnSlhpb3JyMGNHRQ?oc=5",
+    "publishedAt": "2026-12-18T13:22:47.000Z",
+    "excerpt": "Water polo-Russia thrown out of women's World Cup event after EU sanctions  Reuters",
+    "topicTags": [
+      "ukraine-russia",
+      "sanctions",
+      "eu"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "water polo russia thrown women world cup event sanctions reuters water polo russia thrown women world cup event sanctions reuters"
+  },
+  {
+    "id": "kyivindependent-11af2a89c7c6",
+    "sourceKey": "kyivindependent",
+    "sourceName": "Kyiv Independent",
+    "title": "Dobropillia in Donetsk Oblast cleared of Russian troops despite being outnumbered 4 to 1, Ukrainian military says - The Kyiv Independent",
+    "originalUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeWYzM01qTXAyM0N2eWlnVjZNRjBpM0lfNHBqbVRITEVwbFRxVDVwZFpfZDZYTXI2bVFuc0pGOGZ4cXpHeGxSYUo1QUJMSEFXbjA2c29yWkdqX0FOOHVHa3FFRkZudFhWWTlRQWlvYlNaX0pSTVdDVHVoRF9oN0lPWFVYblpNMkllejQ5N1JSNHh0dmFKbFZIVTVqQ1hCRkNPZl9JOVhNUjhXM292SFJzTnN3cGt6WnRueU9rSzlvSGNEVUJpMmMxb1NybzdEdXNWVlRRdWZMTEM?oc=5",
+    "publishedAt": "2026-12-18T12:48:52.000Z",
+    "excerpt": "Dobropillia in Donetsk Oblast cleared of Russian troops despite being outnumbered 4 to 1, Ukrainian military says  The Kyiv Independent",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "defense"
+    ],
+    "language": "en",
+    "region": "eastern-europe",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "dobropillia donetsk oblast cleared russian troops despite being outnumbered ukrainian military says kyiv independent dobropillia donetsk oblast cleared russian troops despite being outnumbered ukrainian military says kyiv independent"
+  },
+  {
+    "id": "reuters-a3955d2b78ac",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "Countries barring Russian athletes should lose right to host events, says sports minister - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFEwalo0U0JUVXkwaUJNaV9fb2diNzMyQTEzYWlraVAyV3pvSkI5azhNSTR2SUIyekRmcDllNFZhcG1NelVQaWszMDN5Qk4zU2xxUF9wSm11S0Q3bWpyd0VTREM5T3ZGdUZNY1pON3BJNW5OZWM0ZEdCc0UwSWtHdnZQNXl0UUE3VXJzelpUVWs1UEFJRFo5VXJSM3MySVo1NF9BMDN1d3REeUswa3lyMHBOa2Q4YlViQU9RWnJ6X0Z3NWlxSVFIeA?oc=5",
+    "publishedAt": "2026-12-18T12:18:19.000Z",
+    "excerpt": "Countries barring Russian athletes should lose right to host events, says sports minister  Reuters",
+    "topicTags": [
+      "ukraine-russia"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "countries barring russian athletes lose right host events says sports minister reuters countries barring russian athletes lose right host events says sports minister reuters"
+  },
+  {
+    "id": "reuters-e62b982244f1",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "Former German chancellor Schroeder leaves Russian company board after EU sanctions - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVZCb09ES2FGTVdwWTJ2UHZ4R1o5QmJjLVFXVWtzVlJVdGwxTjJVU0Q3aGlpcjNFXzZjZVVVdDJGZWlsQUhxeUI4MENmd2xzTkZMQnBtdUFJTEk4d3lVVkh0ZWJMODdFUGh3S3BRcGF5cTNGeGRYZDFTOUJONEZLOXhOQ2RzeXhKWjVLRlpNUl9iRHlSV19UUlNrbmcxWUVlb1RmbEdoWVZaVmpMX2RsU1dKR2ROakp4ZDZZaVFMSHVCZmJFN3A4?oc=5",
+    "publishedAt": "2026-12-18T11:16:51.000Z",
+    "excerpt": "Former German chancellor Schroeder leaves Russian company board after EU sanctions  Reuters",
+    "topicTags": [
+      "ukraine-russia",
+      "sanctions",
+      "eu"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "former german chancellor schroeder leaves russian company board sanctions reuters former german chancellor schroeder leaves russian company board sanctions reuters"
+  },
+  {
+    "id": "reuters-afa6681f8c3d",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5",
+    "publishedAt": "2026-12-18T11:00:00.000Z",
+    "excerpt": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel  Reuters",
+    "topicTags": [
+      "middle-east"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "gaza new gunmen inside palestinian militias working israel reuters gaza new gunmen inside palestinian militias working israel reuters"
+  },
+  {
+    "id": "ap-88cf943a6658",
+    "sourceKey": "ap",
+    "sourceName": "Associated Press",
+    "title": "Ukraine broadens its EU negotiations in a major symbolic step toward membership - AP News",
+    "originalUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxORl9KajFmbnU1WHU5aElGdC1tN1ZINGNsX3VVbE5tbDhBenBGSy1vbWRlamltTHhuT3RHQ2NaYkQyc3BGenk1Wnk5VzAzN05lcm9mWkp3aTNRM0FGMEFLa2hLSkVKQkJDUDM3RWFRN3ZXQ2R5VmViN21MNjFUREJuRWt0TlhqT05CanRWVi1SaGRLdC16QVZRSm9pMDREZw?oc=5",
+    "publishedAt": "2026-12-18T10:47:00.000Z",
+    "excerpt": "Ukraine broadens its EU negotiations in a major symbolic step toward membership  AP News",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "diplomacy",
+      "eu"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "ukraine broadens negotiations major symbolic step toward membership news ukraine broadens negotiations major symbolic step toward membership news"
+  },
+  {
+    "id": "kyivindependent-cc104f518d12",
+    "sourceKey": "kyivindependent",
+    "sourceName": "Kyiv Independent",
+    "title": "Russian attacks kill 5, injure at least 46 across Ukraine over past day as Zaporizhzhia Oblast reports 20 wounded, including children - The Kyiv Independent",
+    "originalUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPX29Ta2VTbjNJWU9jZUt1TXdMOFRvRDJ6TGtfRzkwZ2cyNXFmeDVaWm1lQjhvd2xZcWNQVzZfVmdxYXprblQ2aEl5NXpfWXcwYWd4bU54WWc2S1JYNVdZdDN2ZWxGVGtUcVhLNFltem5HSWVkU3phanhPczBLSm9ncnQxUjhsUGg1d0tRNnNXSEJSZk03RVV6QjBGU2hSOHltempkeEc4cTduSmlnNk85MzV2dlc1eDFUUTNrT3hLak43bVhGS0s2SWpTYUp0cGJkZXpkeERXQldkMVU2RUtwaU13U1BQejV2Ui1sSnhjcnBnUQ?oc=5",
+    "publishedAt": "2026-12-18T10:38:54.000Z",
+    "excerpt": "Russian attacks kill 5, injure at least 46 across Ukraine over past day as Zaporizhzhia Oblast reports 20 wounded, including children  The Kyiv Independent",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict"
+    ],
+    "language": "en",
+    "region": "eastern-europe",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "russian attacks kill injure least across ukraine past day zaporizhzhia oblast reports wounded including children kyiv independent russian attacks kill injure least across ukraine past day zaporizhzhia oblast reports wounded including children kyiv independent"
+  },
+  {
     "id": "tass-b0e466ac0aba",
     "sourceKey": "tass",
     "sourceName": "TASS",
@@ -375,6 +1967,25 @@
     "clusterCandidateText": "train traffic crimean bridge suspended due attack ukrainian uavs casualties reported result incident"
   },
   {
+    "id": "ap-ca6d59d26482",
+    "sourceKey": "ap",
+    "sourceName": "Associated Press",
+    "title": "Takeaways from AP investigation on Russia’s bombing of a civilian Ukrainian shelter - AP News",
+    "originalUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeWpWZUNDODBXMlFaa0l5T3J5TWtjNEMzS3hVc2c4Qi1uanhjaWhXanN5ZGgzaDhHSTlNVlRDR04zZDNCa2d3dWxVa0VtdjRtZ0xmemhFSGtqdXROMlc3ZGxBamQ4Sm9JemN4aW8xdHRRYy0yUmI1dUhnRlpGNkhvVTBZaTI3di1GaTJXbzhvUDRDb2NEdXNpa2VfT1NFdUxtNXRYMy1kdVVVT2hwbWc5dEJLUXl6dw?oc=5",
+    "publishedAt": "2026-12-18T09:19:00.000Z",
+    "excerpt": "Takeaways from AP investigation on Russia’s bombing of a civilian Ukrainian shelter  AP News",
+    "topicTags": [
+      "ukraine-russia",
+      "civilian-impact"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "takeaways investigation russia bombing civilian ukrainian shelter news takeaways investigation russia bombing civilian ukrainian shelter news"
+  },
+  {
     "id": "tass-91808f6994ae",
     "sourceKey": "tass",
     "sourceName": "TASS",
@@ -413,6 +2024,46 @@
     "clusterCandidateText": "right wing pro netanyahu protests turn violent israel arrests former bears responsibility rampant post election violence says new government"
   },
   {
+    "id": "reuters-7f4b05b41153",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "North Korea says Japan readying to become 'war state' with nuclear-powered subs - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdkVIZUx5STljM0FCM3FWQngxbU9uWndaT0RDbGdnRUM3R21XTkNyMVZYSVBYb01qbWc4YTZrdi15aXNuV0Ywd0lKQWhFaEtnRjREejdVeG15RUltZjd0Vjlia3VIc3AyekJrbmhXVE5wU0VseVZRaG1YNDFyRWc3RG91MU1WWVV0ejg0TGxnZEJMc3hyQjRnTW56RHZzaVMyaVB3dnhvYjZrdXB4VXFpQ0NLMmFHOGI4cUxpUnIyMXd3a2pEUXRFdElsNmswUTh4TTlZ?oc=5",
+    "publishedAt": "2026-12-18T09:08:51.000Z",
+    "excerpt": "North Korea says Japan readying to become 'war state' with nuclear-powered subs  Reuters",
+    "topicTags": [
+      "conflict",
+      "energy",
+      "north-korea",
+      "nuclear"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "north korea says japan readying become war state nuclear powered subs reuters north korea says japan readying become war state nuclear powered subs reuters"
+  },
+  {
+    "id": "reuters-8b2047d249ac",
+    "sourceKey": "reuters",
+    "sourceName": "Reuters",
+    "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight - Reuters",
+    "originalUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
+    "publishedAt": "2026-12-18T09:08:00.000Z",
+    "excerpt": "'Offered a job, not a war': Southeast Asians duped into Russia's fight  Reuters",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "offered job war southeast asians duped russia fight reuters offered job war southeast asians duped russia fight reuters"
+  },
+  {
     "id": "tass-4357eda87a9c",
     "sourceKey": "tass",
     "sourceName": "TASS",
@@ -431,6 +2082,25 @@
     "linkStatus": "valid",
     "ingestionTimestamp": "2026-12-18T10:21:33.333Z",
     "clusterCandidateText": "three people killed ukrainian attack passenger minibus lugansk russian foreign ministry ambassador large rodion miroshnik described ukrainian strike passenger minibus central lugansk cynical crime"
+  },
+  {
+    "id": "ap-b00df7c7606f",
+    "sourceKey": "ap",
+    "sourceName": "Associated Press",
+    "title": "Inside the Ukrainian underground shelter where a Russian strike killed 72 - AP News",
+    "originalUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SSXZMcWhaRVh1VDljX0p5NnpBNVJkdWNFblRzY2cwWnktZFVvd0ZHZk1md0V5cWNyRFpFdGVzRkl3Z1poRC0xYWxRQkp0OTh3TW5HeWJhWkcyc2MxTjB6QnBPejNxOWR6LUZKS1NB?oc=5",
+    "publishedAt": "2026-12-18T09:04:12.000Z",
+    "excerpt": "Inside the Ukrainian underground shelter where a Russian strike killed 72  AP News",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict"
+    ],
+    "language": "en",
+    "region": "global",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "inside ukrainian underground shelter russian strike killed news inside ukrainian underground shelter russian strike killed news"
   },
   {
     "id": "aljazeera-bd312516cd13",
@@ -1155,6 +2825,25 @@
     "clusterCandidateText": "iranian born engineer avoids prison scheme export parts iran reuters iranian born engineer avoids prison scheme export parts iran reuters"
   },
   {
+    "id": "kyivindependent-a1d334c57300",
+    "sourceKey": "kyivindependent",
+    "sourceName": "Kyiv Independent",
+    "title": "Russian double-tap strike injures 5 rescue workers in Zaporizhzhia - The Kyiv Independent",
+    "originalUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcXhmQ3hKSk81NnVwS2RQMUJYZEgwcnhNNkh1TUZIcFU4OUQ0TXNSUnlJUjJ2NENYZUlucG00RzM1Qzg1OHJsa2tGV1RkSnBmTFBOckxNczFNN2pPdFVxTjk2SENKODJJQ3FDTHktaFZBODFsMTJYUnVIdnEzNlp0clc1MXZTblAxNGlWN2ZmU2V1bTlQemp4ZlFwQQ?oc=5",
+    "publishedAt": "2026-12-17T19:26:21.000Z",
+    "excerpt": "Russian double-tap strike injures 5 rescue workers in Zaporizhzhia  The Kyiv Independent",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict"
+    ],
+    "language": "en",
+    "region": "eastern-europe",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "russian double tap strike injures rescue workers zaporizhzhia kyiv independent russian double tap strike injures rescue workers zaporizhzhia kyiv independent"
+  },
+  {
     "id": "ap-fecbf068259b",
     "sourceKey": "ap",
     "sourceName": "Associated Press",
@@ -1348,6 +3037,26 @@
     "clusterCandidateText": "putin outlines plans modernize russia military vows meet war goals ukraine news putin outlines plans modernize russia military vows meet war goals ukraine news"
   },
   {
+    "id": "kyivindependent-70eb13e9ed34",
+    "sourceKey": "kyivindependent",
+    "sourceName": "Kyiv Independent",
+    "title": "At the G20, Putin echoed Hitler to justify Russia’s war on Ukraine - The Kyiv Independent",
+    "originalUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Dd3p0Tlh2N0hKV3VQUlpZR2J4WEhDUzBFMlcxenRKZlNGelE4Z0tFSUpuc0I5anZVVjBvMjFUR1ZzVHRicG02MlZRcW01OFlSdjNkZGpRZlpEV0JsT1BNY1RURnZScDdFRi1kQW94RVpMME5lWWNn?oc=5",
+    "publishedAt": "2026-12-17T17:55:20.000Z",
+    "excerpt": "At the G20, Putin echoed Hitler to justify Russia’s war on Ukraine  The Kyiv Independent",
+    "topicTags": [
+      "ukraine-russia",
+      "conflict",
+      "geopolitics"
+    ],
+    "language": "en",
+    "region": "eastern-europe",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "g20 putin echoed hitler justify russia war ukraine kyiv independent g20 putin echoed hitler justify russia war ukraine kyiv independent"
+  },
+  {
     "id": "reuters-19f41c5f3694",
     "sourceKey": "reuters",
     "sourceName": "Reuters",
@@ -1401,6 +3110,25 @@
     "linkStatus": "unchecked",
     "ingestionTimestamp": "2026-12-18T10:21:33.333Z",
     "clusterCandidateText": "putin wasn miami russia everywhere kyiv independent putin wasn miami russia everywhere kyiv independent"
+  },
+  {
+    "id": "kyivindependent-58f0dbd1db25",
+    "sourceKey": "kyivindependent",
+    "sourceName": "Kyiv Independent",
+    "title": "Ukraine-EU trucking agreement renewed for two years as Black Sea remains blocked - The Kyiv Independent",
+    "originalUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEdEU1c3S0Q3dUVSb2R0MTRrcnBiMTBsZnZBbXViWVd4QzN0ZF9rNmctckRYcXZKay1UN3NTRGZ5bnZyajliVzhILU01Y19ZY29PU2NtMlN1a0FOc0VIakxkWkZmM3VneDJpT1dfaU9iVnVYUkJuMjJmUXpqUTIwTVNoRlUzc19EYy1tcDFkTkJoMmN4RlFRQnhGQlZibGN3YlFqMEFSRC1xRjZEakE?oc=5",
+    "publishedAt": "2026-12-17T16:02:16.000Z",
+    "excerpt": "Ukraine-EU trucking agreement renewed for two years as Black Sea remains blocked  The Kyiv Independent",
+    "topicTags": [
+      "ukraine-russia",
+      "diplomacy"
+    ],
+    "language": "en",
+    "region": "eastern-europe",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "ukraine trucking agreement renewed two years black sea remains blocked kyiv independent ukraine trucking agreement renewed two years black sea remains blocked kyiv independent"
   },
   {
     "id": "bbc-37e08adebce2",
@@ -1801,6 +3529,26 @@
     "linkStatus": "unchecked",
     "ingestionTimestamp": "2026-12-18T10:21:33.333Z",
     "clusterCandidateText": "four peacekeepers killed israeli artillery southern syria agency says israeli military says nepalese peacekeepers killed artillery fire inadvertently hit position golan heights"
+  },
+  {
+    "id": "kyivindependent-719e5da48d12",
+    "sourceKey": "kyivindependent",
+    "sourceName": "Kyiv Independent",
+    "title": "'These are dangerous signals' — Zelensky slams Trump for saying Kyiv doesn't want peace - The Kyiv Independent",
+    "originalUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTndkdjdGdGJKZXo2cEpUNTFlTDB4RDNEdGxhTUhIMmJQOUxoSXN5RkVsMkhIVjJJdjMwbTJrOFpCYXIxTFJPamZWOHluV2lBdWFJQXpVdl80Y0F5bF9oc3lESDZKd0c4Tk9UNkV1dFZKYmZfb1huWHZzZWotY1VQNi1XMWhQR3lWMEFmWGhBWGxlTWFLbWtQcV96akZhaTJWMS00d0xNMERWT0xoeVdGNw?oc=5",
+    "publishedAt": "2026-12-17T03:17:45.000Z",
+    "excerpt": "'These are dangerous signals' — Zelensky slams Trump for saying Kyiv doesn't want peace  The Kyiv Independent",
+    "topicTags": [
+      "ukraine-russia",
+      "diplomacy",
+      "usa"
+    ],
+    "language": "en",
+    "region": "eastern-europe",
+    "imageUrl": null,
+    "linkStatus": "unchecked",
+    "ingestionTimestamp": "2026-12-20T09:57:05.980Z",
+    "clusterCandidateText": "dangerous signals zelensky slams trump saying kyiv doesn want peace kyiv independent dangerous signals zelensky slams trump saying kyiv doesn want peace kyiv independent"
   },
   {
     "id": "reuters-76eda9f4d838",
@@ -8031,1756 +9779,5 @@
     "linkStatus": "valid",
     "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
     "clusterCandidateText": "libya supports mediatory efforts end iran conflict chairman libyan presidential council mohammad menfi met visiting iranian foreign minister abbas araghchi"
-  },
-  {
-    "id": "aljazeera-572216888005",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Jerusalem Daily: Israelis protest new government",
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss",
-    "publishedAt": "2026-12-13T16:32:36.000Z",
-    "excerpt": "Ousted politician Itamar Ben-Gvir was among Israelis protesting Eisenkot’s new government.",
-    "topicTags": [
-      "middle-east"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "jerusalem daily israelis protest new government ousted politician itamar ben gvir among israelis protesting eisenkot new government"
-  },
-  {
-    "id": "aljazeera-90ef3a65a48e",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
-    "publishedAt": "2026-12-13T16:07:42.000Z",
-    "excerpt": "Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire'.",
-    "topicTags": [
-      "conflict",
-      "middle-east"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "israeli forces kill palestinian girl deadly attacks continue gaza three palestinians killed strike tent israeli attacks continue despite year old ceasefire"
-  },
-  {
-    "id": "tass-8fbad1158008",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Israel’s new PM rejects US-approved plan for new strikes against Iran — TV",
-    "originalUrl": "https://tass.com/world/2234297",
-    "publishedAt": "2026-12-13T16:06:01.000Z",
-    "excerpt": "Apart from that, according to Channel 14, Israel’s new defense minister, Avigdor Liberman, and his predecessor, Israel Katz, argued about the need for a new operation against Iran",
-    "topicTags": [
-      "conflict",
-      "middle-east",
-      "iran",
-      "defense"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "israel new rejects approved plan new strikes against iran apart according channel israel new defense minister avigdor liberman his predecessor israel katz argued need new operation against iran"
-  },
-  {
-    "id": "aljazeera-e8bb7a9a15e2",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Should Israel be suspended from international basketball?",
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/should-israel-be-suspended-from-international-basketball?traffic_source=rss",
-    "publishedAt": "2026-12-13T16:02:18.000Z",
-    "excerpt": "Palestinian basketball player Musa Khaled Musa has become the 1,023rd athlete killed by Israel since October 2023.",
-    "topicTags": [
-      "middle-east"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "israel suspended international basketball palestinian basketball player musa khaled musa become 023rd athlete killed israel since october 2023"
-  },
-  {
-    "id": "aljazeera-a1e9e2886231",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Six Colombian soldiers killed in attack near Venezuelan border",
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
-    "publishedAt": "2026-12-13T16:00:03.000Z",
-    "excerpt": "President Abelardo de la Espriella vows to pursue those responsible as violence by armed groups escalates.",
-    "topicTags": [
-      "conflict"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "six colombian soldiers killed attack near venezuelan border president abelardo espriella vows pursue responsible violence armed groups escalates"
-  },
-  {
-    "id": "aljazeera-6154b9dc56b1",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
-    "originalUrl": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
-    "publishedAt": "2026-12-13T15:41:55.000Z",
-    "excerpt": "China has reduced consumption and bought from other suppliers, but is expected to resume Iranian imports.",
-    "topicTags": [
-      "energy",
-      "middle-east",
-      "china",
-      "iran",
-      "trade"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "iran authorities defiant eyes squeezed chinese oil exports china reduced consumption bought suppliers expected resume iranian imports"
-  },
-  {
-    "id": "aljazeera-71c150d9855f",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
-    "publishedAt": "2026-12-13T15:35:31.000Z",
-    "excerpt": "Israel’s new PM puts Gaza strikes on military autopilot as creeping berms lock 65 percent of Gaza Strip off limits.",
-    "topicTags": [
-      "conflict",
-      "middle-east",
-      "defense"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "eisenkot takes autopilot strikes hit gaza shrinking kill zone israel new puts gaza strikes military autopilot creeping berms lock percent gaza strip off limits"
-  },
-  {
-    "id": "kyivindependent-18a014419420",
-    "sourceKey": "kyivindependent",
-    "sourceName": "Kyiv Independent",
-    "title": "Israel's new foreign minister invites Ukrainian counterpart to visit, expresses condolences over Russian attacks - The Kyiv Independent",
-    "originalUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRjRxYm0xWWhoaDZ4Vzh2dktzbXoweDBNbmMzLW1EakVwbEhEcEIyT25Ub1hHWTUwdU9MdHdELTJIQ0dobXBudWNfczQwR3lQRFFZLWg0ek9kRFFzMllqMERKUHpyVWE3a3d1VVZDaFVfQVNyRE14VHRUU3kyUFdlMjdTdFA0aVVfT0dfOXZJMlIxWk1EUm9CZ296TkwtT2k4TmdTQWwyWFB5MHJNZHFqdE12RDlOY3JnVXl2WjktbGllYi1mN0NvaFFNeDFGWmxQWFl6NmVn?oc=5",
-    "publishedAt": "2026-12-13T15:15:16.000Z",
-    "excerpt": "Israel's new foreign minister invites Ukrainian counterpart to visit, expresses condolences over Russian attacks  The Kyiv Independent",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "middle-east"
-    ],
-    "language": "en",
-    "region": "eastern-europe",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "israel new foreign minister invites ukrainian counterpart visit expresses condolences russian attacks kyiv independent israel new foreign minister invites ukrainian counterpart visit expresses condolences russian attacks kyiv independent"
-  },
-  {
-    "id": "aljazeera-bbeb09ae6840",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Iraqi foreign minister: ‘Decision-making is coming back into Iraqi hands’",
-    "originalUrl": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/13/iraqi-foreign-minister-decision-making-is-coming-back-into-iraqi-hands?traffic_source=rss",
-    "publishedAt": "2026-12-13T15:12:09.000Z",
-    "excerpt": "Fuad Hussein says balancing relationships with Tehran and Washington is key to regional stability.",
-    "topicTags": [
-      "iran",
-      "usa"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "iraqi foreign minister decision making coming back iraqi hands fuad hussein says balancing relationships tehran washington key regional stability"
-  },
-  {
-    "id": "tass-7f093b819257",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Bangladesh’s former PM Hasina receives Indian citizenship, plans to leave for Europe",
-    "originalUrl": "https://tass.com/world/2234281",
-    "publishedAt": "2026-12-13T15:10:20.000Z",
-    "excerpt": "According to Rashed Khan, who serves as an assistant to incumbent Prime Minister Tarique Rahman, Obaidul Quader, secretary general of the Awami League party that held power in Bangladesh until August 2024, has been granted Indian citizenship as well",
-    "topicTags": [
-      "energy",
-      "sanctions",
-      "india",
-      "eu",
-      "south-asia"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "bangladesh former hasina receives indian citizenship plans leave europe according rashed khan who serves assistant incumbent prime minister tarique rahman obaidul quader secretary general awami league party held power bangladesh until august 2024 granted indian citizenship well"
-  },
-  {
-    "id": "tass-ec06213c7f04",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Israel intends to seek peace with Lebanon, Syria, Palestinians — new top diplomat",
-    "originalUrl": "https://tass.com/world/2234279",
-    "publishedAt": "2026-12-13T14:50:53.000Z",
-    "excerpt": "But it will continue fighting against Hamas, Hezbollah, and Iran, Israel’s new Foreign Minister Yair Lapid said",
-    "topicTags": [
-      "diplomacy",
-      "sanctions",
-      "middle-east",
-      "iran"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "israel intends seek peace lebanon syria palestinians new top diplomat continue fighting against hamas hezbollah iran israel new foreign minister yair lapid said"
-  },
-  {
-    "id": "aljazeera-601345c0f72a",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Lapid says Gaza suffering contributes nothing to Israel’s security",
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security?traffic_source=rss",
-    "publishedAt": "2026-12-13T14:41:10.000Z",
-    "excerpt": "Israel's foreign minister outlined the goal of living in peace with Palestinians, but ruled out Palestinian statehood.",
-    "topicTags": [
-      "diplomacy",
-      "middle-east"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "lapid says gaza suffering contributes nothing israel security israel foreign minister outlined goal living peace palestinians ruled palestinian statehood"
-  },
-  {
-    "id": "kyivindependent-3a68d85a4288",
-    "sourceKey": "kyivindependent",
-    "sourceName": "Kyiv Independent",
-    "title": "How Operation Whale sank Russia's territorial ambitions in Ukraine's south - The Kyiv Independent",
-    "originalUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2ZGZU9ScU9PMmpJa3hzU1AyV2ozeWtZNXRiZXZpZnhjcDNBX19sYUtRX3RtZ1JXQ0p2SUVlZDkwRkVmdHRVTEZ6MDF3djRkNHNXb3U5ZDd5MWtTNXdzLURMVXh5R212eTdsM0VyNTdraVp4WW5TMlpzOWgyTnhpeTd0bkZYUEZtbWU2akdXSzlvVERGdERXRk9KT0hwTzM0cDVj?oc=5",
-    "publishedAt": "2026-12-13T14:33:41.000Z",
-    "excerpt": "How Operation Whale sank Russia's territorial ambitions in Ukraine's south  The Kyiv Independent",
-    "topicTags": [
-      "ukraine-russia"
-    ],
-    "language": "en",
-    "region": "eastern-europe",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "operation whale sank russia territorial ambitions ukraine south kyiv independent operation whale sank russia territorial ambitions ukraine south kyiv independent"
-  },
-  {
-    "id": "tass-549983ee36e5",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Merz may drag Germany into conflict with Russia in 2027 — politician",
-    "originalUrl": "https://tass.com/world/2234277",
-    "publishedAt": "2026-12-13T14:17:16.000Z",
-    "excerpt": "It is important to use every available channel of dialogue with Moscow right now, Sahra Wagenknecht said",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "trade"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "merz drag germany conflict russia 2027 politician important use available channel dialogue moscow right now sahra wagenknecht said"
-  },
-  {
-    "id": "ap-814b750e76da",
-    "sourceKey": "ap",
-    "sourceName": "Associated Press",
-    "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal' - AP News",
-    "originalUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSjRpYk9HX3lBaVJPWnpYTzg5aEc4ZV9WVnVqcUw3a0JfWFYzclVPQ1Y1MXd1djVrOW5RSExKa0QzWlJocEFrYXF3VE5qUHl1RENMLU1EdEh5MzI2NV9HbUhyQkVNRHlRVWo4d3JYdjh4ZVZlRFhTMkFIWnlkdkxnLTRLVWhxMzBpSllCMzNONldmRG5FRzIzcDkybkphSlF5R3c?oc=5",
-    "publishedAt": "2026-12-13T14:14:00.000Z",
-    "excerpt": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal'  AP News",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "usa"
-    ],
-    "language": "en",
-    "region": "global",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "zelenskyy warns partners against welcoming russia back trump presses him make deal news zelenskyy warns partners against welcoming russia back trump presses him make deal news"
-  },
-  {
-    "id": "aljazeera-0bb37bd514b3",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
-    "publishedAt": "2026-12-13T14:13:37.000Z",
-    "excerpt": "The new prime minister campaigned on delivering an independent inquiry, which his predecessor Netanyahu had resisted.",
-    "topicTags": [
-      "conflict",
-      "middle-east"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "israel eisenkot establish inquiry october attack failures new prime minister campaigned delivering independent inquiry which his predecessor netanyahu resisted"
-  },
-  {
-    "id": "scmp-d9b60261038a",
-    "sourceKey": "scmp",
-    "sourceName": "South China Morning Post",
-    "title": "How will China’s navy balance Sichuan’s role as drone carrier and amphibious landing ship?",
-    "originalUrl": "https://www.scmp.com/news/china/military/article/3377885/how-will-chinas-navy-balance-sichuans-role-drone-carrier-and-amphibious-landing-ship",
-    "publishedAt": "2026-12-13T14:00:06.000Z",
-    "excerpt": "Hours before China’s premier defence show opened in Zhuhai last Monday, the PLA Navy announced that the Sichuan, the nation’s pioneering Type 076 drone carrier, would enter service soon.\nIn the main exhibition hall, a model of the vessel with a number of drones and helicopters on the deck drew massi",
-    "topicTags": [
-      "ukraine-russia",
-      "china",
-      "defense",
-      "climate"
-    ],
-    "language": "en",
-    "region": "east-asia",
-    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/13a35c8b-94a0-44de-be86-579e095159e3_0973ff25.jpg?itok=BNPP87JW&v=1797149901",
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "china navy balance sichuan role drone carrier amphibious landing ship hours china premier defence show opened zhuhai last monday pla navy announced sichuan nation pioneering type 076 drone carrier enter service soon main exhibition hall model vessel number drones helicopters deck drew massi"
-  },
-  {
-    "id": "aljazeera-999a47ae07a3",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
-    "publishedAt": "2026-12-13T13:54:56.000Z",
-    "excerpt": "Yemen's armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "houthi drone downed near riyadh fighting yemen taiz intensifies yemen armed forces claim attacks houthi positions taiz fourth day fighting control city"
-  },
-  {
-    "id": "tass-f3cc00eb78e8",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "West ignores humanitarian law by supplying drones to Kiev — Kherson region governor",
-    "originalUrl": "https://tass.com/politics/2234273",
-    "publishedAt": "2026-12-13T13:44:01.000Z",
-    "excerpt": "Vladimir Saldo condemned attacks of civilian facilities as \"terror against civilians\"",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "civilian-impact"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "west ignores humanitarian law supplying drones kiev kherson region governor vladimir saldo condemned attacks civilian facilities terror against civilians"
-  },
-  {
-    "id": "tass-65c1cbcaa3dd",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Palestinian State not to be established in near future — top Israeli diplomat",
-    "originalUrl": "https://tass.com/world/2234271",
-    "publishedAt": "2026-12-13T13:40:53.000Z",
-    "excerpt": "At the same time, Yair Lapid noted that \"the choice is not reduced to two options - a dangerous Palestinian terrorist state or nothing\"",
-    "topicTags": [
-      "diplomacy",
-      "middle-east"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "palestinian state established near future top israeli diplomat same time yair lapid noted choice reduced two options dangerous palestinian terrorist state nothing"
-  },
-  {
-    "id": "reuters-1888d021ef61",
-    "sourceKey": "reuters",
-    "sourceName": "Reuters",
-    "title": "Gulf bourses retreat as shipping risks, Saudi-Houthi hostilities weigh - Reuters",
-    "originalUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZkVWVFlKNV9lMU9raXdsTDA5RjdIaGRwbllXaEpIZjJRdlpaNVhvZ2ZqVHdxNDJ5NnNraUp1bERUNXlacndCRDV5LWQySzRKdDVGbUtkdEV0RFA3TWlhVXpidXNiandtanIwdXpINkJpbGVmejhGdk04Z0x6ZmhpbVVIekwxSkJmbnl6djc1c3ZnS3pQT0ZGTzdoazB6bm8zLXMtSEJTZEFWbkQ1eEVoVWtmVWZieThWWnk5eA?oc=5",
-    "publishedAt": "2026-12-13T13:40:31.000Z",
-    "excerpt": "Gulf bourses retreat as shipping risks, Saudi-Houthi hostilities weigh  Reuters",
-    "topicTags": [
-      "geopolitics",
-      "conflict"
-    ],
-    "language": "en",
-    "region": "global",
-    "imageUrl": null,
-    "linkStatus": "unchecked",
-    "ingestionTimestamp": "2026-12-14T20:29:28.172Z",
-    "clusterCandidateText": "gulf bourses retreat shipping risks saudi houthi hostilities weigh reuters gulf bourses retreat shipping risks saudi houthi hostilities weigh reuters"
-  },
-  {
-    "id": "kyivindependent-25f181e6d710",
-    "sourceKey": "kyivindependent",
-    "sourceName": "Kyiv Independent",
-    "title": "Russia's 'most powerful' missile Sarmat enters active service, Putin claims - The Kyiv Independent",
-    "originalUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzhSM2dpSFp5NmNxc3pjaXZvMjh1UzNUcGhHSzNuSVk1dEU3MU1UVnYtalR2dWkwaVl5aHJvLVgyQXZ1YVNNeDNnUWNQNHE5SDF0NGhPb2lXYXpnT2RrLVQ0WFlwSnI5VnlGNjFwU200U2RidkVzOG9DQzFGTS1wSHpTUmUzemRXVmRIQWI2elRSaXJtWkx6RGh2djMySEsxZ1E?oc=5",
-    "publishedAt": "2026-12-13T13:15:47.000Z",
-    "excerpt": "Russia's 'most powerful' missile Sarmat enters active service, Putin claims  The Kyiv Independent",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "energy"
-    ],
-    "language": "en",
-    "region": "eastern-europe",
-    "imageUrl": null,
-    "linkStatus": "unchecked",
-    "ingestionTimestamp": "2026-12-16T00:03:33.668Z",
-    "clusterCandidateText": "russia powerful missile sarmat enters active service putin claims kyiv independent russia powerful missile sarmat enters active service putin claims kyiv independent"
-  },
-  {
-    "id": "tass-9a3aad2e758b",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "USAID stepped up outreach to young Russian speakers in Moldova — GFCN",
-    "originalUrl": "https://tass.com/world/2234269",
-    "publishedAt": "2026-12-13T13:03:15.000Z",
-    "excerpt": "According to the network, Moldova, along with Uzbekistan and Ethiopia, \"was selected to pilot an automated system for detecting information threats, designed to provide early warning of risks to USAID staff, partners and programs\"",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "africa"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "usaid stepped outreach young russian speakers moldova gfcn according network moldova along uzbekistan ethiopia selected pilot automated system detecting information threats designed provide early warning risks usaid staff partners programs"
-  },
-  {
-    "id": "scmp-34ccb2983977",
-    "sourceKey": "scmp",
-    "sourceName": "South China Morning Post",
-    "title": "China must divert water from the Tibetan Plateau to the northwest: lead scientist",
-    "originalUrl": "https://www.scmp.com/news/china/science/article/3377502/china-must-divert-water-tibetan-plateau-northwest-lead-scientist",
-    "publishedAt": "2026-12-13T12:18:03.000Z",
-    "excerpt": "Construction of the planned western section of a megaproject to transfer abundant water from the Yangtze River basin to arid areas in north and northwest China must go ahead to mitigate losses caused by extreme weather events, an academician told a climate symposium.\nAt the Symposium on Meteorologic",
-    "topicTags": [
-      "china",
-      "climate"
-    ],
-    "language": "en",
-    "region": "east-asia",
-    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/0a5ca457-4ba1-429a-8b80-cb728337d9a5_9141980e.jpg?itok=StV2fiN8&v=1796867934",
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "china must divert water tibetan plateau northwest lead scientist construction planned western section megaproject transfer abundant water yangtze river basin arid areas north northwest china must ahead mitigate losses caused extreme weather events academician told climate symposium symposium meteorologic"
-  },
-  {
-    "id": "tass-3307f42b629a",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Sarmat missile can fly over both North, South Poles — Putin",
-    "originalUrl": "https://tass.com/defense/2234267",
-    "publishedAt": "2026-12-13T12:16:59.000Z",
-    "excerpt": "This is the most powerful missile system, the Russian president said",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "energy",
-      "defense"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "sarmat missile fly north south poles putin powerful missile system russian president said"
-  },
-  {
-    "id": "tass-11f6b6176afe",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Russia identifies, assesses, responds to security threats — Putin",
-    "originalUrl": "https://tass.com/politics/2234265",
-    "publishedAt": "2026-12-13T12:13:51.000Z",
-    "excerpt": "The Russian leader said that he assumed \"no one would even consider carrying them out against Russia\"",
-    "topicTags": [
-      "ukraine-russia"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "russia identifies assesses responds security threats putin russian leader said assumed one even consider carrying them against russia"
-  },
-  {
-    "id": "tass-689e50f74a70",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Russia doesn’t care if Western leaders got message about its might — Putin",
-    "originalUrl": "https://tass.com/politics/2234263",
-    "publishedAt": "2026-12-13T11:53:26.000Z",
-    "excerpt": "The Russian leader hopes that \"the professionals will get the message\"",
-    "topicTags": [
-      "ukraine-russia"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "russia doesn care western leaders got message putin russian leader hopes professionals get message"
-  },
-  {
-    "id": "kyivindependent-2782693a68fe",
-    "sourceKey": "kyivindependent",
-    "sourceName": "Kyiv Independent",
-    "title": "'Before someone dies' — Poland presses NATO to intercept Russian missiles, drones over Ukraine - The Kyiv Independent",
-    "originalUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPalVyMWN0VVN5Z0ttaVVHMk9jWktLWFJiUlNPWGlMWHlmSnBkbW1HRkNmVTE5Z0tnVG4yN0Z1VjdMYm9SV1dSSXN1N2xST2MtaHQyeXVUZUxjWklRbFlsRmxXYnMtZ0pCTEpidkFpTUlZd1h6dWtYUTJLRHlWMTRmOWdXNFAtdlNuNktxdVJpVWlSOWF0Q1lZVWlnZzhUTU5KVzN4ZV9qc1VHU1JQVHpUOVB0b3RPeWxPeGc?oc=5",
-    "publishedAt": "2026-12-13T11:52:11.000Z",
-    "excerpt": "'Before someone dies' — Poland presses NATO to intercept Russian missiles, drones over Ukraine  The Kyiv Independent",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "geopolitics",
-      "defense"
-    ],
-    "language": "en",
-    "region": "eastern-europe",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "someone dies poland presses nato intercept russian missiles drones ukraine kyiv independent someone dies poland presses nato intercept russian missiles drones ukraine kyiv independent"
-  },
-  {
-    "id": "tass-d4d53b1380f3",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Western politicians often 'puff out their chests' for short-term gain — Putin",
-    "originalUrl": "https://tass.com/politics/2234261",
-    "publishedAt": "2026-12-13T11:45:26.000Z",
-    "excerpt": "It all depends on their level of political culture, the Russian leader said",
-    "topicTags": [
-      "ukraine-russia"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "western politicians often puff their chests short term gain putin depends their level political culture russian leader said"
-  },
-  {
-    "id": "tass-a30c3c599551",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Putin hopes West weighs Russia’s capabilities when making major decisions",
-    "originalUrl": "https://tass.com/politics/2234259",
-    "publishedAt": "2026-12-13T11:39:30.000Z",
-    "excerpt": "The Russian leader said that the country is ready to repel any act of aggression",
-    "topicTags": [
-      "ukraine-russia"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "putin hopes west weighs russia capabilities making major decisions russian leader said country ready repel any act aggression"
-  },
-  {
-    "id": "tass-737f563310f1",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Russia upgrading weapons used on battlefield — Putin",
-    "originalUrl": "https://tass.com/defense/2234257",
-    "publishedAt": "2026-12-13T11:26:32.000Z",
-    "excerpt": "Russia has new cruise missiles coming out, including the Banderol, as well as other loitering munitions, the leader said",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "sanctions",
-      "defense"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "russia upgrading weapons used battlefield putin russia new cruise missiles coming including banderol well loitering munitions leader said"
-  },
-  {
-    "id": "tass-3c82d9472c80",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Molniya-PVO interceptor drone undergoing final tests — Putin",
-    "originalUrl": "https://tass.com/defense/2234255",
-    "publishedAt": "2026-12-13T11:13:33.000Z",
-    "excerpt": "Work on all of this is ongoing, the Russian president said",
-    "topicTags": [
-      "ukraine-russia",
-      "defense",
-      "conflict"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "molniya pvo interceptor drone undergoing final tests putin work ongoing russian president said"
-  },
-  {
-    "id": "tass-182a0e1ec6cc",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Russia to further upgrade Sarmat missile system — Putin",
-    "originalUrl": "https://tass.com/defense/2234253",
-    "publishedAt": "2026-12-13T11:10:02.000Z",
-    "excerpt": "Russia will conduct test launches, the Russian president said",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "defense"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "russia further upgrade sarmat missile system putin russia conduct test launches russian president said"
-  },
-  {
-    "id": "scmp-bf363511d086",
-    "sourceKey": "scmp",
-    "sourceName": "South China Morning Post",
-    "title": "Zhuhai air show: what did the world make of China’s latest military technology?",
-    "originalUrl": "https://www.scmp.com/news/china/military/article/3377894/zhuhai-air-show-what-did-world-make-chinas-latest-military-technology",
-    "publishedAt": "2026-12-13T11:00:30.000Z",
-    "excerpt": "As China’s largest air show closed on Sunday, international visitors and observers took stock of the rising power’s technological advances, with the exhibition offering potential arms buyers and strategic competitors fresh insights into the country’s military and industrial capabilities.\nThe Decembe",
-    "topicTags": [
-      "conflict",
-      "energy",
-      "china",
-      "defense"
-    ],
-    "language": "en",
-    "region": "east-asia",
-    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/593e2bd4-5aa0-4170-a152-9562e1d0f006_15a2ddbc.jpg?itok=48jkHmXz&v=1797158109",
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "zhuhai air show what world make china latest military technology china largest air show closed sunday international visitors observers took stock rising power technological advances exhibition offering potential arms buyers strategic competitors fresh insights country military industrial capabilities decembe"
-  },
-  {
-    "id": "scmp-fa8aedbed593",
-    "sourceKey": "scmp",
-    "sourceName": "South China Morning Post",
-    "title": "Cathay Pacific eyes 50 new destinations by 2035 as it boosts North America links",
-    "originalUrl": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377893/cathay-pacific-eyes-50-new-destinations-2035-it-boosts-north-america-links",
-    "publishedAt": "2026-12-13T11:00:06.000Z",
-    "excerpt": "Hong Kong’s flag carrier, Cathay Pacific Airways, is strengthening its network in mature markets such as North America and Europe, while filling a gap left by a sharp fall in flights between the US and mainland China because of the geopolitical situation, its CEO has said.\nIn an exclusive interview",
-    "topicTags": [
-      "china",
-      "eu",
-      "geopolitics"
-    ],
-    "language": "en",
-    "region": "east-asia",
-    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/6ce5ab03-e939-450c-adb9-289974c11aba_d94f46b7.jpg?itok=WAMVkOBw&v=1797157012",
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "cathay pacific eyes new destinations 2035 boosts north america links hong kong flag carrier cathay pacific airways strengthening network mature markets north america europe while filling gap left sharp fall flights mainland china because geopolitical situation ceo said exclusive interview"
-  },
-  {
-    "id": "scmp-ae6cce549114",
-    "sourceKey": "scmp",
-    "sourceName": "South China Morning Post",
-    "title": "China single mums hire ‘shared dads’ for male role models, sparking fatherhood debate",
-    "originalUrl": "https://www.scmp.com/news/people-culture/trending-china/article/3377863/china-single-mums-hire-shared-dads-male-role-models-sparking-fatherhood-debate",
-    "publishedAt": "2026-12-13T10:00:10.000Z",
-    "excerpt": "A group of middle-class single mothers in China are turning to “shared dads” to offer their children positive male role models outside the traditional family unit.\nIn Beijing, Guo Jia has been raising her 10-year-old son, Bangbang, alone since divorcing six years ago, according to mainland media out",
-    "topicTags": [
-      "sanctions",
-      "china"
-    ],
-    "language": "en",
-    "region": "east-asia",
-    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/c7ddd653-96ae-4ff7-a066-9f4e643e6d45_918add1a.jpg?itok=AqgGtnNh&v=1797131340",
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "china single mums hire shared dads male role models sparking fatherhood debate group middle class single mothers china turning shared dads offer their children positive male role models outside traditional family unit beijing guo jia raising her year old son bangbang alone since divorcing six years ago according mainland media"
-  },
-  {
-    "id": "scmp-d28121548156",
-    "sourceKey": "scmp",
-    "sourceName": "South China Morning Post",
-    "title": "China warns of ‘lingering poison’ of Japanese militarism on Nanking massacre anniversary",
-    "originalUrl": "https://www.scmp.com/news/china/diplomacy/article/3377890/china-warns-lingering-poison-japanese-militarism-nanking-massacre-anniversary",
-    "publishedAt": "2026-12-13T09:13:57.000Z",
-    "excerpt": "Chinese Vice-Premier Liu Guozhong warned of the “lingering poison of Japanese militarism” on Sunday as China marked the 89th anniversary of the Nanking massacre.\nLiu issued the warning at a service in the city – now called Nanjing – on the 13th national memorial day since the annual day of remembran",
-    "topicTags": [
-      "conflict",
-      "china"
-    ],
-    "language": "en",
-    "region": "east-asia",
-    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/a509aa39-0c10-4c49-b154-274dd946f084_2bb29477.jpg?itok=1D2xQ9kV&v=1797153227",
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "china warns lingering poison japanese militarism nanking massacre anniversary chinese vice premier liu guozhong warned lingering poison japanese militarism sunday china marked 89th anniversary nanking massacre liu issued warning service city now called nanjing 13th national memorial day since annual day remembran"
-  },
-  {
-    "id": "kyivindependent-6dc70e878645",
-    "sourceKey": "kyivindependent",
-    "sourceName": "Kyiv Independent",
-    "title": "Trump claims Putin wants peace deal more than Zelensky despite Moscow rejecting ceasefire - The Kyiv Independent",
-    "originalUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZWVUbjhNWWxURll0ZXFaRHJ3cE9GTkk0SmpPTXJsdDRKV0JmRUFPdE0yeXpKYmNGTnhXRER5dHFza0FsYm1LWTN0cnh3V2FOdjlHQ3htU3EtZ2VRMEZhUm9lUmdaTXhGM2V4WDFKVGhGb3V2X1BaWnphSjRaai1yUE9jVW5sX3RWZHRJY1NPaXowNnJuN2ZoY1lYR1lLUVdJQWlZYzZLc2dyVmxmSHdEVThJbTdkaDhNMWc?oc=5",
-    "publishedAt": "2026-12-13T08:52:45.000Z",
-    "excerpt": "Trump claims Putin wants peace deal more than Zelensky despite Moscow rejecting ceasefire  The Kyiv Independent",
-    "topicTags": [
-      "ukraine-russia",
-      "diplomacy",
-      "usa"
-    ],
-    "language": "en",
-    "region": "eastern-europe",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "trump claims putin wants peace deal zelensky despite moscow rejecting ceasefire kyiv independent trump claims putin wants peace deal zelensky despite moscow rejecting ceasefire kyiv independent"
-  },
-  {
-    "id": "scmp-d74b3e4e26d6",
-    "sourceKey": "scmp",
-    "sourceName": "South China Morning Post",
-    "title": "Snow globes, elves and a 22-metre tree: Hong Kong lights up for Christmas",
-    "originalUrl": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377887/snow-globes-elves-and-22-metre-tree-hong-kong-lights-christmas",
-    "publishedAt": "2026-12-13T08:29:56.000Z",
-    "excerpt": "Hong Kong is celebrating Christmas with an unprecedented array of light shows across key districts.\nFrom Central and Causeway Bay to Tsim Sha Tsui, a variety of lighting styles creates picture-perfect, postcard-like backdrops for selfies.\nThe South China Morning Post unpacks the highlights.\n\nWhere c",
-    "topicTags": [
-      "china"
-    ],
-    "language": "en",
-    "region": "east-asia",
-    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/d7714acb-5858-4d63-ba83-a909d94c925d_fc0e3d0b.jpg?itok=49r1HW8j&v=1797150578",
-    "linkStatus": "unchecked",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "snow globes elves metre tree hong kong lights christmas hong kong celebrating christmas unprecedented array light shows across key districts central causeway bay tsim sha tsui variety lighting styles creates picture perfect postcard like backdrops selfies south china morning post unpacks highlights"
-  },
-  {
-    "id": "bbc-854566d146b4",
-    "sourceKey": "bbc",
-    "sourceName": "BBC News",
-    "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2026-12-13T03:36:30.000Z",
-    "excerpt": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-    "topicTags": [
-      "diplomacy",
-      "india",
-      "trade"
-    ],
-    "language": "en",
-    "region": "europe",
-    "imageUrl": null,
-    "linkStatus": "unchecked",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "canada india cut eliminate bilateral tariffs carney says leaders two countries say they successfully concluded negotiations trade deal"
-  },
-  {
-    "id": "bbc-f0c222c9eb51",
-    "sourceKey": "bbc",
-    "sourceName": "BBC News",
-    "title": "Escaped tiger recaptured alive in India after a week on loose",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2026-12-13T02:25:54.000Z",
-    "excerpt": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-    "topicTags": [
-      "ukraine-russia",
-      "india"
-    ],
-    "language": "en",
-    "region": "europe",
-    "imageUrl": null,
-    "linkStatus": "unchecked",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "escaped tiger recaptured alive india week loose escaped tiger triggered intensive search using elephants armed commandos thermal drones even live goats"
-  },
-  {
-    "id": "bbc-2c79a68c8c5d",
-    "sourceKey": "bbc",
-    "sourceName": "BBC News",
-    "title": "500 applications and no luck: A top student's battle to find a job in China",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2026-12-12T22:59:55.000Z",
-    "excerpt": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-    "topicTags": [
-      "china"
-    ],
-    "language": "en",
-    "region": "europe",
-    "imageUrl": null,
-    "linkStatus": "unchecked",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "500 applications luck top student battle find job china chinese graduates belief degrees lead better life crumbling slowing economy"
-  },
-  {
-    "id": "kyivindependent-752beba7ecbf",
-    "sourceKey": "kyivindependent",
-    "sourceName": "Kyiv Independent",
-    "title": "Russian forces increased Kherson attacks by up to 30% after Oleshky humanitarian ceasefire, Zelensky says - The Kyiv Independent",
-    "originalUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQk8wUzRGMm5rYkJrcWp0QnN4YWg3SEo4Y2ZLaFNQSUMwejZBb0xSTkstblB0SEMzMXVyblN5ZGJfTW9DSl93RG13V1pCYWx5amtucDU3QzR4UE4wVEk0UmdxclJtd1JuM2J2RXYyV2xmeGxNdjRZa0Y5ZmdqQzVwMklLRXdwZ1ZhengyMmJRVUE3SmNuM0wzNWtweHNOSzhzQk1DanpfNVhOUDFRS20waGtNOG9UeDF4VW1KWFJUT01mZFE3X09oQmp5Tlg?oc=5",
-    "publishedAt": "2026-12-12T22:45:17.000Z",
-    "excerpt": "Russian forces increased Kherson attacks by up to 30% after Oleshky humanitarian ceasefire, Zelensky says  The Kyiv Independent",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "civilian-impact"
-    ],
-    "language": "en",
-    "region": "eastern-europe",
-    "imageUrl": null,
-    "linkStatus": "unchecked",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "russian forces increased kherson attacks oleshky humanitarian ceasefire zelensky says kyiv independent russian forces increased kherson attacks oleshky humanitarian ceasefire zelensky says kyiv independent"
-  },
-  {
-    "id": "reuters-0c8a029889fe",
-    "sourceKey": "reuters",
-    "sourceName": "Reuters",
-    "title": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
-    "originalUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
-    "publishedAt": "2026-12-12T20:54:19.000Z",
-    "excerpt": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline  Reuters",
-    "topicTags": [
-      "conflict",
-      "energy"
-    ],
-    "language": "en",
-    "region": "global",
-    "imageUrl": null,
-    "linkStatus": "unchecked",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "yemen houthis claim attacks jeddah port saudi oil pipeline reuters yemen houthis claim attacks jeddah port saudi oil pipeline reuters"
-  },
-  {
-    "id": "reuters-e1549a28d2e7",
-    "sourceKey": "reuters",
-    "sourceName": "Reuters",
-    "title": "Ukrainian drone kills man in Russia's Belgorod region - Reuters",
-    "originalUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaGF1bmRMQm9zRUU4aF96OVNtVUE1Z1Ffb0Y1RzZnRUVvRVY2NmxhVEVPZzJ2TzJmZVVxQTFhWU55ak5YbnZaSmczejBQeGFKT2pjcENxSURTS3JQOUVQZDQ3cUVqeXVvNzlSeVcwRW15NXgwMC1ndHh4QmZYaU55Q3hvVUNkelJxN1RkRUluY21EQk52aXc?oc=5",
-    "publishedAt": "2026-12-12T19:12:09.000Z",
-    "excerpt": "Ukrainian drone kills man in Russia's Belgorod region  Reuters",
-    "topicTags": [
-      "ukraine-russia"
-    ],
-    "language": "en",
-    "region": "global",
-    "imageUrl": null,
-    "linkStatus": "unchecked",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "ukrainian drone kills man russia belgorod region reuters ukrainian drone kills man russia belgorod region reuters"
-  },
-  {
-    "id": "reuters-5d06e0259c99",
-    "sourceKey": "reuters",
-    "sourceName": "Reuters",
-    "title": "Engie fails to clinch deal with Belgium over nuclear assets, talks to continue - Reuters",
-    "originalUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkRMRFVoTlZwMkdlS3E5VkNJeWtTZ0NUMklVZVQwY1YzaHM1c3pXYS11SUJ6WmQ1aC1QenJCY1RKN3VGdllua19BcDdlYkNCRmhYWXRjMjkteC1XVHRENjltSkZqeXIydDhWS0QteEZtYjl0amMxV3I0ZENYY2Y4ekg5R2lCN1ljLXlaTXNRcUM5OWtrQTVUSlJ0VEt2NFJwYkJ6c2d0NXNLTk9BQTlDYXFPWC1KXzN3U0NEOFU2SlM?oc=5",
-    "publishedAt": "2026-12-12T19:10:51.000Z",
-    "excerpt": "Engie fails to clinch deal with Belgium over nuclear assets, talks to continue  Reuters",
-    "topicTags": [
-      "diplomacy",
-      "energy",
-      "nuclear"
-    ],
-    "language": "en",
-    "region": "global",
-    "imageUrl": null,
-    "linkStatus": "unchecked",
-    "ingestionTimestamp": "2026-12-14T20:29:28.172Z",
-    "clusterCandidateText": "engie fails clinch deal belgium nuclear assets talks continue reuters engie fails clinch deal belgium nuclear assets talks continue reuters"
-  },
-  {
-    "id": "bbc-8d645032e189",
-    "sourceKey": "bbc",
-    "sourceName": "BBC News",
-    "title": "Belgium's prime minister resigns after failed budget negotiations",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2026-12-12T19:03:04.000Z",
-    "excerpt": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-    "topicTags": [
-      "diplomacy"
-    ],
-    "language": "en",
-    "region": "europe",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "belgium prime minister resigns failed budget negotiations bart wever quits months failed negotiations country budget"
-  },
-  {
-    "id": "reuters-8059ae6406b1",
-    "sourceKey": "reuters",
-    "sourceName": "Reuters",
-    "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says - Reuters",
-    "originalUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
-    "publishedAt": "2026-12-12T18:34:20.000Z",
-    "excerpt": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says  Reuters",
-    "topicTags": [
-      "conflict"
-    ],
-    "language": "en",
-    "region": "global",
-    "imageUrl": null,
-    "linkStatus": "unchecked",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "dozens killed saudi strike detention facility yemen houthi run agency says reuters dozens killed saudi strike detention facility yemen houthi run agency says reuters"
-  },
-  {
-    "id": "aljazeera-59e14cba8262",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US",
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
-    "publishedAt": "2026-12-12T18:28:55.000Z",
-    "excerpt": "Israel's new leader Gadi Eisenkot announced the appointment as Israel looks to strengthen ties with its top ally.",
-    "topicTags": [
-      "diplomacy",
-      "middle-east"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "israeli eisenkot names diplomat ron prosor next ambassador israel new leader gadi eisenkot announced appointment israel looks strengthen ties top ally"
-  },
-  {
-    "id": "tass-b826efe6ba3e",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Dmitry Bivol defends three world boxing championship titles",
-    "originalUrl": "https://tass.com/sports/2234135",
-    "publishedAt": "2026-12-12T18:25:12.000Z",
-    "excerpt": "The Russian boxer faced off against Britain’s Callum Smith",
-    "topicTags": [
-      "ukraine-russia"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "dmitry bivol defends three world boxing championship titles russian boxer faced off against britain callum smith"
-  },
-  {
-    "id": "aljazeera-316b9aa36c46",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
-    "publishedAt": "2026-12-12T18:12:54.000Z",
-    "excerpt": "UK's cybersecurity agency working to assist the nuclear fusion research agency, which says its facilities remain secure.",
-    "topicTags": [
-      "energy",
-      "nuclear"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "atomic energy authority hit cybersecurity incident cybersecurity agency working assist nuclear fusion research agency which says facilities remain secure"
-  },
-  {
-    "id": "tass-67a6d2b9775a",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Government resignation will not change Belgium’s stance on Russian assets — source",
-    "originalUrl": "https://tass.com/world/2234133",
-    "publishedAt": "2026-12-12T17:59:41.000Z",
-    "excerpt": "Brussels’ stance \"is that the seizure of these assets is not possible; instead, they should remain frozen in Belgium indefinitely, a diplomatic source in Brussels told TASS",
-    "topicTags": [
-      "ukraine-russia",
-      "diplomacy",
-      "eu"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "government resignation change belgium stance russian assets source brussels stance seizure assets possible instead they remain frozen belgium indefinitely diplomatic source brussels told tass"
-  },
-  {
-    "id": "aljazeera-bb7125ca786e",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Iran shuts down schools, offices as energy shortage bites",
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
-    "publishedAt": "2026-12-12T17:02:40.000Z",
-    "excerpt": "Authorities in Iran closed schools and government offices for the second time in a week.",
-    "topicTags": [
-      "energy",
-      "middle-east",
-      "iran"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "iran shuts down schools offices energy shortage bites authorities iran closed schools government offices second time week"
-  },
-  {
-    "id": "reuters-47cb48f85bc4",
-    "sourceKey": "reuters",
-    "sourceName": "Reuters",
-    "title": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority - Reuters",
-    "originalUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlhzZzN0aHF2dmJJMDVtWElUQ1NnTXQzd3oxLXlNSVlKNEh2bVNQRGw1VFVOY1V3cGNseUpvM0VvYTFyYlZOZ1ZoT1EtLU1NV2xGVUxqUmVzSWo2SmZDVUI0RlNsa0ljMXZEMHA0RThNQ0tMWXhrQUFYN2h2am9aalFVM3Q0ZEd1aC1NVlJzX0MxN0FYdU9OanFERV9IVUxYSFc5U0tBNHpVYWZfdHdDekNtSVpSTjJwR2ZlMGp6ZzhpcFRRcXpubDNUSVU5WjA?oc=5",
-    "publishedAt": "2026-12-12T16:50:49.000Z",
-    "excerpt": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority  Reuters",
-    "topicTags": [
-      "middle-east",
-      "iran"
-    ],
-    "language": "en",
-    "region": "global",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "iran khamenei rejects calls act top shi ite muslim authority reuters iran khamenei rejects calls act top shi ite muslim authority reuters"
-  },
-  {
-    "id": "reuters-c287ba897f87",
-    "sourceKey": "reuters",
-    "sourceName": "Reuters",
-    "title": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says - Reuters",
-    "originalUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2dMMmNTcTAwNXlSQUNVaU9Kdk9ZQl85d3NSWGF0dEdNSnUwSzV2eTh0c2RlcXVwcDR1ZEFFNjd5SU5ZQ3lTWnQ2VUVzczUzX3A2a1lvNzh6NTVuMGgtTVR2MVA5S0hyalhTUGNxeHNrYk91WlJwS2RmbEl1Y19zN0FFMUZkVzFPbHVVMVJzdkhCVzk3dG80TFREZ0QtZXVDc2FIVWxRc0dYc3d6MVpBWFlNVjRfYzVrWnRmSWtHZlgwUGJm?oc=5",
-    "publishedAt": "2026-12-12T16:44:31.000Z",
-    "excerpt": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says  Reuters",
-    "topicTags": [
-      "energy",
-      "middle-east",
-      "nuclear"
-    ],
-    "language": "en",
-    "region": "global",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "final saudi nuclear power deal until riyadh recognizes israel says reuters final saudi nuclear power deal until riyadh recognizes israel says reuters"
-  },
-  {
-    "id": "kyivindependent-10bef4071b26",
-    "sourceKey": "kyivindependent",
-    "sourceName": "Kyiv Independent",
-    "title": "Ukraine makes record EU progress but anti-corruption reforms still lag - The Kyiv Independent",
-    "originalUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSXBYQzFjWU9Ta1ZPdDNCRVItN2hvREJCQXpJX2Y4N1BwUDBXNEZJdUFNaXRWbHpkd0xTckFpUjV5QlpFVG14Z2d1RjNMX1JQMG9UZW0xZnBkNnJ3cXZzTWFHMU1haHRDX1FScGMxZV9Zd0xMUG1wZko4RVlGUXB2T0JZZHdFTGZnVXBIZGlkQy00VXBHd3drM2xlYlBBYWdu?oc=5",
-    "publishedAt": "2026-12-12T16:31:06.000Z",
-    "excerpt": "Ukraine makes record EU progress but anti-corruption reforms still lag  The Kyiv Independent",
-    "topicTags": [
-      "ukraine-russia",
-      "eu"
-    ],
-    "language": "en",
-    "region": "eastern-europe",
-    "imageUrl": null,
-    "linkStatus": "unchecked",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "ukraine makes record progress anti corruption reforms still lag kyiv independent ukraine makes record progress anti corruption reforms still lag kyiv independent"
-  },
-  {
-    "id": "aljazeera-2ca5233b09d2",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
-    "publishedAt": "2026-12-12T16:27:37.000Z",
-    "excerpt": "Yemen's army says the Houthis attacked Aden's al-Tawahi district with three 'suicide drones'.",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "four killed drone attack coastguard yemen aden authorities yemen army says houthis attacked aden tawahi district three suicide drones"
-  },
-  {
-    "id": "kyivindependent-475b2e7511e0",
-    "sourceKey": "kyivindependent",
-    "sourceName": "Kyiv Independent",
-    "title": "Foreign journalists and bloggers visit Russian-occupied Mariupol on staged press tour, Ukrainian agency says - The Kyiv Independent",
-    "originalUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORXNhRXJicExTOVA3cjlEQmpqWk1aZWx3VFBNYWplSTExQ3k4VnFMOHFRUGE1VWFZdDhyNWxtX2FnUVVUVElSY3JSMEpsQ1duX1RHUnJUbU5HXzRzY1NGQXJoTHBXWTVkeEl3aWNZU2R6aXZocXp4UjNVcWF4ZHZiSUtCZndoalNxcTV3T1Q3VXBCZDNVRjRqOE9VSmFRTjRwb3lPVzZ3ZFVqclFoQmJ5RzBBSmxMQmNsTHllLXRraEx0cWhwSlJVNGxpTTVydGJWaXc?oc=5",
-    "publishedAt": "2026-12-12T15:59:35.000Z",
-    "excerpt": "Foreign journalists and bloggers visit Russian-occupied Mariupol on staged press tour, Ukrainian agency says  The Kyiv Independent",
-    "topicTags": [
-      "ukraine-russia"
-    ],
-    "language": "en",
-    "region": "eastern-europe",
-    "imageUrl": null,
-    "linkStatus": "unchecked",
-    "ingestionTimestamp": "2026-12-14T20:29:28.172Z",
-    "clusterCandidateText": "foreign journalists bloggers visit russian occupied mariupol staged press tour ukrainian agency says kyiv independent foreign journalists bloggers visit russian occupied mariupol staged press tour ukrainian agency says kyiv independent"
-  },
-  {
-    "id": "tass-fbd5d96f8caa",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Russian Ice Hockey Federation rejects compromises proposed by IIHF following CAS ruling",
-    "originalUrl": "https://tass.com/sports/2234123",
-    "publishedAt": "2026-12-12T15:56:34.000Z",
-    "excerpt": "On October 30, the CAS announced that Russian hockey teams are now permitted to participate in all international competitions",
-    "topicTags": [
-      "ukraine-russia"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "russian ice hockey federation rejects compromises proposed iihf following cas ruling october cas announced russian hockey teams now permitted participate international competitions"
-  },
-  {
-    "id": "tass-516154f3b7f9",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Support for Kiev to be key factor in upcoming European election campaigns, says expert",
-    "originalUrl": "https://tass.com/world/2234117",
-    "publishedAt": "2026-12-12T15:38:18.000Z",
-    "excerpt": "Gianandrea Gaiani noted that Europe, more than anyone, should have a vested interest in resolving the conflict in Ukraine",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "eu"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "support kiev key factor upcoming european election campaigns says expert gianandrea gaiani noted europe anyone vested interest resolving conflict ukraine"
-  },
-  {
-    "id": "kyivindependent-dac9417c6033",
-    "sourceKey": "kyivindependent",
-    "sourceName": "Kyiv Independent",
-    "title": "Belgian Prime Minister resigns, adding to risk of EU budget paralysis, Ukraine support in 2027 - The Kyiv Independent",
-    "originalUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSmtRV2RwUlB0QV9Ja1o1Nl90bE5DQXZUdnRXZWhTWGJwZkVUWUhXV0xBdi1MQkszLW9OZW5NazE0QnlrX25aTFJtNF91RVBPeXlOWFNjY1c1c1hJSzhuQTFwRTNyYUhpaHNzRlAxR2UxdVdZU2ktRFJ2MUdNc3hqaFJ1SVJuTGxocmw3bEp4OGlyUWJ3M09JNVVIVE5MR3VhZW9GZGRKOHk1aTFCakJ1eE00dU53LTh5NVI1LTJB?oc=5",
-    "publishedAt": "2026-12-12T15:35:33.000Z",
-    "excerpt": "Belgian Prime Minister resigns, adding to risk of EU budget paralysis, Ukraine support in 2027  The Kyiv Independent",
-    "topicTags": [
-      "ukraine-russia",
-      "eu"
-    ],
-    "language": "en",
-    "region": "eastern-europe",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "belgian prime minister resigns adding risk budget paralysis ukraine support 2027 kyiv independent belgian prime minister resigns adding risk budget paralysis ukraine support 2027 kyiv independent"
-  },
-  {
-    "id": "tass-f0caa7aff86d",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Russia ready to provide assistance to Serbia following munitions plant emergency — MFA",
-    "originalUrl": "https://tass.com/politics/2234121",
-    "publishedAt": "2026-12-12T15:30:47.000Z",
-    "excerpt": "Maria Zakharova expressed Russia's fraternal solidarity with Serbia and its people",
-    "topicTags": [
-      "ukraine-russia"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "russia ready provide assistance serbia following munitions plant emergency mfa maria zakharova expressed russia fraternal solidarity serbia people"
-  },
-  {
-    "id": "reuters-b1ff280f1c9d",
-    "sourceKey": "reuters",
-    "sourceName": "Reuters",
-    "title": "'Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27 - Reuters",
-    "originalUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMHRKLTJUemx6T3hoZEVQdzhXZDN6Vl9HNURmV0R5UHpWc0lRTjllcHl1RTlSRGxDNHpGeXhsd2NOaWFNWU1SSG9HMWRodHRWakIzbE5jcHZPZGVnb2lsMW5UanlxeC1ZSlAtZWVOenN4OHgtdHB3Vlp6d1FSWTFyOTFvNWp6azFPSVZGSWpiWXFnY0RHSnhYXzNrYWZudE8wVUV4Z1BIODM1b0tZRHl4ZjdteGFkeGVfRVd2QTZkNHRaTVZt?oc=5",
-    "publishedAt": "2026-12-12T15:09:00.000Z",
-    "excerpt": "'Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27  Reuters",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict"
-    ],
-    "language": "en",
-    "region": "global",
-    "imageUrl": null,
-    "linkStatus": "unchecked",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "like horror film ukrainian teacher recounts russian strike bus toll hits reuters like horror film ukrainian teacher recounts russian strike bus toll hits reuters"
-  },
-  {
-    "id": "aljazeera-2685da416629",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss",
-    "publishedAt": "2026-12-12T15:05:46.000Z",
-    "excerpt": "Rising tensions between Hezbollah and the Lebanese government have sparked protests across Lebanon.",
-    "topicTags": [
-      "sanctions",
-      "middle-east"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "tensions hezbollah lebanon government escalating rising tensions hezbollah lebanese government sparked protests across lebanon"
-  },
-  {
-    "id": "aljazeera-50bebfedde65",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
-    "publishedAt": "2026-12-12T14:58:44.000Z",
-    "excerpt": "A Palestinian baby was delivered by emergency caesarean section after his pregnant mother and his father were killed.",
-    "topicTags": [
-      "conflict",
-      "middle-east"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "gaza doctors deliver baby israeli strike kills pregnant mother palestinian baby delivered emergency caesarean section his pregnant mother his father killed"
-  },
-  {
-    "id": "aljazeera-603abab9fcbb",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Jerusalem Daily: Netanyahu calls himself ‘Israel’s next Prime Minister’",
-    "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/12/jerusalem-daily-netanyahu-calls-himself-israels-next-prime?traffic_source=rss",
-    "publishedAt": "2026-12-12T14:57:17.000Z",
-    "excerpt": "Jerusalem Daily: Netanyahu calls himself ‘Israel’s next Prime Minister’",
-    "topicTags": [
-      "middle-east"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "jerusalem daily netanyahu calls himself israel next prime minister jerusalem daily netanyahu calls himself israel next prime minister"
-  },
-  {
-    "id": "scmp-59001496e1c4",
-    "sourceKey": "scmp",
-    "sourceName": "South China Morning Post",
-    "title": "Belgium’s PM quits after failing to break budget deadlock",
-    "originalUrl": "https://www.scmp.com/news/world/europe/article/3377850/belgiums-pm-quits-after-failing-break-budget-deadlock",
-    "publishedAt": "2026-12-12T14:44:12.000Z",
-    "excerpt": "Belgian Prime Minister Bart De Wever resigned on Saturday after failing to break a budget deadlock that has plagued his government for more than a year, the Royal Palace said in a statement.\n“The prime minister tendered his government’s resignation after budget negotiations broke down,” the palace s",
-    "topicTags": [
-      "diplomacy"
-    ],
-    "language": "en",
-    "region": "east-asia",
-    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/ed9f01ae-2da9-4430-aae2-020348be00ac_06a97def.jpg?itok=5nwRtdg3&v=1797086642",
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "belgium quits failing break budget deadlock belgian prime minister bart wever resigned saturday failing break budget deadlock plagued his government year royal palace said statement prime minister tendered his government resignation budget negotiations broke down palace"
-  },
-  {
-    "id": "aljazeera-e91dfe0c1b2b",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Iraq denies it is seeking to buy Russian S-400 air defences",
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences?traffic_source=rss",
-    "publishedAt": "2026-12-12T14:39:43.000Z",
-    "excerpt": "Baghdad says reports 'unfounded' after US President Trump suggests Iraq is 'looking at' buying the systems from Turkiye.",
-    "topicTags": [
-      "ukraine-russia",
-      "usa",
-      "defense"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "iraq denies seeking buy russian 400 air defences baghdad says reports unfounded president trump suggests iraq looking buying systems turkiye"
-  },
-  {
-    "id": "tass-f5c4f4af2ec5",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "China sets world record for duration of plasma confinement in tokamak",
-    "originalUrl": "https://tass.com/science/2234113",
-    "publishedAt": "2026-12-12T14:35:37.000Z",
-    "excerpt": "The previous record was held by Japan",
-    "topicTags": [
-      "china"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "china sets world record duration plasma confinement tokamak previous record held japan"
-  },
-  {
-    "id": "reuters-87f41de252c4",
-    "sourceKey": "reuters",
-    "sourceName": "Reuters",
-    "title": "More than just a game? Ukrainian brings defence of Kyiv's skies to computer screens - Reuters",
-    "originalUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZFFXTnRfZlI4amM1Qm1LMFhFenh6X3ZTVnZvTTJIMGhHSnlSTGZEYklobllCZnpxenNNOXFwTTZNZEtRbHlMc3BsYUcyMFhtc2tmRUVBczZpSUxaaUlWZWdMOG1kaGI4VmYyN2ZaSHlLR0ZxRHV0dzhaZWNoOGg3WldGU1JhSDJRNjBmdUVsRjFaaXc4aHhNRGVlZ2pNNFYxb0dJSHRMenNfVEFCd2FTbktIVTdxempReWt3cG5ZYjZoRzNXNnNmbFpSaUtaeDd2T0E?oc=5",
-    "publishedAt": "2026-12-12T14:26:08.000Z",
-    "excerpt": "More than just a game? Ukrainian brings defence of Kyiv's skies to computer screens  Reuters",
-    "topicTags": [
-      "ukraine-russia",
-      "defense"
-    ],
-    "language": "en",
-    "region": "global",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "game ukrainian brings defence kyiv skies computer screens reuters game ukrainian brings defence kyiv skies computer screens reuters"
-  },
-  {
-    "id": "scmp-7c6ac3d23285",
-    "sourceKey": "scmp",
-    "sourceName": "South China Morning Post",
-    "title": "China’s giant CH-9 combat drone unveiled in full arsenal at Zhuhai air show",
-    "originalUrl": "https://www.scmp.com/news/china/military/article/3377848/chinas-giant-ch-9-combat-drone-unveiled-full-arsenal-zhuhai-air-show",
-    "publishedAt": "2026-12-12T14:25:20.000Z",
-    "excerpt": "Drones have been on display this week across China’s largest air show, though few have taken centre stage on an exhibitor’s stand – let alone debuted in public in full combat configuration.\nOne clear exception is the Caihong-9, the largest member of the “CH” drone family from China Aerospace Science",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict",
-      "china"
-    ],
-    "language": "en",
-    "region": "east-asia",
-    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/ce28a6cb-da68-4557-89dc-d263234a1361_ac1427f1.jpg?itok=mtwIOhqZ&v=1797083532",
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "china giant combat drone unveiled full arsenal zhuhai air show drones display week across china largest air show though taken centre stage exhibitor stand let alone debuted public full combat configuration one clear exception caihong largest member drone family china aerospace science"
-  },
-  {
-    "id": "kyivindependent-0e7d79ceb73c",
-    "sourceKey": "kyivindependent",
-    "sourceName": "Kyiv Independent",
-    "title": "Azovstal defenders' families suspend promoting rallies across Ukraine after Russian attack in Zaporizhzhia - The Kyiv Independent",
-    "originalUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUWFXZVNGanFJcld2d0Uxb0IwU0twRl9EMTB0T1VFc1Y4dXBFZDlGeGhNRjhuYmdQYllQUUducTE2ekg0Z0xCbi1FZ1V5ZUtOeHpTdlcyNWY1VU8zcG16bkFvMjI1MjBoR0lFSW90d1ZtRE43Wjd5bkVMQmJGQkgwRUF0aHQ4d0RUcl92anZHVEZTUVc0UW5qc3dENF90bnJlMTJJZ1loSlVfTDVPaS02ZS1GLVZvVDB0bGk5VXFWeE1rWVNlN3JhcmR5cXdhdjQ?oc=5",
-    "publishedAt": "2026-12-12T13:51:54.000Z",
-    "excerpt": "Azovstal defenders' families suspend promoting rallies across Ukraine after Russian attack in Zaporizhzhia  The Kyiv Independent",
-    "topicTags": [
-      "ukraine-russia",
-      "conflict"
-    ],
-    "language": "en",
-    "region": "eastern-europe",
-    "imageUrl": null,
-    "linkStatus": "unchecked",
-    "ingestionTimestamp": "2026-12-13T18:52:15.420Z",
-    "clusterCandidateText": "azovstal defenders families suspend promoting rallies across ukraine russian attack zaporizhzhia kyiv independent azovstal defenders families suspend promoting rallies across ukraine russian attack zaporizhzhia kyiv independent"
-  },
-  {
-    "id": "aljazeera-c3c853a76f25",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "UK downplays China’s suggestions of new military ties: What that means",
-    "originalUrl": "https://www.aljazeera.com/news/2026/12/12/uk-downplays-chinas-claims-of-new-military-ties-what-that-means?traffic_source=rss",
-    "publishedAt": "2026-12-12T13:51:50.000Z",
-    "excerpt": "Several pain points remain between the two despite former Prime Minister Keir Starmer's efforts to mend ties.",
-    "topicTags": [
-      "conflict",
-      "china",
-      "defense"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "downplays china suggestions new military ties what means several pain points remain two despite former prime minister keir starmer efforts mend ties"
-  },
-  {
-    "id": "aljazeera-cfe992ccd923",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "‘Sense of betrayal’ for some Sikhs as Canada seeks to improve India ties",
-    "originalUrl": "https://www.aljazeera.com/economy/2026/12/12/sense-of-betrayal-for-some-sikhs-as-canada-seeks-to-improve-india-ties?traffic_source=rss",
-    "publishedAt": "2026-12-12T13:42:38.000Z",
-    "excerpt": "Indo-Canadians in Surrey renew debate over the security and the safety of people who criticise the Indian government.",
-    "topicTags": [
-      "india"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "sense betrayal sikhs canada seeks improve india ties indo canadians surrey renew debate security safety people who criticise indian government"
-  },
-  {
-    "id": "tass-6ca54fc48b59",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Russian embassy offers condolences over explosion at munitions plant near Belgrade",
-    "originalUrl": "https://tass.com/emergencies/2234109",
-    "publishedAt": "2026-12-12T13:38:15.000Z",
-    "excerpt": "The death toll currently stands at 11, and more than 1,600 people have sought medical attention",
-    "topicTags": [
-      "ukraine-russia"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "russian embassy offers condolences explosion munitions plant near belgrade death toll currently stands 600 people sought medical attention"
-  },
-  {
-    "id": "tass-901a77ce6625",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Alpine skiing season opens in Russia",
-    "originalUrl": "https://tass.com/society/2234105",
-    "publishedAt": "2026-12-12T13:28:17.000Z",
-    "excerpt": "It took place at the Arkhyz all-season resort in the Karachay-Cherkess Republic",
-    "topicTags": [
-      "ukraine-russia"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "alpine skiing season opens russia took place arkhyz season resort karachay cherkess republic"
-  },
-  {
-    "id": "aljazeera-848dc1d3a0ec",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Palestinian triathlete Abdelrahman Tantish sets sights on 2028 Olympics",
-    "originalUrl": "https://www.aljazeera.com/sports/2026/12/12/palestinian-triathlete-abdelrahman-tantish?traffic_source=rss",
-    "publishedAt": "2026-12-12T13:25:42.000Z",
-    "excerpt": "'I don't want to be famous; I just want to be an Olympian,' Abdelrahman Tantish, from Gaza, tells Al Jazeera.",
-    "topicTags": [
-      "middle-east"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "palestinian triathlete abdelrahman tantish sets sights 2028 olympics don want famous want olympian abdelrahman tantish gaza tells jazeera"
-  },
-  {
-    "id": "aljazeera-208fcf798576",
-    "sourceKey": "aljazeera",
-    "sourceName": "Al Jazeera",
-    "title": "Tehran hits back after US taunts Iran over energy shortages and blackouts",
-    "originalUrl": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts?traffic_source=rss",
-    "publishedAt": "2026-12-12T13:23:02.000Z",
-    "excerpt": "Iran’s government says Washington is relishing the ‘cruel’ impact of its all-out economic punishment on Iranians.",
-    "topicTags": [
-      "energy",
-      "middle-east",
-      "iran",
-      "usa",
-      "trade"
-    ],
-    "language": "en",
-    "region": "middle-east",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "tehran hits back taunts iran energy shortages blackouts iran government says washington relishing cruel impact economic punishment iranians"
-  },
-  {
-    "id": "scmp-19e1583629f5",
-    "sourceKey": "scmp",
-    "sourceName": "South China Morning Post",
-    "title": "Malaysia’s China-backed US$18 billion East Coast Rail Link takes maiden trip",
-    "originalUrl": "https://www.scmp.com/news/asia/southeast-asia/article/3377846/malaysias-china-backed-us18-billion-east-coast-rail-link-takes-maiden-trip",
-    "publishedAt": "2026-12-12T13:21:47.000Z",
-    "excerpt": "A US$18 billion, China-backed railway project in Malaysia that was cancelled and then revived began operations on Saturday, in a milestone for Beijing’s Belt and Road Initiative infrastructure programme.\nThe 665km East Coast Rail Link (ECRL) project, connecting northeastern Malaysia to the Strait of",
-    "topicTags": [
-      "china"
-    ],
-    "language": "en",
-    "region": "east-asia",
-    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/1baa7a12-8d0b-4ba9-9069-721d559ce0d3_d96e3daf.jpg?itok=jClwQW_w&v=1797081697",
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "malaysia china backed billion east coast rail link takes maiden trip billion china backed railway project malaysia cancelled revived began operations saturday milestone beijing belt road initiative infrastructure programme 665km east coast rail link ecrl project connecting northeastern malaysia strait"
-  },
-  {
-    "id": "tass-862743432b76",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "EU to maintain aggressive anti-Russian rhetoric even when von der Leyen’s is out — expert",
-    "originalUrl": "https://tass.com/politics/2234101",
-    "publishedAt": "2026-12-12T13:18:53.000Z",
-    "excerpt": "The European Commission President confirmed that she would not seek a third term in the role",
-    "topicTags": [
-      "ukraine-russia",
-      "eu"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "maintain aggressive anti russian rhetoric even von der leyen expert european commission president confirmed she seek third term role"
-  },
-  {
-    "id": "tass-a6148ebda82e",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "EU can best aid Ukraine settlement by ending assistance to Kiev — Russian diplomat",
-    "originalUrl": "https://tass.com/politics/2234099",
-    "publishedAt": "2026-12-12T13:15:52.000Z",
-    "excerpt": "Kiev regime violates every rule imaginable and all international obligations enshrined in the UN Charter, Alexander Grushko said",
-    "topicTags": [
-      "ukraine-russia",
-      "diplomacy"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "best aid ukraine settlement ending assistance kiev russian diplomat kiev regime violates rule imaginable international obligations enshrined charter alexander grushko said"
-  },
-  {
-    "id": "scmp-770832843426",
-    "sourceKey": "scmp",
-    "sourceName": "South China Morning Post",
-    "title": "Elite gather for billionaire heir Eric Fok’s wedding to actress Narana Erdyneeva",
-    "originalUrl": "https://www.scmp.com/news/hong-kong/society/article/3377845/elite-gather-billionaire-heir-eric-foks-wedding-actress-narana-erdyneeva",
-    "publishedAt": "2026-12-12T13:11:18.000Z",
-    "excerpt": "Hong Kong’s elite descended on Wan Chai on Saturday for the star-studded wedding of billionaire heir Eric Fok Kai-shan and Russian-Mongolian model and actress Narana Erdyneeva in one of the biggest society events of the year.\nThe private reception, attended by more than 800 guests, at the luxury Gra",
-    "topicTags": [
-      "ukraine-russia"
-    ],
-    "language": "en",
-    "region": "east-asia",
-    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/638aaa72-32ae-4668-b9c0-f8590173f4a9_a07b71be.jpg?itok=hKtS8Rm1&v=1797080918",
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "elite gather billionaire heir eric fok wedding actress narana erdyneeva hong kong elite descended wan chai saturday star studded wedding billionaire heir eric fok kai shan russian mongolian model actress narana erdyneeva one biggest society events year private reception attended 800 guests luxury gra"
-  },
-  {
-    "id": "tass-bb7a62238050",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "EU stance prevents substantive engagement in talks on Ukraine — Russian diplomat",
-    "originalUrl": "https://tass.com/politics/2234095",
-    "publishedAt": "2026-12-12T12:59:15.000Z",
-    "excerpt": "Their statements are preventing any meaningful and substantive role for Europe in these talks, Alexander Grushko said",
-    "topicTags": [
-      "ukraine-russia",
-      "diplomacy",
-      "eu"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "stance prevents substantive engagement talks ukraine russian diplomat their statements preventing any meaningful substantive role europe talks alexander grushko said"
-  },
-  {
-    "id": "bbc-324c403773b1",
-    "sourceKey": "bbc",
-    "sourceName": "BBC News",
-    "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2026-12-12T12:44:39.000Z",
-    "excerpt": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-    "topicTags": [
-      "conflict",
-      "middle-east"
-    ],
-    "language": "en",
-    "region": "europe",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "gaza doctors save baby delivered mother killed israeli air strike latest attacks shattered sense cautious optimism arrival israel new prime minister gadi eisenkot"
-  },
-  {
-    "id": "kyivindependent-743b43443471",
-    "sourceKey": "kyivindependent",
-    "sourceName": "Kyiv Independent",
-    "title": "European Council President invites Zelensky to Brussels for talks with EU leaders - The Kyiv Independent",
-    "originalUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMHpNcHIwY0NMNmhselJwVV9xbGVSb3ZMdGxuSW5uMWlIZW9yXy1FbGFobFhyVktJVjZ4SHhLMTM2YUtoa0p1QVdkcmRmRDJaWkxXeG9tQkdKcUxKRFpLaHpydU1CbElGUzJsY0lsMmd0MEVCZWF2NklYQXNETmVvNDF6VTFieU5nNzduQXVJREluQ3FfRERPakpJRUJyUTc0bjZhdmI0WUtoUy01cGtFcU1R?oc=5",
-    "publishedAt": "2026-12-12T12:23:19.000Z",
-    "excerpt": "European Council President invites Zelensky to Brussels for talks with EU leaders  The Kyiv Independent",
-    "topicTags": [
-      "ukraine-russia",
-      "diplomacy",
-      "eu"
-    ],
-    "language": "en",
-    "region": "eastern-europe",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "european council president invites zelensky brussels talks leaders kyiv independent european council president invites zelensky brussels talks leaders kyiv independent"
-  },
-  {
-    "id": "tass-6471703ae5e7",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "EU must change policy to restore with Moscow — Russian diplomat",
-    "originalUrl": "https://tass.com/politics/2234087",
-    "publishedAt": "2026-12-12T12:19:21.000Z",
-    "excerpt": "Alexander Grushko called European elites' current course suicidal",
-    "topicTags": [
-      "ukraine-russia",
-      "diplomacy",
-      "eu"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "must change policy restore moscow russian diplomat alexander grushko called european elites current course suicidal"
-  },
-  {
-    "id": "scmp-d945216a9a12",
-    "sourceKey": "scmp",
-    "sourceName": "South China Morning Post",
-    "title": "China’s first dynasty rose from a climate shock that toppled ancient civilisations",
-    "originalUrl": "https://www.scmp.com/news/china/science/article/3377835/chinas-first-dynasty-rose-climate-shock-toppled-ancient-civilisations",
-    "publishedAt": "2026-12-12T12:00:12.000Z",
-    "excerpt": "Thousands of years ago, an abrupt extreme climate event swept across the Earth, triggering severe environmental disruptions believed to have contributed to the collapse of major ancient civilisations, including in Egypt, Mesopotamia and the Indus Valley.\nYet, researchers have found that one of the p",
-    "topicTags": [
-      "china",
-      "climate"
-    ],
-    "language": "en",
-    "region": "east-asia",
-    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/85f2f526-2fd9-46cb-b4c0-9b50466a8b78_8155a50f.jpg?itok=2IIMfjW4&v=1797068950",
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "china first dynasty rose climate shock toppled ancient civilisations thousands years ago abrupt extreme climate event swept across earth triggering severe environmental disruptions believed contributed collapse major ancient civilisations including egypt mesopotamia indus valley yet researchers found one"
-  },
-  {
-    "id": "tass-05d4e7bcb9be",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Two killed in gyrocopter crash in Russia’s Far East",
-    "originalUrl": "https://tass.com/emergencies/2234083",
-    "publishedAt": "2026-12-12T11:30:23.000Z",
-    "excerpt": "Investigators are considering pilot error and a technical malfunction as possible causes of the crash",
-    "topicTags": [
-      "ukraine-russia",
-      "climate"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "two killed gyrocopter crash russia far east investigators considering pilot error technical malfunction possible causes crash"
-  },
-  {
-    "id": "kyivindependent-aa0dec787ac7",
-    "sourceKey": "kyivindependent",
-    "sourceName": "Kyiv Independent",
-    "title": "Amid record battlefield losses in Ukraine, Russia is spending more money to recruit fewer soldiers - The Kyiv Independent",
-    "originalUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb2otRWVPQzlVd2gxbUxHNEZGYTJLXzJZZHBQOG91bnRHSENoR2VIWGgtUjB1MWQzSlJfdGRZQ0FuZGx1bVV6bmFmNV9DUUxWQnZSMXFsYng2RnBYb3J4bHEwMGV2ZkZ3MmdnSnFibUVvS0RHdFNMZG5yM1JXSjFVSjN2eTh5eWw5UjNIRDdjY3VTZUNuQnFoVWRrUXRxc21vMmt6ZjhMQlhwWXVhQWNERjJibDNmeFc2N2NEaTRtbnpHS3c?oc=5",
-    "publishedAt": "2026-12-12T11:25:37.000Z",
-    "excerpt": "Amid record battlefield losses in Ukraine, Russia is spending more money to recruit fewer soldiers  The Kyiv Independent",
-    "topicTags": [
-      "ukraine-russia"
-    ],
-    "language": "en",
-    "region": "eastern-europe",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "amid record battlefield losses ukraine russia spending money recruit fewer soldiers kyiv independent amid record battlefield losses ukraine russia spending money recruit fewer soldiers kyiv independent"
-  },
-  {
-    "id": "scmp-6d428cd4e6c5",
-    "sourceKey": "scmp",
-    "sourceName": "South China Morning Post",
-    "title": "Why first footage of No 3 catapult launch marks key milestone for China’s Fujian carrier",
-    "originalUrl": "https://www.scmp.com/news/china/military/article/3377828/why-first-footage-no-3-catapult-use-marks-key-milestone-chinas-fujian-carrier",
-    "publishedAt": "2026-12-12T11:00:06.000Z",
-    "excerpt": "China has released the first footage of a fighter jet launch from the Fujian aircraft carrier’s third electromagnetic catapult, with a second jet standing ready on an adjacent track.\nThe simultaneous deck operation marks a major milestone towards full operational capacity for China’s newest and most",
-    "topicTags": [
-      "conflict",
-      "china"
-    ],
-    "language": "en",
-    "region": "east-asia",
-    "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/7b831df4-3cdf-43a9-a021-f56e04278636_3bf10486.jpg?itok=NogXLMku&v=1797064402",
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "first footage catapult launch marks key milestone china fujian carrier china released first footage fighter jet launch fujian aircraft carrier third electromagnetic catapult second jet standing ready adjacent track simultaneous deck operation marks major milestone towards full operational capacity china newest"
-  },
-  {
-    "id": "tass-25b3a2afa7ea",
-    "sourceKey": "tass",
-    "sourceName": "TASS",
-    "title": "Russia expects G20 summit to provide impetus for return to equal cooperation — MFA",
-    "originalUrl": "https://tass.com/politics/2234079",
-    "publishedAt": "2026-12-12T10:55:23.000Z",
-    "excerpt": "Moscow’s delegation to the G20 summit, led by Foreign Minister Sergey Lavrov, will include senior officials and experts from the presidential administration, the Foreign Ministry, and economic agencies, the ministry said",
-    "topicTags": [
-      "ukraine-russia",
-      "diplomacy",
-      "geopolitics",
-      "trade"
-    ],
-    "language": "en",
-    "region": "russia",
-    "imageUrl": null,
-    "linkStatus": "valid",
-    "ingestionTimestamp": "2026-12-12T19:19:32.077Z",
-    "clusterCandidateText": "russia expects g20 summit provide impetus return equal cooperation mfa moscow delegation g20 summit led foreign minister sergey lavrov include senior officials experts presidential administration foreign ministry economic agencies ministry said"
   }
 ]
